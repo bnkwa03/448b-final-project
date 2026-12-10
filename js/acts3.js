@@ -13,26 +13,27 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
  const ASK={tranquility:"a calmer life",strength:"to feel stronger",luxury:"a little luxury",naturalness:"to live more naturally",indulgence:"to treat myself",health:"to be healthier",effectiveness:"things that actually work",purity:"something cleaner",trust:"something I can trust",excitement:"more excitement",nostalgia:"the good old days",comfort:"more comfort",sophistication:"more sophistication",innocence:"something gentle"};
  const qs=QS.filter(q=>V.life[q].n>=30).sort((a,b)=>V.life[b].n-V.life[a].n);let sel=["tranquility"],seed={};
  function words(){$("#look-words").innerHTML=qs.map(q=>`<button class="pill${sel.includes(q)?" on":""}" data-q="${q}">I want ${ASK[q]}</button>`).join("");
-  document.querySelectorAll("#look-words button").forEach(b=>b.onclick=()=>{const q=b.dataset.q;if(sel.includes(q)){if(sel.length>1)sel=sel.filter(x=>x!==q);}else{sel=sel.length>=2?[sel[1],q]:sel.concat(q);}words();draw();coh();});
-  $("#look-mode").textContent=sel.length>1?"Comparing two lives. Click a selected wish to remove it.":"Pick a second wish to compare two lives side by side.";}
+  document.querySelectorAll("#look-words button").forEach(b=>b.onclick=()=>{const q=b.dataset.q;sel=[q];words();draw();coh();});
+}
  function fill(q,cart){
   const ps=d3.shuffle(CODED.filter(p=>p.cl.includes(q)&&p.om));const items=oneEach(ps,8,p=>p.c);
   cart.html("");items.forEach((p,i)=>{const it=cart.append("div").attr("class","it in");const t=it.append("div").attr("class","tile");tile(t.node(),p);it.append("div").text(p.c);t.on("mousemove",e=>packTip(e,p)).on("mouseleave",hide);setTimeout(()=>it.classed("in",false),60+i*70);});}
+ const NOTE={tranquility:["#BEC6CF","Look for the pale blue-grey. Products promising calm use it about four times as often as other products."],
+  luxury:["#E3E1DC","Notice what is missing. Luxury products use plain white about a fifth as often as everyone else."],
+  strength:["#E37637","Strength leans on a deep orange and near-black."],
+  nostalgia:["#DD4641","Nostalgia likes a bright tomato red."]};
  function board(q,el){
   const L=V.life[q],rows=L.rows;const b=el.append("div").attr("class","board");
-  b.append("p").attr("class","ask").text(ASK[q].charAt(0).toUpperCase()+ASK[q].slice(1));b.append("div").attr("class","n").text(`${L.n} packs promise ${q}. One from each of eight aisles, drawn at random.`);
+  b.append("p").attr("class","ask").text(ASK[q].charAt(0).toUpperCase()+ASK[q].slice(1));b.append("div").attr("class","n").text(`${L.n} products promise ${q}`);
   const cart=b.append("div").attr("class","cart");fill(q,cart);
-  b.append("button").attr("class","pill shuffle").text("Draw another cart").on("click",()=>fill(q,cart));
-  b.append("h4").text(`The colors of all ${L.n} packs`);
+  b.append("button").attr("class","pill shuffle").text("Fill another cart").on("click",()=>fill(q,cart));
+  b.append("h4").text("The colors of every product making this promise");
   const pal=rows.slice().sort((a,b)=>b.a-a.a).slice(0,16),tot=d3.sum(pal,r=>r.a);
-  b.append("div").attr("class","chips").html(pal.map(r=>`<div style="flex:${r.a/tot};background:${r.hex}" data-k="${r.k}"><span style="color:${ink(r.hex)}">${r.a>=0.045?r.hex:""}</span></div>`).join(""));
-  b.selectAll(".chips div").on("mousemove",function(e){const r=rows.find(x=>x.k===+this.dataset.k);show(e,`${sw(r.hex)}<b class="mono">${r.hex}</b><br>${pct(r.a)} of the area of these packs<br><span class="m">${pct(r.b)} for packs that do not promise ${q}</span>`);}).on("mouseleave",hide);
-  const up=rows.filter(r=>r.a>=0.01).sort((a,b)=>b.ratio-a.ratio).slice(0,5),dn=rows.filter(r=>r.b>=0.015).sort((a,b)=>a.ratio-b.ratio).slice(0,4);
-  b.append("h4").text("Used more than by other packs");
-  b.append("div").attr("class","sig").html(up.map(r=>`<div class="${r.up?"hold":""}"><i style="background:${r.hex}"></i><span>${r.ratio.toFixed(1)}×<br><span style="color:var(--mute)">${r.ratioE.toFixed(1)}× by aisle</span></span></div>`).join(""));
-  b.append("h4").text("Used less than by other packs");
-  b.append("div").attr("class","sig").html(dn.map(r=>`<div class="${r.dn?"hold":""}"><i style="background:${r.hex}"></i><span>${r.ratio.toFixed(2)}×</span></div>`).join(""));
-  b.append("p").attr("class","note").style("margin","10px 0 0").text("A ring marks a difference that holds when brands are resampled. The figure under each excess compares the shade with what the packs' aisles alone would predict. These comparisons are descriptive and uncorrected for the many shades compared.");
+  b.append("div").attr("class","chips").html(pal.map(r=>`<div style="flex:${r.a/tot};background:${r.hex}" data-k="${r.k}"></div>`).join(""));
+  b.selectAll(".chips div").on("mousemove",function(e){const r=rows.find(x=>x.k===+this.dataset.k);show(e,`${sw(r.hex)}<b class="mono">${r.hex}</b><br>${pct(r.a)} of these products' surface<br><span class="m">${pct(r.b)} for everyone else</span>`);}).on("mouseleave",hide);
+  const up=rows.filter(r=>r.a>=0.01&&r.up).sort((a,b)=>b.ratio-a.ratio)[0];
+  const nt=NOTE[q]||(up?[up.hex,`Its most distinctive shade is ${up.hex}, used about ${up.ratio.toFixed(1)} times as often as by other products. Everything else looks like the shelf.`]:null);
+  if(nt)b.append("p").attr("class","lnote").html(`<i style="background:${nt[0]}"></i><span>${nt[1]}</span>`);
  }
  function draw(){const el=d3.select("#look-boards").html("").classed("two",sel.length>1);sel.forEach(q=>board(q,el));
   if(sel.length>1){const s=V.sim.find(o=>(o.a===sel[0]&&o.b===sel[1])||(o.a===sel[1]&&o.b===sel[0]));
@@ -60,6 +61,20 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
   el.append("p").attr("class","note").style("margin-top","10px").text("Excitement packs sit right at the varied edge of their band, and sodas, energy drinks and biscuits are more varied than random. Distances compare the four largest colors of two packs, weighted by area.");
  }
  words();draw();coh();
+})();
+
+/* ---------- color families as moodboards ---------- */
+(function(){
+ const FAM=[["The Clean Slate","Light and quiet. About three colors, lots of white space. Face care, lotion, yogurt."],
+  ["The Warm Optimist","Warm and bright, the most colorful family. Teas, sodas, protein bars."],
+  ["The Dark Horse","Dark and moody, with restrained accents. Protein powders, chocolate, coffee."],
+  ["The Maximalist","Busy and high-contrast, around seven colors. Chips, supplements, cereal."]];
+ const S=V.seasons;
+ $("#families").innerHTML=S.map((s,i)=>{const mem=ALL.filter(p=>p.season===s.k),pal=clusterPal(mem,0.08,true).slice(0,7);
+  const ex=oneEach(d3.shuffle(mem.filter(p=>p.om)),9);
+  return`<div class="fam"><div class="fpal">${pal.map(k=>`<i style="flex:${k.share};background:${k.hex}"></i>`).join("")}</div><h4>${FAM[i][0]}</h4><p>${FAM[i][1]}</p><div class="fgrid" data-i="${i}"></div><span class="fn">${pct(s.n/1410)} of products</span></div>`;}).join("");
+ S.forEach((s,i)=>{const mem=ALL.filter(p=>p.season===s.k);const g=document.querySelector(`.fgrid[data-i="${i}"]`);
+  for(const p of oneEach(d3.shuffle(mem.filter(p=>p.om)),9)){const t=document.createElement("div");t.className="tile";tile(t,p);t.onmousemove=e=>packTip(e,p);t.onmouseleave=hide;g.appendChild(t);}});
 })();
 
 /* ---------- VII. seasons ---------- */

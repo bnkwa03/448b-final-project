@@ -44,25 +44,6 @@ const matchPacks=(lab,R,mc)=>{const m=[];for(const p of ALL){let best=null;for(c
  sel=NB.find(d=>d.hex==="#AD90C6")||NB[0];card();draw();
 })();
 
-/* ---------- V. doppelgangers ---------- */
-(function(){
- const PAIRS=[["off:0691355890455","off:5391526040010",0.0212],["off:4061462975929","off:4099100221251",0.0220],["off:0025500304328","off:0044000033392",0.0269],["off:0086479200219","obf:0012044038918",0.0276],["off:0613008715267","obf:0859871004453",0.0278],["off:0860005141999","off:0049000045666",0.0280],["off:0041220659814","obf:0682698581377",0.0288],["off:4061462454141","off:8888196121028",0.0290],["off:0850184008725","off:8718989001971",0.0291],["off:4061459566956","obf:0018787780169",0.0292]]
-  .map(([a,b,d])=>({a:BYID.get(a),b:BYID.get(b),d})).filter(o=>o.a&&o.b);
- PAIRS.forEach(o=>{o.shared=o.a.cl.filter(q=>o.b.cl.includes(q));});
- function render(f){
-  const L=d3.select("#dop-list").html("");
-  for(const o of PAIRS.filter(o=>f==="all"||(f==="same"?o.shared.length:!o.shared.length))){
-   const c=L.append("div").attr("class","dop");const pr=c.append("div").attr("class","pair");
-   for(const p of [o.a,o.b]){const t=pr.append("div").attr("class","tile");tile(t.node(),p);t.on("mousemove",e=>packTip(e,p)).on("mouseleave",hide);}
-   c.append("div").attr("class","sws").html([o.a,o.b].map(p=>{const s=d3.sum(p.pal.slice(0,4),x=>x[4]);return`<div>${p.pal.slice(0,4).map(x=>`<i style="flex:${x[4]/s};background:${x[0]}"></i>`).join("")}</div>`;}).join(""));
-   c.append("div").attr("class","meta").html([o.a,o.b].map(p=>`<div><b>${p.b||"(no brand)"}</b>${p.n}<span>${p.c}</span>${p.cl.map(q=>`<span class="code${o.shared.includes(q)?" shared":""}">${q}</span>`).join("")||'<span class="code">no claims coded</span>'}</div>`).join(""));
-   c.append("div").attr("class","verdict").html(`<span class="mono">${o.a.lead} · ${o.b.lead}</span> · palette distance ${o.d.toFixed(3)}<br>`+(o.shared.length?`They share ${o.shared.join(" and ")}.`:"They share no claim at all."));
-  }
- }
- document.querySelectorAll("#dopf button").forEach(b=>b.onclick=()=>{document.querySelectorAll("#dopf button").forEach(x=>x.classList.toggle("on",x===b));render(b.dataset.f);});
- render("all");
-})();
-
 /* ---------- V. model chart ---------- */
 (function(){
  const A=V.models.aisle,C=V.models.claims;

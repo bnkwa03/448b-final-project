@@ -13,196 +13,120 @@
 <header class="hero">
   <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
   <div class="wrap">
-    <p class="kick">1,410 products · 944 brands · 33 product types</p>
+    <p class="kick">1,410 products · 944 brands · 33 kinds of product</p>
     <h1>The Color Analysis of Capitalism</h1>
     <p class="sub">What if we gave consumer products the same color analysis we give ourselves?</p>
     <p class="byline">By Bennie Nkwantabisa</p>
   </div>
 </header>
 
-<!-- Meet a product -->
-<section class="chapter" id="meet">
+<!-- 1. Opening -->
+<section class="chapter" id="open">
   <div class="wrap prose lede">
-    <p>Every product in a supermarket sells two things. One is whatever is inside the package. The other is a slightly better version of the person who buys it, someone healthier, calmer, more natural or a little more indulgent. I wanted to know what color that better life is supposed to be, so I started with a single bottle of shampoo.</p>
+    <p>Every product sells two things. One is whatever is in the box. The other is a slightly better you, someone healthier, calmer, more natural or a little more spoiled. I wanted to know what color that better life is supposed to be. So I started with a bottle of shampoo.</p>
   </div>
   <div class="wrap scrolly st-scrolly">
-    <div class="steps" id="meet-steps">
-      <div class="step" data-s="0"><div class="card">This is Alaffia's Everyday Shea Shampoo, in lavender. It washes hair. That is the whole of its job.</div></div>
-      <div class="step" data-s="1"><div class="card">Its label, however, promises a good deal more than clean hair. There is <b>unrefined shea butter</b>, a formula for <b>normal to very dry hair</b>, a seal for <b>fair trade</b> ingredients from West Africa and, along the bottom, <b>beauty, equality and empowerment</b>.</div></div>
-      <div class="step" data-s="2"><div class="card">Promises like these can be sorted. The claims on 1,331 packs were filed under twenty lifestyle qualities, 87 packs by me and the rest by an AI model working from each pack's words. This bottle lands on three of them, <b>naturalness</b>, <b>trust</b> and <b>comfort</b>.</div></div>
-      <div class="step" data-s="3"><div class="card">Its colors can be measured as well. A segmentation model cut the bottle away from its background, and every pixel inside the outline was grouped into one of eight colors. Here is where each of the largest ones lives.</div></div>
-      <div class="step" data-s="4"><div class="card">Each color keeps its exact value and its share of the bottle. Two thirds of it is <span class="hx" style="--c:#A98DCD">#A98DCD</span>, with a pinkish grey where the bottle turns translucent and a yellow pump that covers about 6%.</div></div>
-      <div class="step" data-s="5"><div class="card">That is the whole method in one bottle, a palette on one side and a set of promises on the other. I did the same for 1,410 packs from 944 brands, and then I started asking what the two sides have to do with each other.</div></div>
+    <div class="steps" id="open-steps">
+      <div class="step" data-s="0"><div class="card">This is Alaffia's Everyday Shea Shampoo. Its job is to wash hair. Its label promises a lot more than that. There is shea butter, a fair trade seal and, along the bottom, <b>beauty, equality and empowerment</b>.</div></div>
+      <div class="step" data-s="1"><div class="card">I sorted promises like these into a short list of lifestyles. This bottle is selling three of them, a more <b>natural</b> life, one you can <b>trust</b>, and a bit of <b>comfort</b>.</div></div>
+      <div class="step" data-s="2"><div class="card">Then I measured its colors. Software cut the bottle out of the photo and sorted every pixel into a handful of colors. Two thirds of the bottle is one lavender, <span class="hx" style="--c:#A98DCD">#A98DCD</span>.</div></div>
+      <div class="step" data-s="3"><div class="card">I did this for 1,410 products, and then I went looking for that lavender. It turns up on more shampoo, as you would expect. It also turns up on <b>double chocolate cookies</b>, two <b>protein bars</b> and a <b>cherry yogurt</b>.</div></div>
+      <div class="step" data-s="4"><div class="card">So does the lavender sell a lifestyle? Not really. Its products promise all sorts of things, in about the same mix as everything else on the shelf. What they share is an aisle. Lavender is, first of all, <b>the color of shampoo</b>.</div></div>
     </div>
-    <div class="sticky"><div class="stage" id="meet-stage" aria-label="The Alaffia shampoo bottle, taken apart into its colors and claims"></div></div>
+    <div class="sticky"><div class="stage" id="open-stage" aria-label="The Alaffia shampoo bottle taken apart, then the products that share its lavender"></div></div>
   </div>
+  <div class="wrap"><details class="aside"><summary>How the colors and promises were measured</summary>
+    <p>Photos come from Open Food Facts and Open Beauty Facts, two databases built by shoppers. A segmentation model separated each pack from its background, and its pixels were grouped into up to ten colors, each with its share of the pack. Colors count as the same shade when they are close in OKLab, a color space built so that equal distances look about equally different. The lavender's 22 products each carry that shade on at least 8% of their surface.</p>
+    <p>Promises were sorted into twenty lifestyle qualities using each pack's words, 87 packs by me and the rest by an AI model reading the text, or a greyscale photo when the text was thin, so that color could not sway it. Five of the lavender's 22 brands sell shampoo, about seven times shampoo's share of the shelf, which is beyond chance. One promise, trust, looked overrepresented at first (7 of 21 packs against 15% of the shelf), but it did not survive a correction for testing 1,092 shade and promise pairings at once.</p>
+  </details></div>
 </section>
 
-<!-- Follow a color -->
-<section class="chapter" id="follow">
-  <div class="wrap">
-    <h2 class="big">So I followed the lavender.</h2>
-  </div>
-  <div class="wrap scrolly st-scrolly">
-    <div class="steps" id="follow-steps">
-      <div class="step" data-s="0"><div class="card">Exact HEX codes almost never repeat from one photo to the next, because lighting and cameras shift every color slightly. So instead of matching <span class="hx" style="--c:#A98DCD">#A98DCD</span> exactly, I looked for its neighbors, colors close enough that most people would call them the same.</div></div>
-      <div class="step" data-s="1"><div class="card">Twenty-two packs from 22 different brands carry this shade on at least 8% of their surface. Some are exactly what you would expect, such as a lavender castile soap and two more shampoos.</div></div>
-      <div class="step" data-s="2"><div class="card">Others are not. A box of double chocolate cookies, two chocolate protein bars and an Italian cherry yogurt wear very nearly the same lavender.</div></div>
-      <div class="step" data-s="3"><div class="card">If the color carried a lifestyle, these packs should be promising similar things. Mostly, they are not. Twelve of the 21 with coded claims promise naturalness, 57%, which is almost exactly the 56% of all coded packs. Health, indulgence and effectiveness all land within a few points of the shelf.</div></div>
-      <div class="step" data-s="4"><div class="card">One promise does stand out. Seven of the 21 claim <b>trust</b>, more than twice the shelf's rate. I was briefly delighted. Then I remembered that I was testing 1,092 combinations of shade and promise, and a result this strong turns up by chance among that many. After correcting for it, the trust result does not survive.</div></div>
-      <div class="step" data-s="5"><div class="card">What the lavender packs share most reliably is an aisle. Five of the 22 brands make shampoo, almost seven times shampoo's share of the shelf, and that concentration survives the same correction. The color was telling me where to find the bottle more than what life it was selling.</div></div>
-    </div>
-    <div class="sticky"><div class="stage" id="follow-stage" aria-label="Packs that share the lavender shade"></div></div>
-  </div>
-</section>
-
-<!-- The supermarket -->
+<!-- 2. The supermarket -->
 <section class="chapter" id="wall">
   <div class="wrap">
-    <h2 class="big">That became the pattern of the whole investigation. To see why, here is the rest of the supermarket.</h2>
+    <h2 class="big">The supermarket wears uniforms.</h2>
   </div>
   <div class="wrap scrolly">
     <div class="steps" id="wall-steps">
-      <div class="step" data-s="0"><div class="card">Each square is one of the 1,410 packs, colored by its largest color. The 22 lavender packs are lit. Hover over any square, or tap it, to see the pack.</div></div>
-      <div class="step" data-s="1"><div class="card">Sorted by hue, the supermarket turns out to be mostly cream, stone and charcoal. For a place supposedly designed to grab your attention, it is remarkably colorless. <b>48%</b> of packs are led by white, grey or black.</div></div>
-      <div class="step" data-s="2"><div class="card">Green, the color that supposedly means nature, leads on just <b>3%</b> of packs. Even among the 749 packs that claim naturalness, only one in ten carries noticeable green.</div></div>
-      <div class="step" data-s="3"><div class="card">Sort the same squares by aisle and the shelf divides into uniforms. <b>Protein powders</b> are three quarters neutral. <b>Sodas</b> are the most colorful aisle, with only 29% of packs led by a neutral, while chocolates, ice creams, shampoo and breakfast cereals reach for brown.</div></div>
-      <div class="step" data-s="4"><div class="card">Now sort them by promise, placing every pack with the rarest quality it claims. The two largest groups, health and indulgence, are 54% and 43% neutral, close to the shelf as a whole. The promises are far less distinct in color than the aisles.</div></div>
-      <div class="step" data-s="5"><div class="card">Finally, place every pack by how light its colors are and how intense they are. The packs do not fall into tidy boxes, but they are not evenly spread either. I will come back to this map.</div></div>
+      <div class="step" data-s="0"><div class="card">Here are all 1,410 products, one square each, colored by their biggest color. The lavender ones are lit. Hover or tap any square to see the product.</div></div>
+      <div class="step" data-s="1"><div class="card">Sort them by color and the surprise is how little color there is. Almost half, <b>48%</b>, are mostly white, grey or black. Green, the supposed color of nature, leads on just <b>3%</b>.</div></div>
+      <div class="step" data-s="2"><div class="card"><p style="margin:0 0 12px">Sort them by aisle and each one has a dress code. Three quarters of protein powders are white, grey or black. Sodas are the loudest aisle. Chocolate, ice cream and cereal love brown.</p>
+        <div class="mini"><img src="img/feat/0840023300073.jpg" alt="Women's Best Fit Whey Protein in a hot pink tub"><span>Which makes this hot pink protein powder, which also promises luxury, the rebel of the beige aisle.</span></div></div></div>
     </div>
-    <div class="sticky"><svg id="wall-svg" role="img" aria-label="1,410 packs as colored squares"></svg></div>
+    <div class="sticky"><svg id="wall-svg" role="img" aria-label="1,410 products as colored squares"></svg></div>
   </div>
 </section>
 
-<section class="interlude" id="odd-wb"></section>
-
-<!-- Look closer -->
+<!-- 3. Fifty shades of green -->
 <section class="chapter" id="closer">
   <div class="wrap">
-    <h2 class="big">I thought the secret might be hiding between the shades, so I looked closer.</h2>
-    <div class="prose"><p>Color families hide a great deal. "Green" covers a sage on a face wash and a lime on a soda, and if color has a vocabulary, it ought to be spoken at that finer level. So I grouped every measured color into 80 shade neighborhoods and looked at where each one ends up.</p></div>
-  </div>
-  <div class="wrap scrolly st-scrolly">
-    <div class="steps" id="green-steps">
-      <div class="step" data-s="0"><div class="card">Green does not speak the same language in every aisle. Here are four of its neighborhoods, each with a favorite aisle that is beyond chance.</div></div>
-      <div class="step" data-s="1"><div class="card">A soft <b>sage</b> belongs to face care. Five of the 30 brands that use it sell face skincare, about four and a half times face care's share of the shelf, although it also turns up on Arizona's green tea.</div></div>
-      <div class="step" data-s="2"><div class="card">A bright <b>lime</b> belongs to energy drinks. Four of its 18 brands sell them, five times their share of the shelf, and the rest are mostly chips and teas that also want to look awake.</div></div>
-      <div class="step" data-s="3"><div class="card">A deep <b>bottle green</b> belongs to soda. Seven of its 34 packs are sodas, from 7UP and Sprite to Canada Dry, which counted by brand is almost four times soda's share of the shelf.</div></div>
-      <div class="step" data-s="4"><div class="card">The oddest is a dusty <b>teal</b> that belongs to chocolate. Five of its 23 brands sell chocolate, five times the shelf, most of them mint or dark bars.</div></div>
-      <div class="step" data-s="5"><div class="card">Even green's most famous meaning depends on the aisle. Among sodas, 7 of the 33 that claim naturalness carry noticeable green, against 2 of the 33 that do not. Among yogurts, green barely appears either way, on 2 of 45 natural packs and 3 of the other 24. These are small numbers, but they point in the same direction as everything else.</div></div>
-    </div>
-    <div class="sticky"><div class="stage" id="green-stage" aria-label="Four shades of green and the packs that use them"></div></div>
-  </div>
+    <h2 class="big">Fifty shades of green.</h2>
+    <div class="prose"><p>Maybe "green" is too blunt. A sage and a lime are both green, but nobody would mix them up. So I looked at the shades themselves, and each one turned out to have its own favorite aisle.</p></div>
+    <div class="greens" id="greens"></div>
+    <p class="note">Each shade's favorite aisle is more common among its brands than chance would allow.</p>
 
-  <div class="wrap">
-    <h3 class="mid" id="explore">Now you look.</h3>
-    <div class="prose"><p>This map lays out every shade measured on the shelf, one color family at a time, from light at the top to dark at the bottom. Start with one of the shades I found most telling, or drag across the map yourself. Two colors count as neighbors when their OKLab distance, a measure built so that equal distances look roughly equally different, is below 0.06, and a pack counts when that shade covers at least a tenth of it. Where there are too few packs to say anything, the panel will say so.</p></div>
+    <h3 class="mid" id="explore">Now find your own.</h3>
+    <div class="prose"><p>Pick a color family, then drag across the map, or start with one of my favorites. Bigger tiles mean more products use that shade.</p></div>
     <div class="presets" id="presets"></div>
     <div class="fams" id="fams"></div>
     <div class="shades">
-      <div><div class="shade-map" id="shade-map"></div><div class="shade-scale"><span id="shade-l"></span><span>tile size shows how many packs use the shade</span><span id="shade-r"></span></div></div>
+      <div><div class="shade-map" id="shade-map"></div><div class="shade-scale"><span id="shade-l"></span><span>lighter at the top</span><span id="shade-r"></span></div><div class="hist" id="hist"></div></div>
       <aside class="sp" id="sp" aria-live="polite"></aside>
     </div>
   </div>
 </section>
 
-<!-- The test -->
-<section class="chapter" id="spec">
-  <div class="wrap">
-    <h2 class="big">Then I tested every shade at once.</h2>
-    <div class="prose">
-      <p>For each of the 78 shade neighborhoods with enough packs, I asked two questions. Do the brands that use it cluster in one aisle, and do its packs make some promise more often than their aisles and brands would predict?</p>
-      <p>The answers could hardly be more different. <b>Thirty-one of the 78</b> shades are concentrated in an aisle beyond chance. Of the <b>1,092</b> pairings of shade and promise, <b>none</b> survives a correction for testing so many at once, and the share that looked notable before the correction, 4.9%, is almost exactly the 5% that chance alone would produce. Switch the lens to see both.</p>
-    </div>
-    <div class="lens" id="lens"><button class="pill on" data-l="aisle">Shades that know their aisle</button><button class="pill" data-l="life">Shades that know their promise</button></div>
-    <p class="note" id="lens-note"></p>
-    <div class="spec"><div id="spec-map"></div><aside class="spec-card" id="spec-card"></aside></div>
-  </div>
-</section>
-
-<section class="interlude bio" id="bio-cocoa"></section>
-
-<!-- Complications -->
+<!-- 4. Doppelgangers -->
 <section class="chapter" id="dop">
   <div class="wrap">
-    <h2 class="big">Same color, different life.</h2>
-    <div class="prose"><p>If color carried a lifestyle on its own, packs that look alike should promise alike. So I searched for doppelgängers, pairs of packs from different aisles and different brands whose palettes are nearly identical by measurement. Here are the ten closest, with any promise they share filled in.</p></div>
-    <div class="dopf" id="dopf"><button class="pill on" data-f="all">All ten pairs</button><button class="pill" data-f="same">Promises overlap</button><button class="pill" data-f="diff">Nothing in common</button></div>
-    <div class="dop-list" id="dop-list"></div>
-    <div class="prose" style="margin-top:36px">
-      <p>The pattern holds well beyond these ten. Across the 100 closest cross-aisle pairs, near-identical palettes share <b>24%</b> of their promises on average, against <b>21%</b> for two packs picked at random from different aisles. Looking alike buys a pack almost nothing in common.</p>
+    <h2 class="big">Different products, same outfit.</h2>
+    <div class="prose"><p>If a color carried a lifestyle, products that look alike should promise alike. These pairs have almost identical colors. Guess before you look.</p></div>
+    <div class="dgame" id="dgame"></div>
+    <div class="prose" style="margin-top:44px">
+      <p>That is the pattern everywhere I looked. Among the 100 closest lookalike pairs from different aisles, two products share about a quarter of their promises. Two products picked at random share about a fifth. Looking alike buys almost nothing.</p>
     </div>
+    <h3 class="mid">So what does tell you what a product is promising?</h3>
+    <div class="prose"><p>I asked a computer to play a guessing game. For each product it saw one promise the product really makes and three it does not, and had to pick the real one. Guessing blindly gets 25%. Here is how it did, depending on what it was told about the product.</p></div>
+    <div class="mbars" id="mbars"></div>
+    <div class="prose"><p>Knowing what kind of product it is helps a lot. Knowing its colors, even down to the exact shades, adds nothing on top. On packaging, color mostly tells you which aisle you are in, and the aisle tells you which promises to expect.</p></div>
   </div>
 </section>
 
-<section class="interlude" id="odd-twins"></section>
-
-<section class="chapter" id="models-sec">
+<!-- 5. Shopping for a better life -->
+<section class="chapter" id="look">
   <div class="wrap">
-    <h3 class="mid">Then I asked a computer to guess.</h3>
-    <div class="prose">
-      <p>I trained models to guess each pack's aisle and its promises from increasingly detailed descriptions of its color, from twelve broad families to 80 and 160 shade neighborhoods to whole palettes with their proportions. Every model was tested on brands it had never seen.</p>
-      <p>Color guesses the aisle better than chance. Given four options, a model that knows the twelve color families picks the right product type <b>40%</b> of the time, against 31% for one that only knows which aisles are most common. Promises are another matter. Knowing only which promises are common gets you to <b>64%</b>, every color model lands within a point of that, and the product type alone reaches <b>74%</b>. Adding color to the product type, however finely described, changes nothing.</p>
-      <p>There is no secret code between the shades. Color is a language, but it is read through the aisle.</p>
-    </div>
-    <div class="models" id="models"></div>
-    <p class="note">Four-option accuracy, averaged over 20 random sets of wrong options per pack. Logistic regression with five-fold cross-validation grouped by brand, so that no brand appears in both training and testing. Product-type models use 1,343 packs and promise models 1,268.</p>
-  </div>
-</section>
-
-<!-- Reorganize by promise -->
-<section class="chapter" id="lab">
-  <div class="wrap">
-    <h2 class="big">So I reorganized the supermarket by what it promises.</h2>
-    <div class="prose"><p>Forget aisles for a moment, and put the moisturizers, sodas, cereals and supplements that promise the same life on one shelf. Before I show you what that shelf looks like, try this. These four packages hold the same imaginary product, and each palette was built from real packs that make one promise.</p></div>
-    <div class="lab-steps" id="lab-steps"></div>
+    <h2 class="big">Shopping for a better life.</h2>
+    <div class="prose"><p>Quick test first. These four bottles hold the same imaginary product. Each one is painted in the colors of real products that make one promise.</p></div>
     <p class="lab-q" id="lab-q"></p>
     <div class="lab-row" id="lab-row"></div>
     <p class="lab-reveal" id="lab-reveal"></p>
-    <button class="pill lab-next" id="lab-next" hidden>Next question</button>
-  </div>
-</section>
-
-<section class="interlude bio" id="bio-grey"></section>
-
-<section class="chapter" id="look">
-  <div class="wrap">
-    <h3 class="mid">What does a whole life look like?</h3>
-    <div class="prose"><p>Choose the life you want. The cart fills with real products from different aisles that promise it, one per aisle, drawn at random from packs whose outlines I checked, and the strip below it shows the colors of every pack that makes the promise. Pick a second life to compare, or draw a different cart.</p></div>
+    <div class="prose" style="margin-top:40px"><p>Now forget aisles. Pick a better life and see a cart of real products that promise it, along with the colors of every product making that promise.</p></div>
     <div class="wants" id="look-words"></div>
-    <p class="look-mode" id="look-mode"></p>
     <div class="look" id="look-boards"></div>
-    <div class="coher" id="coher"></div>
+    <div class="prose" style="margin-top:34px"><p>Fill a few carts and you will notice that every better life looks a lot like the shelf as a whole. A few shades lean one way, like that pale blue-grey for calm. But no promise has a look of its own. Products that make the same promise look no more alike than a random handful from the store. Aisles are different, and 8 of the 23 do look more alike than chance.</p></div>
+
+    <h3 class="mid">So I gave the supermarket a color analysis.</h3>
+    <div class="prose"><p>People get sorted into seasons by how warm, light and bright their best colors are. I asked a computer to sort the products the same way, without telling it what to look for. Four families came back. They are not lifestyles, and plenty of products sit on the border between two.</p></div>
+    <div class="families" id="families"></div>
+    <details class="aside"><summary>See every product on the color-analysis map</summary>
+      <div class="s-tabs" id="s-tabs"></div>
+      <div class="seasons"><div id="s-map"></div><aside class="s-card" id="s-card"></aside></div>
+      <p class="note">Across is color intensity and up is lightness. The families come from k-means clustering on six features of each palette, its lightness, intensity, warmth, contrast, strongest accent and number of colors. Four groups were the most stable choice when the data was resampled (adjusted Rand index 0.90), with a silhouette score of 0.20, meaning the groups overlap. Only The Clean Slate's lean toward naturalness survives a correction for multiple tests.</p>
+    </details>
   </div>
 </section>
 
-<section class="interlude bio" id="bio-white"></section>
-
-<!-- Families -->
-<section class="chapter" id="seasons">
-  <div class="wrap">
-    <h2 class="big">So I gave the supermarket a color analysis.</h2>
-    <div class="prose">
-      <p>Personal color analysis sorts people by the warmth, lightness and intensity of the colors that suit them. I described every pack the same way, by its lightness, intensity, warmth, contrast, strongest accent and number of colors, and let a clustering algorithm find the groups instead of imposing four seasons in advance.</p>
-      <p>Four families came out, and they reappear almost unchanged when the data is resampled. They are not Spring, Summer, Autumn and Winter, and their borders are soft, so many packs sit between two of them. Each family draws from many aisles, and only one leans toward a promise in a way that survives a strict test. It is the quietest of the four.</p>
-    </div>
-    <div class="s-tabs" id="s-tabs"></div>
-    <div class="seasons"><div id="s-map"></div><aside class="s-card" id="s-card"></aside></div>
-    <p class="note">This is the lightness and intensity map from the supermarket, now colored by family. Groups come from k-means on six standardized palette features. Four groups were the most stable choice (average adjusted Rand index of 0.90 across bootstrap resamples), with a silhouette score of 0.20, which indicates overlapping groups.</p>
-  </div>
-</section>
-
-<!-- Build -->
+<!-- 6. Your turn -->
 <section class="chapter" id="build">
   <div class="wrap">
-    <h2 class="big">We started by taking a product apart. Now put one together.</h2>
-    <div class="prose"><p>The package starts in Alaffia's colors. Change them, or start from one of the shades you have met, and the panel finds the real packs whose palettes sit closest to yours, says which aisle your colors belong to and what those packs promise. Or switch modes, choose an aisle and the promises you want to make, and build from the palettes of real packs that make them. These are associations in real packaging, not a prediction of how anyone will feel about your design.</p></div>
+    <h2 class="big">Your turn.</h2>
+    <div class="prose"><p>We started by taking a bottle apart. Now put one together. It starts in Alaffia's colors. Change them, or borrow a palette you have met along the way, and see which real products look most like yours and what they promise.</p></div>
     <div class="modes" id="modes"><button class="pill on" data-m="discover">Start from colors</button><button class="pill" data-m="design">Start from a promise</button></div>
     <div class="build">
       <div class="ctl" id="b-ctl"></div>
-      <div class="stage-b"><svg id="b-pack" viewBox="0 0 360 420" role="img" aria-label="Fictional package"></svg>
+      <div class="stage-b"><svg id="b-pack" viewBox="0 0 360 420" role="img" aria-label="Your package"></svg>
         <div class="regions" id="b-regions"></div>
-        <div class="prop"><label>Share of the pack in the main color <input type="range" id="b-prop" min="40" max="85" value="66"></label></div>
+        <div class="prop"><label>How much of the pack is the main color <input type="range" id="b-prop" min="40" max="85" value="66"></label></div>
       </div>
       <div class="side" id="b-side"></div>
     </div>
@@ -212,13 +136,12 @@
 <section class="chapter closing">
   <div class="wrap prose">
     <p class="closer-lede">I went looking for the color of a better life and mostly found the color of an aisle.</p>
-    <p>The lavender on Alaffia's bottle does not mean fair trade or empowerment. It means shampoo, and occasionally a cookie. The promises on the shelf live almost entirely in the words, and the colors mostly tell you where in the store you are standing. Eight of the 23 aisles look more alike than random groups of products. None of the fourteen promises does.</p>
-    <p>That is my answer to why so many better versions of ourselves look the same. They are not wearing a shared look of their own. They borrow the uniform of whatever aisle they happen to be sold in, and the few colors that come close to having a mood of their own, a pale blue-grey for calm and a chocolate brown for indulgence, are worth noticing precisely because they are rare.</p>
-    <p>The next time a package looks natural, it may be worth asking whether it looks natural or simply looks like its aisle.</p>
+    <p>Alaffia's lavender does not mean fair trade. It means shampoo, and now and then a cookie. Most of what a package promises is in its words. Its colors mostly tell you where you are standing.</p>
+    <p>Next time something on the shelf looks natural, it is worth asking whether it looks natural or just looks like its aisle.</p>
   </div>
   <div class="wrap">
     <details class="method" id="method">
-      <summary>How this was made</summary>
+      <summary>How this was made, and the full analysis</summary>
       <div class="mtabs"><button class="pill on" data-t="colors">Reading the colors</button><button class="pill" data-t="claims">Reading the claims</button></div>
       <div id="m-colors" class="mgrid">
         <div class="msteps" id="mc-steps">
@@ -240,24 +163,35 @@
         <h3>Data and sample</h3>
         <p>Products come from Open Food Facts and Open Beauty Facts, two open databases built by shoppers. I sampled 2,490 products with a front-of-pack photo across 33 food, beverage and personal care product types, and kept the 1,410 whose photos passed screening for blur and darkness. They come from 944 brands. Comparisons between aisles use the 23 product types with at least 20 packs.</p>
         <h3>Colors</h3>
-        <p>Each photo was segmented to separate the pack from its background, and the pixels inside the outline were clustered in OKLab, a perceptually uniform color space, into at most ten colors with their shares of the pack's area. Photos were taken under uncontrolled lighting, which shifts measured color, so the colors are measurements of photos rather than of brand specifications. The pack's lead color is its largest color, and a pack carries a color family or shade when that color covers at least 10% of the pack, or 8% for the 80 shade neighborhoods.</p>
-        <h3>Shades rather than HEX codes</h3>
-        <p>Exact HEX values almost never repeat across photos, so shades are treated as neighborhoods. The shade explorer gathers packs within an OKLab distance of 0.06 of the chosen shade, and the shade-level statistics use k-means neighborhoods in OKLab at three resolutions, 40, 80 and 160, weighted by area. The results reported in the text use 80 neighborhoods, and the other two resolutions lead to the same conclusions.</p>
+        <p>Pixels inside each pack's outline were clustered in OKLab into at most ten colors with their shares of the pack's area. Photos were taken under uncontrolled lighting, which shifts measured color, so these are measurements of photos rather than brand specifications. Exact HEX values almost never repeat, so shades are treated as neighborhoods. The explorer gathers packs within an OKLab distance of 0.06 that cover at least 10% of the pack, and the statistics use k-means neighborhoods at 40, 80 and 160 shades, weighted by area. Results use 80, and the other two lead to the same conclusions.</p>
         <h3>Claims and their reliability</h3>
-        <p>Claims were coded into twenty lifestyle qualities for 1,331 packs. I coded 87 packs blind to color, and Claude, an AI model, coded the remaining 1,244 from each pack's text or, where the text was thin, from a greyscale photo. On the 86 packs coded by both, agreement was good for health (precision 0.84, recall 0.79), naturalness (0.77, 0.84) and trust (0.79, 0.90), and weaker for the other qualities, which should be read as exploratory. The AI codes come from a single coder, with no second independent coder. These are the promises printed on packs, not what shoppers perceive.</p>
-        <h3>Statistics</h3>
-        <ul>
-          <li>Aisle concentration of a shade compares the share of its brands in its most common aisle with that aisle's share of the shelf, using a one-sided binomial test on brands, so that a brand with many similar packs counts once.</li>
-          <li>Shade and promise associations compare the number of packs making a promise with the number expected from the aisles those packs come from, with packs first averaged within brand.</li>
-          <li>All families of tests are corrected for multiple comparisons with the Benjamini and Hochberg procedure, at a false discovery rate of 10% for promises and 5% for aisles and words.</li>
-          <li>Lifestyle palettes report each shade's average share of pack area for packs making a promise against packs that do not, with a 90% interval from resampling brands. A ringed shade is one whose interval excludes the comparison value. These are descriptive and were not corrected for multiple comparisons.</li>
-          <li>Palette distance compares the four largest colors of two packs by area-weighted nearest-color distance in OKLab. Group coherence is the average distance between 3,000 random pairs within a group, compared with the 90% range for 150 random groups of the same size drawn from all coded packs.</li>
-          <li>Color doppelgängers are limited to packs with checked outlines, different aisles and different brands. Promise overlap is the Jaccard index of their sets of promises.</li>
-          <li>The four color families come from k-means on six standardized features, with three to eight groups compared by silhouette score and bootstrap stability. Promise leanings within a family are compared with what the family's aisles predict, and only the naturalness leaning of The Clean Slate survives correction across the 56 tests.</li>
-          <li>Individual products shown in interludes are illustrations chosen by me and are not evidence on their own. Every general statement rests on the tests above.</li>
-        </ul>
+        <p>Claims were coded into twenty lifestyle qualities for 1,331 packs. I coded 87 packs blind to color, and Claude, an AI model, coded the remaining 1,244 from each pack's text or, where the text was thin, from a greyscale photo. On the 86 packs coded by both, agreement was good for health (precision 0.84, recall 0.79), naturalness (0.77, 0.84) and trust (0.79, 0.90), and weaker for the other qualities, which should be read as exploratory. The AI codes come from a single coder. These are promises printed on packs, not what shoppers perceive.</p>
+
+        <h3>Which shades know their aisle, and which know their promise</h3>
+        <p>For each of the 78 shade neighborhoods with enough packs, I tested whether its brands cluster in one aisle (a one-sided binomial test on brands) and whether its packs make any promise more often than their aisles predict, with packs first averaged within brand. All tests were corrected with the Benjamini and Hochberg procedure. <b>31 of the 78</b> shades are concentrated in an aisle (5% false discovery rate). <b>None of the 1,092</b> shade and promise pairings survives (10% false discovery rate), and the 4.9% that looked notable beforehand matches what chance produces. Before aisle control, one pairing survives, chocolate brown <span class="sw" style="background:#6C4434"></span><span class="mono">#6C4434</span> with indulgence (47 of 84 packs, 56%, against 31%). The strongest near miss is pale blue-grey <span class="sw" style="background:#BEC6CF"></span><span class="mono">#BEC6CF</span> with tranquility (8 of 58, three times what aisles predict, q = 0.21).</p>
+        <div class="lens" id="lens"><button class="pill on" data-l="aisle">Shades that know their aisle</button><button class="pill" data-l="life">Shades that know their promise</button></div>
+        <p class="note" id="lens-note"></p>
+        <div class="spec"><div id="spec-map"></div><aside class="spec-card" id="spec-card"></aside></div>
+
+        <h3>Green and naturalness</h3>
+        <p>Among the 749 packs that claim naturalness, 9.6% carry a green covering at least 10% of the pack, against 5.7% of other packs. The link depends on the aisle. Among sodas, 7 of 33 natural packs carry green against 2 of 33 others, and among yogurts, 2 of 45 against 3 of 24. These counts are small.</p>
+
+        <h3>Lookalikes</h3>
+        <p>Palette distance compares the four largest colors of two packs by area-weighted nearest-color distance in OKLab. Lookalike pairs are limited to packs with outlines checked by eye, from different aisles and different brands. Across the 100 closest pairs, promise overlap (Jaccard index) averages 24%, against 21% for random pairs from different aisles. The Aveeno and Native pair is from the same aisle, at a palette distance of 0.024.</p>
+
+        <h3>Predicting promises and product types</h3>
+        <p>Logistic regression with five-fold cross-validation grouped by brand, so no brand appears in both training and testing. Accuracy is for choosing among four options, averaged over 20 random sets of wrong options per pack. Product-type models use 1,343 packs and promise models 1,268. For each color model the strength of regularization was chosen from three values, which can only flatter color.</p>
+        <div class="models" id="models"></div>
+
+        <h3>Do promises have a look?</h3>
+        <p>Group coherence is the average palette distance between 3,000 random pairs within a group, compared with the 90% range for 150 random groups of the same size. No promise is more alike than its range, while 8 of the 23 aisles are.</p>
+        <div class="coher" id="coher"></div>
+
+        <h3>Lifestyle palettes</h3>
+        <p>Each lifestyle's palette reports each shade's average share of pack area for packs making a promise against packs that do not, with a 90% interval from resampling brands. These comparisons are descriptive and were not corrected for multiple comparisons. Packs that promise tranquility give 5.1% of their surface to <span class="mono">#BEC6CF</span>, against 1.2% for others. Packs that promise luxury give plain white <span class="mono">#E3E1DC</span> about a fifth of the share other packs do, and none of the 96 coded packs in that white's neighborhood promises luxury. Of the 91 pairs of lifestyle palettes, 33 are no further apart than random groups of the same sizes.</p>
+
         <h3>What this cannot tell you</h3>
-        <p>The data describes the colors brands put on packs and the qualities their words claim. It does not measure what shoppers perceive, feel or buy. Many colors are dictated by flavors and ingredients rather than by aspiration, small groups of packs are reported only with their sizes, and the sample, while varied, is not a random draw of everything on sale.</p>
+        <p>The data describes the colors brands put on packs and the qualities their words claim. It does not measure what shoppers perceive, feel or buy, and shoppers may well read colors in ways this data cannot show. Many colors are dictated by flavors and ingredients rather than by aspiration, small groups are reported with their sizes, and the sample, while varied, is not a random draw of everything on sale. Individual products shown in the story are illustrations, chosen because they are telling, and are not evidence on their own.</p>
       </div>
     </details>
   </div>
