@@ -8,9 +8,11 @@ The site is static. Open `index.html` in a browser, or serve the folder with `py
 
 ## Files
 
-- `index.html`: the article, in eight acts, with the methodology in an expandable section at the end
-- `css/v5.css`: styles
+- `index.html`: the article, told as one investigation that starts from a single shampoo bottle, with the methodology in an expandable section at the end
+- `css/v5.css`, `css/story.css`: styles
+- `js/story.js`: the opening product dissection, the lavender trail, the greens sequence, color biographies and interludes
 - `js/core.js`: shared helpers and the enriched pack table; `js/acts1.js`: package experiment, product wall, shade explorer; `js/acts2.js`: specificity map, doppelgängers, model chart; `js/acts3.js`: lifestyle lookbook, seasons, Build Your Own Brand, methodology figures
+- `data/story.js`: curated findings for the story (hero palette, shade neighborhoods, biographies, coherence of promises and aisles), written by `analysis/eda/story_data.py`; `img/feat/`: larger photos of featured packs and the hero's color-region overlays from `analysis/eda/story_hero.py`
 - `data/data.js`: packs, measured palettes and final claim codes; `data/v5.js`: results of the analyses below; `data/findings.js`: aisle summaries and method examples; `data/claims.csv`: claim codes per pack
 - `analysis/eda/`: the analyses behind the story, including shade neighbourhood tests with aisle and brand controls and Benjamini–Hochberg correction, aisle specificity, lifestyle palettes, season clusters, doppelgänger pairs, brand-grouped models, and `export_site.py`, which writes `data/v5.js`
 - `img/`: pack photo sprites and method images

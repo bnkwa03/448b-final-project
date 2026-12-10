@@ -63,15 +63,16 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  const clg=d3.groups(ALL,rare).map(([q,v])=>({name:q||"no coded claims",items:v.slice().sort(cmp),neu:v.filter(p=>["white","grey","black"].includes(p.leadFam)).length/v.length,q}));
  const order=["innocence","tranquility","luxury","sophistication","strength","comfort","purity","nostalgia","excitement","effectiveness","trust","indulgence","health","naturalness",null];
  clg.sort((a,b)=>order.indexOf(a.q)-order.indexOf(b.q));
- const L={};
- L[0]=()=>({pos:grid(packs,47,0,10,W/47)});
- L[1]=()=>({pos:grid(packs.slice().sort(cmp),47,0,10,W/47)});
- L[2]=()=>{const r=rows(cats.concat([{name:"Other product types",items:otherC.sort(cmp),neu:null}]));r.labs.forEach((l,i)=>{const c=cats[i];l.note=c?pct(c.neu)+" neutral":"";});return r;};
- L[3]=()=>{const r=rows(clg);r.labs.forEach((l,i)=>{l.note=pct(clg[i].neu)+" neutral";});return r;};
- L[4]=()=>{const x=d3.scaleLinear().domain([0,0.14]).range([60,W-20]).clamp(true),y=d3.scaleLinear().domain([0.2,0.95]).range([H-40,20]).clamp(true);const pos=new Map();ALL.forEach(p=>pos.set(p.id,[x(p.C||0)-3.5,y(p.L||0.5)-3.5,7]));return{pos,scatter:{x,y}};};
- let cur=-1;
- function go(s){if(s===cur)return;cur=s;const r=L[s]();
-  rects.transition().duration(900).delay((p,i)=>s===4?0:(i%47)*4).attr("x",p=>r.pos.get(p.id)[0]).attr("y",p=>r.pos.get(p.id)[1]).attr("width",p=>r.pos.get(p.id)[2]).attr("height",p=>r.pos.get(p.id)[2]).style("opacity",1);
+ const L={};const LAV=new Set(window.STORY.lav.members.map(m=>m.id));
+ L[0]=()=>({pos:grid(packs,47,0,10,W/47),hl:p=>LAV.has(p.id)});
+ L[1]=()=>({pos:grid(packs.slice().sort(cmp),47,0,10,W/47),hl:p=>["white","grey","black"].includes(p.leadFam)});
+ L[2]=()=>({pos:grid(packs.slice().sort(cmp),47,0,10,W/47),hl:p=>p.leadFam==="green"});
+ L[3]=()=>{const r=rows(cats.concat([{name:"Other product types",items:otherC.sort(cmp),neu:null}]));r.labs.forEach((l,i)=>{const c=cats[i];l.note=c?pct(c.neu)+" neutral":"";});return r;};
+ L[4]=()=>{const r=rows(clg);r.labs.forEach((l,i)=>{l.note=pct(clg[i].neu)+" neutral";});return r;};
+ L[5]=()=>{const x=d3.scaleLinear().domain([0,0.14]).range([60,W-20]).clamp(true),y=d3.scaleLinear().domain([0.2,0.95]).range([H-40,20]).clamp(true);const pos=new Map();ALL.forEach(p=>pos.set(p.id,[x(p.C||0)-3.5,y(p.L||0.5)-3.5,7]));return{pos,scatter:{x,y}};};
+ let cur=-1,cur0=-1;
+ function go(s){if(s===cur)return;cur0=cur;cur=s;const r=L[s]();
+  rects.transition().duration(900).delay((p,i)=>s===5||(cur0===s-1&&s<=2)?0:(i%47)*4).attr("x",p=>r.pos.get(p.id)[0]).attr("y",p=>r.pos.get(p.id)[1]).attr("width",p=>r.pos.get(p.id)[2]).attr("height",p=>r.pos.get(p.id)[2]).style("opacity",p=>r.hl?(r.hl(p)?1:0.13):1);
   ann.selectAll("*").remove();
   if(r.labs){ann.selectAll("text.l").data(r.labs).join("text").attr("class","wall-lab").attr("x",r.lw-10).attr("y",d=>d.y).attr("text-anchor","end").text(d=>`${d.t} (${d.n})`).style("opacity",0).transition().delay(500).style("opacity",1);
    ann.selectAll("text.n").data(r.labs).join("text").attr("class","wall-lab").attr("x",W-r.rw+10).attr("y",d=>d.y).text(d=>d.note).style("opacity",0).transition().delay(500).style("opacity",1);}
@@ -80,18 +81,25 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
    ax.append("text").attr("class","wall-lab").attr("x",60).attr("y",14).text("↑ lighter");
    ax.append("text").attr("class","wall-lab").attr("x",60).attr("y",H-12).text("muted");}
  }
- go(0);
- const io=new IntersectionObserver(es=>{es.forEach(e=>{if(e.isIntersecting){document.querySelectorAll("#wall-steps .step").forEach(s=>s.classList.toggle("on",s===e.target));go(+e.target.dataset.s);}});},{rootMargin:"-45% 0px -45% 0px"});
- document.querySelectorAll("#wall-steps .step").forEach(s=>io.observe(s));
+ K.scrolly("#wall-steps",go);
 })();
 
 /* ---------- III. fifty shades ---------- */
 (function(){
  const FH=window.FIND.pass.famhex;
  const fams=["green","blue","red","yellow","orange","brown","pink","purple","teal","white","grey","black"];
- let F="green",pinned=null,shown=null;
+ let F="green",pinned=null,shown=null,why=null;
+ const PRE=[["#AD90C6","The most loyal shade","Alaffia's lavender. Its brands sell shampoo 6.7 times as often as the shelf, the strongest aisle concentration of any shade."],
+  ["#37685F","Chocolate's teal","A dusty teal whose favorite aisle, five times over, is chocolate. Most of them are mint or dark bars."],
+  ["#BEC6CF","Calm, almost","The pale blue-grey of tranquility, the strongest shade and promise pairing in the data, which still falls short of the correction."],
+  ["#6C4434","Brown means chocolate","Indulgence is common here, but mostly because of the aisles this brown lives in."],
+  ["#E3E1DC","Goes everywhere","Plain white spreads across more aisles than almost any shade, and never once appears on a pack that promises luxury."],
+  ["#E8C059","A biscuit gold","A warm gold whose brands sell biscuits four times as often as the shelf."]];
+ $("#presets").innerHTML=PRE.map(([h,t])=>`<button class="preset" data-h="${h}"><i style="background:${h}"></i><span><b>${t}</b>${h}</span></button>`).join("");
+ document.querySelectorAll("#presets .preset").forEach((b,i)=>b.onclick=()=>{K.shadeGo(PRE[i][0],PRE[i][2]);document.querySelectorAll("#presets .preset").forEach(x=>x.classList.toggle("on",x===b));});
  $("#fams").innerHTML=fams.map(f=>`<button class="pill${f===F?" on":""}" data-f="${f}"><i style="background:${FH[f]}"></i>${f}</button>`).join("");
- document.querySelectorAll("#fams button").forEach(b=>b.onclick=()=>{F=b.dataset.f;document.querySelectorAll("#fams button").forEach(x=>x.classList.toggle("on",x===b));pinned=null;build();});
+ const setF=f=>{F=f;document.querySelectorAll("#fams button").forEach(x=>x.classList.toggle("on",x.dataset.f===f));};
+ document.querySelectorAll("#fams button").forEach(b=>b.onclick=()=>{setF(b.dataset.f);pinned=null;why=null;build();});
  const R=0.06,MC=0.10;
  // pre-extract colours with family
  const COLS=[];for(const p of ALL)for(const c of p.pal){if(c[4]<0.05)continue;COLS.push({p,lab:[c[1],c[2],c[3]],cov:c[4],f:fam(c[1],c[2],c[3])});}
@@ -112,14 +120,15 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   $("#shade-l").textContent=neutral?"cooler":"← hue";$("#shade-r").textContent=neutral?"warmer":"hue →";
   const near=e=>{const[px,py]=d3.pointer(e,svg.node());return d3.least(cells,c=>Math.hypot(X(c)-px,Y(c)-py));};
   let drag=false;
-  svg.on("pointerdown",e=>{drag=true;svg.node().setPointerCapture(e.pointerId);pin(near(e));}).on("pointermove",e=>{const c=near(e);if(drag)pin(c);else preview(c);}).on("pointerup",()=>drag=false)
+  svg.on("pointerdown",e=>{drag=true;svg.node().setPointerCapture(e.pointerId);pin(near(e));document.querySelectorAll("#presets .preset").forEach(x=>x.classList.remove("on"));}).on("pointermove",e=>{const c=near(e);if(drag)pin(c);else preview(c);}).on("pointerup",()=>drag=false)
    .on("mouseleave",()=>{hov.style("opacity",0);if(pinned)preview(pinned);});
   svg.on("keydown",e=>{if(!pinned)return;const dx={ArrowLeft:-1,ArrowRight:1}[e.key]||0,dy={ArrowUp:1,ArrowDown:-1}[e.key]||0;if(!dx&&!dy)return;e.preventDefault();
    const tx=pinned.x+dx,ty=pinned.y+dy;const c=cells.find(k=>k.x===tx&&k.y===ty)||d3.least(cells.filter(k=>k!==pinned&&(dx?Math.sign(k.x-pinned.x)===dx:Math.sign(k.y-pinned.y)===dy)),k=>Math.hypot(k.x-tx,k.y-ty));if(c)pin(c);});
   pin(d3.greatest(cells,c=>c.n));
  }
+ K.shadeGo=(hex,w)=>{const lab=K.toLab(hex);setF(fam(...lab));build();const c=d3.least(cells,k=>dE(k.lab,lab));why=w||null;pin(c,true);};
  function preview(c){if(c===shown)return;shown=c;hov.attr("x",X(c)-cs/2).attr("y",Y(c)-cs/2).style("opacity",c===pinned?0:1);requestAnimationFrame(()=>panel(c));}
- function pin(c){pinned=c;ring.attr("x",X(c)-cs/2).attr("y",Y(c)-cs/2);hov.style("opacity",0);shown=null;preview(c);}
+ function pin(c,keep){if(!keep)why=null;pinned=c;ring.attr("x",X(c)-cs/2).attr("y",Y(c)-cs/2);hov.style("opacity",0);shown=null;preview(c);}
  function panel(c){
   const m=[];for(const p of ALL){let best=null;for(const d of p.pal){if(d[4]<MC)continue;const dd=dE(c.lab,[d[1],d[2],d[3]]);if(dd<=R&&(!best||dd<best.d))best={d:dd,hex:d[0]};}if(best)m.push({p,...best});}
   m.sort((a,b)=>a.d-b.d);const ps=m.map(x=>x.p),coded=ps.filter(p=>p.coded&&p.cl.length),brands=new Set(ps.map(p=>p.bn)).size;
@@ -127,6 +136,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   sp.append("div").attr("class","sp-big").style("background",c.hex);
   sp.append("div").attr("class","sp-hex").text(c.hex);
   sp.append("div").attr("class","sp-n").text(`${ps.length} packs from ${brands} brands${c===pinned?"":" · preview, click to keep"}`);
+  if(why&&c===pinned)sp.append("p").attr("class","why").text(why);
   if(coded.length<15){sp.append("p").attr("class","caveat").text(`Only ${coded.length} of these packs have coded claims, which is too few to describe. Try a larger tile.`);}
   else{
    const rows=QS.map(q=>{const k=coded.filter(p=>p.cl.includes(q)).length,ex=d3.sum(coded,p=>(V.catExp[p.c]||{})[q]||BASEQ[q]);return{q,k,s:k/coded.length,b:BASEQ[q],r:ex?k/ex:0};}).sort((a,b)=>b.s-a.s);
@@ -155,6 +165,6 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   for(const x of first.concat(rest).slice(0,12)){const t=gr.append("div").attr("class","tile");tile(t.node(),x.p);t.on("mousemove",e=>packTip(e,x.p)).on("mouseleave",hide);}
   sp.append("p").attr("class","caveat").text("Small groups swing a lot by chance. Across all 80 shade neighborhoods, no shade and claim pairing survives a correction for multiple testing once aisle and brand are accounted for.");
  }
- build();
+ build();K.shadeGo("#AD90C6",PRE[0][2]);document.querySelector("#presets .preset").classList.add("on");
 })();
 })();
