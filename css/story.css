@@ -291,3 +291,5 @@ details.more{margin-top:14px}details.more p{font-size:13px;color:var(--ink2);mar
   .families{grid-template-columns:repeat(2,1fr)}
 }
 @media (max-width:900px){#open-stage.lav{grid-template-columns:0 minmax(0,1fr);gap:0}#open-stage.lav .bottle{opacity:0}}
+
+.credits{padding:10px 0 20px}.credits h3{font-size:22px;margin:0 0 10px}.credits p{font-size:14.5px}
