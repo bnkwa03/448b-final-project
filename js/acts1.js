@@ -2,7 +2,7 @@
 const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,packTip}=K;
 
 /* ---------- hero mosaic ---------- */
-(function(){const el=$("#hero-bg");const ps=d3.shuffle(ALL.slice()).slice(0,520);el.innerHTML=ps.map(p=>`<i style="background:${p.lead}"></i>`).join("");})();
+(function(){const el=$("#hero-bg");const sh=d3.shuffle(ALL.slice());const R=34,N=70;let h="";for(let r=0;r<R;r++){const row=d3.range(N).map(i=>sh[(r*N+i)%sh.length]).map(p=>`<i style="background:${p.lead}"></i>`).join("");h+=`<div class="hrow${r%2?" rev":""}" style="animation-duration:${150+(r%5)*25}s">${row}${row}</div>`;}el.innerHTML=h;})();
 
 /* ---------- I. the package lab ---------- */
 (function(){

@@ -182,3 +182,11 @@ h3.mid{font-size:clamp(26px,3.4vw,38px);line-height:1.1;margin:70px 0 16px;max-w
   .gcap{top:90px}
 }
 @media (max-width:900px){#follow-stage.bars .pcards{display:none}.fbars{top:42%}}
+
+/* hero rows drifting in opposite directions */
+.hero-bg{display:flex!important;flex-direction:column;gap:3px;grid-template-columns:none}
+.hrow{display:flex;gap:3px;width:max-content;animation:drift 180s linear infinite;will-change:transform}
+.hrow.rev{animation-direction:reverse}
+.hrow i{width:26px;height:26px;flex:none;border-radius:2px}
+@keyframes drift{from{transform:translateX(0)}to{transform:translateX(calc(-50% - 1.5px))}}
+@media (prefers-reduced-motion:reduce){.hrow{animation:none}}
