@@ -17,20 +17,20 @@ const matchPacks=(lab,R,mc)=>{const m=[];for(const p of ALL){let best=null;for(c
  const g=svg.selectAll("g.n").data(NB.slice().sort((a,b)=>b.n-a.n)).join("g").attr("class","n").attr("transform",d=>`translate(${x(d)},${y(d.L)})`).style("cursor","pointer");
  g.append("circle").attr("class","c").attr("r",d=>r(d.n)).attr("fill",d=>d.hex);
  g.append("circle").attr("class","ring").attr("r",d=>r(d.n)+4).attr("fill","none").attr("stroke","#efe9df").attr("stroke-width",1.6);
- g.on("mousemove",(e,d)=>show(e,`${sw(d.hex)}<b class="mono">${d.hex}</b><br>${d.n} packs from ${d.brands} brands<br>${d.cat?`${pct(d.catShare)} of its brands sell ${d.cat.toLowerCase()} (${d.catLift.toFixed(1)}× the shelf)`:""}`)).on("mouseleave",hide).on("click",(e,d)=>{sel=d;card();draw();});
+ g.on("mousemove",(e,d)=>show(e,`${sw(d.hex)}<b class="mono">${d.hex}</b><br>${d.n} products from ${d.brands} brands<br>${d.cat?`${pct(d.catShare)} of its brands sell ${d.cat.toLowerCase()} (${d.catLift.toFixed(1)}× the whole dataset)`:""}`)).on("mouseleave",hide).on("click",(e,d)=>{sel=d;card();draw();});
  function draw(){
   g.select("circle.c").transition().duration(400).style("opacity",d=>lens==="aisle"?(d.catQ<0.05?1:0.22):0.22).attr("stroke",d=>d===sel?"#fff":null).attr("stroke-width",2);
   g.select("circle.ring").transition().duration(400).style("opacity",d=>lens==="aisle"?(d.catQ<0.05?0.9:0):(minP(d)<0.002?0.7:0)).attr("stroke-dasharray",lens==="aisle"?null:"3 3");
-  $("#lens-note").textContent=lens==="aisle"?"Each circle is a shade neighborhood, sized by the number of packs that carry it. Ringed and solid shades are concentrated in one aisle more than chance allows, at a false discovery rate of 5%. Click any shade.":
-   "In this lens a shade would light up if its packs made some claim more often than their aisles and brands predict, beyond chance. None does. Dashed rings mark the closest calls, none of which survives the correction.";
+  $("#lens-note").textContent=lens==="aisle"?"Each circle is a shade neighborhood, sized by the number of products that carry it. Ringed and solid shades are concentrated in one aisle more than chance allows, at a false discovery rate of 5%. Click any shade.":
+   "In this lens a shade would light up if its products made some claim more often than their aisles and brands predict, beyond chance. None does. Dashed rings mark the closest calls, none of which survives the correction.";
  }
  function card(){
   const d=sel,c=d3.select("#spec-card").html("");
   c.append("div").attr("class","sp-big").style("background",d.hex).style("height","80px");
   c.append("div").attr("class","sp-hex").text(d.hex);
-  c.append("div").attr("class","sp-n").text(`${d.n} packs from ${d.brands} brands`);
+  c.append("div").attr("class","sp-n").text(`${d.n} products from ${d.brands} brands`);
   c.append("h4").text("Aisle");
-  c.append("p").style("font-size","14px").style("margin","0").style("color","var(--ink2)").text(d.cat?`${pct(d.catShare)} of the brands that use it sell ${d.cat.toLowerCase()}, ${d.catLift.toFixed(1)} times that aisle's share of the shelf. ${d.catQ<0.05?"That concentration is beyond chance.":"That could be chance."}`:"");
+  c.append("p").style("font-size","14px").style("margin","0").style("color","var(--ink2)").text(d.cat?`${pct(d.catShare)} of the brands that use it sell ${d.cat.toLowerCase()}, ${d.catLift.toFixed(1)} times that aisle's share of the whole dataset. ${d.catQ<0.05?"That concentration is beyond chance.":"That could be chance."}`:"");
   c.append("h4").text("Claims");
   const cl=Object.entries(d.claims).map(([q,v])=>({q,s:v[0],l:v[1],p:v[3]})).sort((a,b)=>b.s-a.s);
   const top=cl.slice(0,3).map(o=>`${o.q} ${pct(o.s)}`).join(", ");
@@ -48,7 +48,7 @@ const matchPacks=(lab,R,mc)=>{const m=[];for(const p of ALL){let best=null;for(c
 (function(){
  const A=V.models.aisle,C=V.models.claims;
  const groups=[{t:"Predicting the product type",rows:[["Picking at random",0.25,"b"],["Knows only which aisles are common",A.freq,"b"],["Given the 12 color families",A.family,"c"],["Given 80 shade neighborhoods",A.fine80,"c"],["Given whole palettes",A.palette,"c"]]},
-  {t:"Predicting a claim the pack makes",rows:[["Picking at random",0.25,"b"],["Knows only which claims are common",C.freq[0],"b"],["Given the 12 color families",C.family[0],"c"],["Given 80 shade neighborhoods",C.fine80[0],"c"],["Given whole palettes",C.palette[0],"c"],["Given the product type",C.cat[0],"a"],["Product type and color families",C["cat+family"][0],"ac"],["Product type and 80 shades",C["cat+fine80"][0],"ac"],["Product type and 160 shades",C["cat+fine160"][0],"ac"],["Product type and whole palettes",C["cat+palette"][0],"ac"]]}];
+  {t:"Predicting a claim the product makes",rows:[["Picking at random",0.25,"b"],["Knows only which claims are common",C.freq[0],"b"],["Given the 12 color families",C.family[0],"c"],["Given 80 shade neighborhoods",C.fine80[0],"c"],["Given whole palettes",C.palette[0],"c"],["Given the product type",C.cat[0],"a"],["Product type and color families",C["cat+family"][0],"ac"],["Product type and 80 shades",C["cat+fine80"][0],"ac"],["Product type and 160 shades",C["cat+fine160"][0],"ac"],["Product type and whole palettes",C["cat+palette"][0],"ac"]]}];
  const W=1000,lw=300,rw=80,rh=26;let y=0;const lay=[];groups.forEach(g=>{lay.push({h:g.t,y});y+=40;g.rows.forEach(r=>{lay.push({r,y});y+=rh;});y+=24;});
  const x=d3.scaleLinear().domain([0,1]).range([lw,W-rw]);
  const s=d3.select("#models").append("svg").attr("viewBox",`0 0 ${W} ${y+20}`);

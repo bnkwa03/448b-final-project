@@ -29,10 +29,10 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
   <div data-p="2">${H.pal.slice(0,4).map((c,i)=>`<div class="crow" data-i="${i}"><i style="background:${c[0]}"></i><div><b>${c[0]}</b>${pct(c[1])}, ${NAMES[i]}</div></div>`).join("")}
    <div class="palbar" style="height:56px;margin-top:6px">${H.pal.map(c=>`<i style="flex:${c[1]};background:${c[0]}"></i>`).join("")}</div>
    <button class="xbtn">Explore this lavender ↓</button></div>
-  <div data-p="3"><div class="aisle-strip"><div class="as-bar">${top3.map(([c,n])=>`<i class="${c==="Shampoo"?"hl":""}" style="flex:${n}"><span>${c} ${n}</span></i>`).join("")}<i style="flex:${rest}"><span>Other ${rest}</span></i></div><p>The 22 lavender products, by aisle. Shampoo shows up about seven times more often here than on the shelf as a whole.</p></div>
+  <div data-p="3"><div class="aisle-strip"><div class="as-bar">${top3.map(([c,n])=>`<i class="${c==="Shampoo"?"hl":""}" style="flex:${n}"><span>${c} ${n}</span></i>`).join("")}<i style="flex:${rest}"><span>Other ${rest}</span></i></div><p>The 22 lavender products, by aisle. Shampoo shows up about seven times more often here than among all products.</p></div>
    <div class="lcards">${CARDS.map(p=>`<div class="lc${p.sh?" sh":""}"><div class="im"><img src="${p.img}" alt="${esc(p.b)} ${esc(p.n)}" loading="lazy"></div><div class="t"><i style="background:${p.m}"></i><span class="mono">${p.m}</span></div><div class="t2">${esc(title(p.b))} · ${esc(p.c.toLowerCase())}</div><div class="cl">${chips(p.q)}</div></div>`).join("")}</div></div>
  </div>`;
- st.querySelector(".xbtn").onclick=()=>K.goShade("#A98DCD","Alaffia's lavender. Its brands sell shampoo about seven times as often as the shelf does.");
+ st.querySelector(".xbtn").onclick=()=>K.goShade("#A98DCD","Alaffia's lavender. Its brands sell shampoo about seven times as often as brands across the whole dataset do.");
  const B=$("#bottle"),ovs=[...B.querySelectorAll(".ov")],mks=[...B.querySelectorAll(".mk")],panes=[...st.querySelectorAll(".mside>div")],rows=[...st.querySelectorAll(".crow")];
  let timers=[];
  K.scrolly("#open-steps",s=>{

@@ -9,10 +9,10 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  const PAL={luxury:["#4A5433","#E8C059","#CA3C68"],health:["#D6CDC0","#AFAAA4","#E37637"],effectiveness:["#E3E1DC","#6F7084","#63ABD2"],tranquility:["#BEC6CF","#AFAAA4","#5A51BA"]};
  const N={luxury:V.life.luxury.n,health:V.life.health.n,effectiveness:V.life.effectiveness.n,tranquility:V.life.tranquility.n};
  const NOTE={
-  luxury:"Luxury packs lean toward golds, olives and raspberry, and almost never use plain white.",
-  health:"Packs that claim health lean toward pale stone greys with an orange accent, although no shade appears on them even twice as often as on other packs.",
-  effectiveness:"Packs that promise effectiveness lean toward cool greys, off-white and clear blue, and use brick red about a third as often as other packs.",
-  tranquility:"Packs that claim tranquility use a pale blue-grey nearly four times as often as other packs, with violet accents."};
+  luxury:"Luxury products lean toward golds, olives and raspberry, and almost never use plain white.",
+  health:"Products that claim health lean toward pale stone greys with an orange accent, although no shade appears on them even twice as often as on other products.",
+  effectiveness:"Products that promise effectiveness lean toward cool greys, off-white and clear blue, and use brick red about a third as often as other products.",
+  tranquility:"Products that claim tranquility use a pale blue-grey nearly four times as often as other products, with violet accents."};
  const order=["tranquility","luxury","effectiveness","health"]; // fixed, so letters do not hint
  const Qs=[{q:"Which one feels the most luxurious?",t:"luxury"}];
  let qi=0;
@@ -31,7 +31,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   if(!picked){R.innerHTML="";return;}
   const L="ABCD"[order.indexOf(picked)];
   if(Q.t){const T="ABCD"[order.indexOf(Q.t)];R.innerHTML=(picked===Q.t?`Yes. ${L} is painted in the colors of products that promise luxury. `:`You picked ${L}, the colors of products promising ${picked}. Luxury was ${T}. `)+NOTE[Q.t];}
-  else R.innerHTML=`No pack on the shelf claims to have its life together, which is rather the point. You picked ${L}, built from packs that claim ${picked}. ${NOTE[picked]}`;
+  else R.innerHTML=`No product claims to have its life together, which is rather the point. You picked ${L}, built from products that claim ${picked}. ${NOTE[picked]}`;
  }
  render();
 })();
@@ -85,11 +85,11 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  const FH=window.FIND.pass.famhex;
  const fams=["green","blue","red","yellow","orange","brown","pink","purple","teal","white","grey","black"];
  let F="green",pinned=null,shown=null,why=null;
- const PRE=[["#AD90C6","Shampoo lavender","Alaffia's lavender. Its brands sell shampoo about seven times as often as the shelf does."],
+ const PRE=[["#AD90C6","Shampoo lavender","Alaffia's lavender. Its brands sell shampoo about seven times as often as brands across the whole dataset do."],
   ["#BEC6CF","Calm grey","The closest any shade comes to a mood. Products promising calm use this pale blue-grey about four times as often as others, though even this could be chance."],
   ["#6C4434","Chocolate brown","More than half of these products promise indulgence. That is mostly because they are cereals, ice creams and biscuits."],
   ["#E3E1DC","Plain white","It goes everywhere, except onto products that promise luxury."],
-  ["#E8C059","Biscuit gold","A warm gold that biscuit brands use about four times as often as the rest of the shelf."]];
+  ["#E8C059","Biscuit gold","A warm gold that biscuit brands use about four times as often as the rest of the dataset."]];
  $("#presets").innerHTML=PRE.map(([h,t])=>`<button class="preset" data-h="${h}"><i style="background:${h}"></i><span><b>${t}</b>${h}</span></button>`).join("");
  document.querySelectorAll("#presets .preset").forEach((b,i)=>b.onclick=()=>{K.shadeGo(PRE[i][0],PRE[i][2]);document.querySelectorAll("#presets .preset").forEach(x=>x.classList.toggle("on",x===b));});
  $("#fams").innerHTML=fams.map(f=>`<button class="pill${f===F?" on":""}" data-f="${f}"><i style="background:${FH[f]}"></i>${f}</button>`).join("");
@@ -145,7 +145,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   const rows=QS.map(q=>{const k=coded.filter(p=>p.cl.includes(q)).length,ex=d3.sum(coded,p=>(V.catExp[p.c]||{})[q]||BASEQ[q]);return{q,k,s:k/coded.length,b:BASEQ[q],r:ex?k/ex:0};}).sort((a,b)=>b.s-a.s);
   sp.append("h4").text("What they promise most");
   for(const r of rows.slice(0,3)){const d=sp.append("div").attr("class","cb");d.append("span").text(r.q);const b=d.append("span").attr("class","b");b.append("i").style("width",(r.s*100)+"%");b.append("em").style("left",(r.b*100)+"%");d.append("span").attr("class","v").text(pct(r.s));}
-  sp.append("div").attr("class","sp-n").style("font-size","12px").html(`The <span style="color:#e0a96d">tick</span> is the whole shelf.`);
+  sp.append("div").attr("class","sp-n").style("font-size","12px").html(`The <span style="color:#e0a96d">tick</span> is all products.`);
   const det=sp.append("details").attr("class","more");det.append("summary").text("More about this shade");
   const ups=rows.filter(r=>r.k>=5&&r.r>=1.4).sort((a,b)=>b.r-a.r).slice(0,3);
   det.append("p").text(ups.length?`Compared with what their aisles would predict, these products promise ${ups.map(r=>`${r.q} ${r.r.toFixed(1)} times as often`).join(", ")}. With this many shades to compare, gaps like these often turn up by chance, and none of them survives a correction for testing every shade.`:"Nothing these products promise stands out once you account for their aisles.");
@@ -153,7 +153,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   const base=new Map();for(const p of ALL)for(const l of new Set(p.lab))base.set(l,(base.get(l)||0)+1);
   const words=[...lc].filter(([l,k])=>k>=4).map(([l,k])=>({l,k,r:(k/ps.length)/(base.get(l)/ALL.length)})).filter(w=>w.r>=1.8).sort((a,b)=>b.r-a.r).slice(0,4);
   if(words.length)det.append("p").text(`Labels printed more often than usual: ${words.map(w=>`${w.l} (${w.r.toFixed(1)}×)`).join(", ")}.`);
-  det.append("p").attr("class","caveat").text(`Based on ${coded.length} products with readable promises. Shades count as the same when their OKLab distance is under 0.06 and they cover at least a tenth of the pack.`);
+  det.append("p").attr("class","caveat").text(`Based on ${coded.length} products with readable promises. Shades count as the same when their OKLab distance is under 0.06 and they cover at least a tenth of the product.`);
  }
  build();K.shadeGo("#AD90C6",PRE[0][2]);document.querySelector("#presets .preset").classList.add("on");
 })();

@@ -31,13 +31,13 @@
       <div class="step" data-s="1"><div class="card">I sorted promises like these into a short list of lifestyles. This bottle is selling three of them, a more <b>natural</b> life, one you can <b>trust</b>, and a bit of <b>comfort</b>.</div></div>
       <div class="step" data-s="2"><div class="card">Then I measured its colors. Software cut the bottle out of the photo and sorted every pixel into a handful of colors. Two thirds of the bottle is one lavender, <span class="hx" style="--c:#A98DCD">#A98DCD</span>.</div></div>
       <div class="step" data-s="3"><div class="card">I did this for 1,410 products, and then I went looking for that lavender. It turns up on more shampoo, as you would expect. It also turns up on <b>double chocolate cookies</b>, two <b>protein bars</b> and a <b>cherry yogurt</b>.</div></div>
-      <div class="step" data-s="4"><div class="card">So does the lavender sell a lifestyle? Not really. Its products promise all sorts of things, in about the same mix as everything else on the shelf. What they share is an aisle. Lavender is, first of all, <b>the color of shampoo</b>.</div></div>
+      <div class="step" data-s="4"><div class="card">So does the lavender sell a lifestyle? Not really. Its products promise all sorts of things, in about the same mix as everything else in the dataset. What they share is an aisle. Lavender is, first of all, <b>the color of shampoo</b>.</div></div>
     </div>
     <div class="sticky"><div class="stage" id="open-stage" aria-label="The Alaffia shampoo bottle taken apart, then the products that share its lavender"></div></div>
   </div>
   <div class="wrap"><details class="aside"><summary>How the colors and promises were measured</summary>
-    <p>Photos come from Open Food Facts and Open Beauty Facts, two databases built by shoppers. A segmentation model separated each pack from its background, and its pixels were grouped into up to ten colors, each with its share of the pack. Colors count as the same shade when they are close in OKLab, a color space built so that equal distances look about equally different. The lavender's 22 products each carry that shade on at least 8% of their surface.</p>
-    <p>Promises were sorted into twenty lifestyle qualities using each pack's words, 87 packs by me and the rest by an AI model reading the text, or a greyscale photo when the text was thin, so that color could not sway it. Five of the lavender's 22 brands sell shampoo, about seven times shampoo's share of the shelf, which is beyond chance. One promise, trust, looked overrepresented at first (7 of 21 packs against 15% of the shelf), but it did not survive a correction for testing 1,092 shade and promise pairings at once.</p>
+    <p>Photos come from Open Food Facts and Open Beauty Facts, two databases built by shoppers. A segmentation model separated each product from its background, and its pixels were grouped into up to ten colors, each with its share of the product. Colors count as the same shade when they are close in OKLab, a color space built so that equal distances look about equally different. The lavender's 22 products each carry that shade on at least 8% of their surface.</p>
+    <p>Promises were sorted into twenty lifestyle qualities using each product's words, 87 products by me and the rest by an AI model reading the text, or a greyscale photo when the text was thin, so that color could not sway it. Five of the lavender's 22 brands sell shampoo, about seven times shampoo's share of the whole dataset, which is beyond chance. One promise, trust, looked overrepresented at first (7 of 21 products against 15% of all products), but it did not survive a correction for testing 1,092 shade and promise pairings at once.</p>
   </details></div>
 </section>
 
@@ -103,7 +103,7 @@
     <div class="prose" style="margin-top:40px"><p>Now forget aisles. Pick a better life and see a cart of real products that promise it, along with the colors of every product making that promise.</p></div>
     <div class="wants" id="look-words"></div>
     <div class="look" id="look-boards"></div>
-    <div class="prose" style="margin-top:34px"><p>Fill a few carts and you will notice that every better life looks a lot like the shelf as a whole. A few shades lean one way, like that pale blue-grey for calm. But no promise has a look of its own. Products that make the same promise look no more alike than a random handful from the store. Aisles are different, and 8 of the 23 do look more alike than chance.</p></div>
+    <div class="prose" style="margin-top:34px"><p>Fill a few carts and you will notice that every better life looks a lot like all the products put together. A few shades lean one way, like that pale blue-grey for calm. But no promise has a look of its own. Products that make the same promise look no more alike than a random handful from the store. Aisles are different, and 8 of the 23 do look more alike than chance.</p></div>
 
     <h3 class="mid">So I gave the supermarket a color analysis.</h3>
     <div class="prose"><p>People get sorted into seasons by how warm, light and bright their best colors are. I asked a computer to sort the products the same way, without telling it what to look for. Four families came back. They are not lifestyles, and plenty of products sit on the border between two.</p></div>
@@ -126,7 +126,7 @@
       <div class="ctl" id="b-ctl"></div>
       <div class="stage-b"><svg id="b-pack" viewBox="0 0 360 420" role="img" aria-label="Your package"></svg>
         <div class="regions" id="b-regions"></div>
-        <div class="prop"><label>How much of the pack is the main color <input type="range" id="b-prop" min="40" max="85" value="66"></label></div>
+        <div class="prop"><label>How much of the product is the main color <input type="range" id="b-prop" min="40" max="85" value="66"></label></div>
       </div>
       <div class="side" id="b-side"></div>
     </div>
@@ -145,42 +145,42 @@
       <div class="mtabs"><button class="pill on" data-t="colors">Reading the colors</button><button class="pill" data-t="claims">Reading the claims</button></div>
       <div id="m-colors" class="mgrid">
         <div class="msteps" id="mc-steps">
-          <button data-step="0" class="on"><b>1. The photo</b>A shopper's photo, often with a shelf, hand or table around the pack. Blurry and dark photos were screened out, leaving 1,410 of 2,490 sampled products.</button>
-          <button data-step="1"><b>2. The outline</b>A segmentation model cuts the pack away from its background. I checked 145 outlines by eye, and the outline was correct for 45 of the 49 photos in the verified set.</button>
-          <button data-step="2"><b>3. The palette</b>Every pixel inside the outline is converted to OKLab and grouped into at most ten colors, each keeping its share of the pack's area.</button>
+          <button data-step="0" class="on"><b>1. The photo</b>A shopper's photo, often with a shelf, hand or table around the product. Blurry and dark photos were screened out, leaving 1,410 of 2,490 sampled products.</button>
+          <button data-step="1"><b>2. The outline</b>A segmentation model cuts the product away from its background. I checked 145 outlines by eye, and the outline was correct for 45 of the 49 photos in the verified set.</button>
+          <button data-step="2"><b>3. The palette</b>Every pixel inside the outline is converted to OKLab and grouped into at most ten colors, each keeping its share of the product's area.</button>
         </div>
         <div class="mstage"><div id="mc-view"></div><div class="mpick" id="mc-pick"></div></div>
       </div>
       <div id="m-claims" class="mgrid" hidden>
         <div class="msteps" id="mq-steps">
-          <button data-step="0" class="on"><b>1. The words</b>Each record holds the pack's name, the claims and labels shoppers entered, sometimes a description, and text read automatically from the front photo.</button>
-          <button data-step="1"><b>2. The photo, without color</b>Where a record held too little text, which was true of 733 packs, the claims were read from the front photo converted to greyscale, so that its colors could not influence the reading.</button>
+          <button data-step="0" class="on"><b>1. The words</b>Each record holds the product's name, the claims and labels shoppers entered, sometimes a description, and text read automatically from the front photo.</button>
+          <button data-step="1"><b>2. The photo, without color</b>Where a record held too little text, which was true of 733 products, the claims were read from the front photo converted to greyscale, so that its colors could not influence the reading.</button>
           <button data-step="2"><b>3. The qualities</b>The claims were sorted into twenty lifestyle qualities, and the words that justified each one were recorded beside it.</button>
         </div>
         <div class="mstage"><div id="mq-view"></div><div class="mpick" id="mq-pick"></div></div>
       </div>
       <div class="methodtext">
         <h3>Data and sample</h3>
-        <p>Products come from Open Food Facts and Open Beauty Facts, two open databases built by shoppers. I sampled 2,490 products with a front-of-pack photo across 33 food, beverage and personal care product types, and kept the 1,410 whose photos passed screening for blur and darkness. They come from 944 brands. Comparisons between aisles use the 23 product types with at least 20 packs.</p>
+        <p>Products come from Open Food Facts and Open Beauty Facts, two open databases built by shoppers. I sampled 2,490 products with a front-of-package photo across 33 food, beverage and personal care product types, and kept the 1,410 whose photos passed screening for blur and darkness. They come from 944 brands. Comparisons between aisles use the 23 product types with at least 20 products.</p>
         <h3>Colors</h3>
-        <p>Pixels inside each pack's outline were clustered in OKLab into at most ten colors with their shares of the pack's area. Photos were taken under uncontrolled lighting, which shifts measured color, so these are measurements of photos rather than brand specifications. Exact HEX values almost never repeat, so shades are treated as neighborhoods. The explorer gathers packs within an OKLab distance of 0.06 that cover at least 10% of the pack, and the statistics use k-means neighborhoods at 40, 80 and 160 shades, weighted by area. Results use 80, and the other two lead to the same conclusions.</p>
+        <p>Pixels inside each product's outline were clustered in OKLab into at most ten colors with their shares of the product's area. Photos were taken under uncontrolled lighting, which shifts measured color, so these are measurements of photos rather than brand specifications. Exact HEX values almost never repeat, so shades are treated as neighborhoods. The explorer gathers products within an OKLab distance of 0.06 that cover at least 10% of the product, and the statistics use k-means neighborhoods at 40, 80 and 160 shades, weighted by area. Results use 80, and the other two lead to the same conclusions.</p>
         <h3>Claims and their reliability</h3>
-        <p>Claims were coded into twenty lifestyle qualities for 1,331 packs. I coded 87 packs blind to color, and Claude, an AI model, coded the remaining 1,244 from each pack's text or, where the text was thin, from a greyscale photo. On the 86 packs coded by both, agreement was good for health (precision 0.84, recall 0.79), naturalness (0.77, 0.84) and trust (0.79, 0.90), and weaker for the other qualities, which should be read as exploratory. The AI codes come from a single coder. These are promises printed on packs, not what shoppers perceive.</p>
+        <p>Claims were coded into twenty lifestyle qualities for 1,331 products. I coded 87 products blind to color, and Claude, an AI model, coded the remaining 1,244 from each product's text or, where the text was thin, from a greyscale photo. On the 86 products coded by both, agreement was good for health (precision 0.84, recall 0.79), naturalness (0.77, 0.84) and trust (0.79, 0.90), and weaker for the other qualities, which should be read as exploratory. The AI codes come from a single coder. These are promises printed on products, not what shoppers perceive.</p>
 
         <h3>Which shades know their aisle, and which know their promise</h3>
-        <p>For each of the 78 shade neighborhoods with enough packs, I tested whether its brands cluster in one aisle (a one-sided binomial test on brands) and whether its packs make any promise more often than their aisles predict, with packs first averaged within brand. All tests were corrected with the Benjamini and Hochberg procedure. <b>31 of the 78</b> shades are concentrated in an aisle (5% false discovery rate). <b>None of the 1,092</b> shade and promise pairings survives (10% false discovery rate), and the 4.9% that looked notable beforehand matches what chance produces. Before aisle control, one pairing survives, chocolate brown <span class="sw" style="background:#6C4434"></span><span class="mono">#6C4434</span> with indulgence (47 of 84 packs, 56%, against 31%). The strongest near miss is pale blue-grey <span class="sw" style="background:#BEC6CF"></span><span class="mono">#BEC6CF</span> with tranquility (8 of 58, three times what aisles predict, q = 0.21).</p>
+        <p>For each of the 78 shade neighborhoods with enough products, I tested whether its brands cluster in one aisle (a one-sided binomial test on brands) and whether its products make any promise more often than their aisles predict, with products first averaged within brand. All tests were corrected with the Benjamini and Hochberg procedure. <b>31 of the 78</b> shades are concentrated in an aisle (5% false discovery rate). <b>None of the 1,092</b> shade and promise pairings survives (10% false discovery rate), and the 4.9% that looked notable beforehand matches what chance produces. Before aisle control, one pairing survives, chocolate brown <span class="sw" style="background:#6C4434"></span><span class="mono">#6C4434</span> with indulgence (47 of 84 products, 56%, against 31%). The strongest near miss is pale blue-grey <span class="sw" style="background:#BEC6CF"></span><span class="mono">#BEC6CF</span> with tranquility (8 of 58, three times what aisles predict, q = 0.21).</p>
         <div class="lens" id="lens"><button class="pill on" data-l="aisle">Shades that know their aisle</button><button class="pill" data-l="life">Shades that know their promise</button></div>
         <p class="note" id="lens-note"></p>
         <div class="spec"><div id="spec-map"></div><aside class="spec-card" id="spec-card"></aside></div>
 
         <h3>Green and naturalness</h3>
-        <p>Among the 749 packs that claim naturalness, 9.6% carry a green covering at least 10% of the pack, against 5.7% of other packs. The link depends on the aisle. Among sodas, 7 of 33 natural packs carry green against 2 of 33 others, and among yogurts, 2 of 45 against 3 of 24. These counts are small.</p>
+        <p>Among the 749 products that claim naturalness, 9.6% carry a green covering at least 10% of the product, against 5.7% of other products. The link depends on the aisle. Among sodas, 7 of 33 natural products carry green against 2 of 33 others, and among yogurts, 2 of 45 against 3 of 24. These counts are small.</p>
 
         <h3>Lookalikes</h3>
-        <p>Palette distance compares the four largest colors of two packs by area-weighted nearest-color distance in OKLab. Lookalike pairs are limited to packs with outlines checked by eye, from different aisles and different brands. Across the 100 closest pairs, promise overlap (Jaccard index) averages 24%, against 21% for random pairs from different aisles. The Aveeno and Native pair is from the same aisle, at a palette distance of 0.024.</p>
+        <p>Palette distance compares the four largest colors of two products by area-weighted nearest-color distance in OKLab. Lookalike pairs are limited to products with outlines checked by eye, from different aisles and different brands. Across the 100 closest pairs, promise overlap (Jaccard index) averages 24%, against 21% for random pairs from different aisles. The Aveeno and Native pair is from the same aisle, at a palette distance of 0.024.</p>
 
         <h3>Predicting promises and product types</h3>
-        <p>Logistic regression with five-fold cross-validation grouped by brand, so no brand appears in both training and testing. Accuracy is for choosing among four options, averaged over 20 random sets of wrong options per pack. Product-type models use 1,343 packs and promise models 1,268. For each color model the strength of regularization was chosen from three values, which can only flatter color.</p>
+        <p>Logistic regression with five-fold cross-validation grouped by brand, so no brand appears in both training and testing. Accuracy is for choosing among four options, averaged over 20 random sets of wrong options per product. Product-type models use 1,343 products and promise models 1,268. For each color model the strength of regularization was chosen from three values, which can only flatter color.</p>
         <div class="models" id="models"></div>
 
         <h3>Do promises have a look?</h3>
@@ -188,10 +188,10 @@
         <div class="coher" id="coher"></div>
 
         <h3>Lifestyle palettes</h3>
-        <p>Each lifestyle's palette reports each shade's average share of pack area for packs making a promise against packs that do not, with a 90% interval from resampling brands. These comparisons are descriptive and were not corrected for multiple comparisons. Packs that promise tranquility give 5.1% of their surface to <span class="mono">#BEC6CF</span>, against 1.2% for others. Packs that promise luxury give plain white <span class="mono">#E3E1DC</span> about a fifth of the share other packs do, and none of the 96 coded packs in that white's neighborhood promises luxury. Of the 91 pairs of lifestyle palettes, 33 are no further apart than random groups of the same sizes.</p>
+        <p>Each lifestyle's palette reports each shade's average share of product area for products making a promise against products that do not, with a 90% interval from resampling brands. These comparisons are descriptive and were not corrected for multiple comparisons. Products that promise tranquility give 5.1% of their surface to <span class="mono">#BEC6CF</span>, against 1.2% for others. Products that promise luxury give plain white <span class="mono">#E3E1DC</span> about a fifth of the share other products do, and none of the 96 coded products in that white's neighborhood promises luxury. Of the 91 pairs of lifestyle palettes, 33 are no further apart than random groups of the same sizes.</p>
 
         <h3>What this cannot tell you</h3>
-        <p>The data describes the colors brands put on packs and the qualities their words claim. It does not measure what shoppers perceive, feel or buy, and shoppers may well read colors in ways this data cannot show. Many colors are dictated by flavors and ingredients rather than by aspiration, small groups are reported with their sizes, and the sample, while varied, is not a random draw of everything on sale. Individual products shown in the story are illustrations, chosen because they are telling, and are not evidence on their own.</p>
+        <p>The data describes the colors brands put on products and the qualities their words claim. It does not measure what shoppers perceive, feel or buy, and shoppers may well read colors in ways this data cannot show. Many colors are dictated by flavors and ingredients rather than by aspiration, small groups are reported with their sizes, and the sample, while varied, is not a random draw of everything on sale. Individual products shown in the story are illustrations, chosen because they are telling, and are not evidence on their own.</p>
       </div>
     </details>
   </div>
@@ -199,7 +199,7 @@
 
 <section class="credits"><div class="wrap prose">
   <h3>Credits</h3>
-  <p>This project was completed individually by Bennie Nkwantabisa. Claude, an AI model by Anthropic, cleaned and scraped the separate source datasets to create the combined dataset used here, coded the lifestyle claims for most packs, as described in the methodology, and ran the statistical analysis, including the shade tests, the models and the clustering. I carried out the verification steps for the color measurements and the claim coding. I looked through the final dataset, reviewed my own observations alongside Claude's, and narrowed down what I wanted the article to focus on.</p>
+  <p>This project was completed individually by Bennie Nkwantabisa. Claude, an AI model by Anthropic, cleaned and scraped the separate source datasets to create the combined dataset used here, coded the lifestyle claims for most products, as described in the methodology, and ran the statistical analysis, including the shade tests, the models and the clustering. I carried out the verification steps for the color measurements and the claim coding. I looked through the final dataset, reviewed my own observations alongside Claude's, and narrowed down what I wanted the article to focus on.</p>
   <p>Claude assisted in building the visualizations and wrote the code that implements them. Because I worked alone, I focused on applying the course's principles of perception and the structural standards for creating visualizations to the design of the visuals and their interactions.</p>
 </div></section>
 
