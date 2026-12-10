@@ -3,156 +3,220 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>What kind of lifestyle is a color selling you?</title>
-<link rel="stylesheet" href="style.css">
-<link rel="stylesheet" href="v3.css">
-<link rel="stylesheet" href="dark.css">
-<link rel="stylesheet" href="layout.css">
+<title>The Color Analysis of Capitalism</title>
+<meta name="description" content="What if we gave consumer products the same color analysis we give ourselves? The colors and claims of 1,410 everyday products.">
+<link rel="stylesheet" href="css/v5.css">
 </head>
 <body>
+
 <header class="hero">
-  <h1>What kind of lifestyle is a color selling you?</h1>
-  <p class="dek">Packaging is often said to speak in color, with green standing for nature, black for luxury and pastels for gentleness. This explainer tests that idea against 1,410 real packs from 944 brands and 23 product types, measuring the colors in shoppers' photos and recording the lifestyle each pack claims in its own words. It finds that color mostly tells you which aisle you are standing in, and that the lifestyle is carried by the words on the pack.</p>
-  <div class="hero-stats">
-    <div><b>48%</b><span>of packs are led by white, grey or black</span></div>
-    <div><b>40%</b><span>of product types are predicted correctly by a model given only a pack's colors, against 31% for one that knows only which types are most common</span></div>
-    <div><b>0 points</b><span>are added by color to a model's prediction of a pack's claims once it knows the product type</span></div>
+  <div class="hero-bg" id="hero-bg" aria-hidden="true"></div>
+  <div class="wrap">
+    <p class="kick">1,410 products · 944 brands · 33 product types</p>
+    <h1>The Color Analysis of Capitalism</h1>
+    <p class="sub">What if we gave consumer products the same color analysis we give ourselves?</p>
+    <p class="byline">By Bennie Nkwantabisa</p>
   </div>
 </header>
 
-<section id="method" class="method">
-  <div class="sec-head"><span class="num">01</span><div><h2>How the packs were read</h2><p>The packs come from Open Food Facts and Open Beauty Facts, two open databases in which shoppers upload photos and details of the products they buy. Each pack was read twice, once for its colors and once for its claims, and the two readings were kept apart so that neither could influence the other.</p></div></div>
-  <div class="m-tabs" role="tablist">
-    <button class="on" data-t="colors" role="tab"><b>The colors</b><span>From the front photo to a measured palette</span></button>
-    <button data-t="claims" role="tab"><b>The claims</b><span>From the pack's words to lifestyle qualities</span></button>
+<!-- I -->
+<section class="act" id="lab">
+  <div class="wrap">
+    <p class="kick">I. You already speak this language</p>
+    <h2>Pick the one that feels right.</h2>
+    <div class="prose"><p>These four packages hold the same product. Only the colors differ. Answer a few quick questions, and after each one we will show you where each palette came from.</p></div>
+    <div class="lab-steps" id="lab-steps"></div>
+    <p class="lab-q" id="lab-q"></p>
+    <div class="lab-row" id="lab-row"></div>
+    <p class="lab-reveal" id="lab-reveal"></p>
+    <button class="pill lab-next" id="lab-next" hidden>Next question</button>
+    <div class="prose" style="margin-top:46px"><p>You did not need a single word of copy to have an opinion. Each palette above was assembled from real packaging, and the rest of this piece asks what the colors and claims of 1,410 everyday products from 944 brands actually reveal about the lives we are being sold, beginning with what the shelf looks like.</p></div>
   </div>
-  <div class="m-panel" id="m-colors">
-    <div class="method-grid">
-    <div class="m-steps" role="tablist">
-      <button data-step="0" class="on"><b>1. The photo</b><span>A shopper's photo, often with shelf, hand or table around the pack. Blurry and dark photos were screened out, leaving <span data-k="n"></span> of 2,490.</span></button>
-      <button data-step="1"><b>2. The outline</b><span>A segmentation model cuts the pack away from its background. 145 of these were checked by eye, and the outline was right for <span data-k="omOk"></span> of the outline-verified photos.</span></button>
-      <button data-step="2"><b>3. The palette</b><span>Every pixel inside the outline is converted to OKLab, a color space in which equal distances look like equal differences, and grouped into at most ten colors. Each color keeps its share of the pack's area.</span></button>
+</section>
+
+<!-- II -->
+<section class="act" id="wall">
+  <div class="wrap">
+    <p class="kick">II. The shelf</p>
+    <h2>Every aisle wears a uniform.</h2>
+  </div>
+  <div class="wrap scrolly">
+    <div class="steps" id="wall-steps">
+      <div class="step" data-s="0"><div class="card">Each square is one pack, colored by the largest color in its photo. Hover over any square, or tap it, to see the pack. Nearly half of them, <b>48%</b>, are led by white, grey or black, and green, the supposed color of nature, leads on just <b>3%</b>.</div></div>
+      <div class="step" data-s="1"><div class="card">Sorted by hue and lightness, the shelf turns out to be mostly cream, stone and charcoal, with a thin seam of everything else running through it.</div></div>
+      <div class="step" data-s="2"><div class="card">Sort the same squares by aisle and the shelf divides into uniforms. <b>Protein powders</b> are three quarters neutral. <b>Sodas</b> are the most colorful aisle, with only 29% of packs led by a neutral, while chocolates, ice creams, shampoo and breakfast cereals reach for brown.</div></div>
+      <div class="step" data-s="3"><div class="card">Now sort them by the lifestyle each pack claims, placing every pack with the rarest quality it claims. The two largest groups, health and indulgence, are 54% and 43% neutral, close to the shelf as a whole, and the extremes belong to small groups such as innocence and strength, which hold 30 and 62 packs.</div></div>
+      <div class="step" data-s="4"><div class="card">Finally, place every pack by how light its colors are and how intense they are. The packs do not fall into tidy boxes, but they are not evenly spread either. We will come back to this map at the end.</div></div>
     </div>
-    <div class="m-stage"><div class="m-imgs" id="m-imgs"></div><div class="m-pal" id="m-pal"></div>
-      <div class="m-pick" id="m-pick"></div></div>
+    <div class="sticky"><svg id="wall-svg" role="img" aria-label="1,410 packs as colored squares"></svg></div>
   </div>
-    <p class="aside">The colors are therefore measurements of photos taken under store and kitchen lighting rather than the brands' specified inks, which is why many white packs read as light grey. Throughout the page, two shades count as the same when their distance in OKLab is small, so that "similar" is a measured quantity rather than a judgment.</p>
+</section>
+
+<!-- III -->
+<section class="act" id="shades">
+  <div class="wrap">
+    <p class="kick">III. Fifty shades of green</p>
+    <h2>Not all greens are created equal.</h2>
+    <div class="prose">
+      <p>Color families hide a great deal. A sage on a tea tin and a lime on an energy drink are both green, and both sit on this shelf. This map lays out every shade measured in a family, from light at the top to dark at the bottom, and from one hue to the next across. Drag across it, or click a shade and use the arrow keys, to see which packs carry that shade and what those packs claim.</p>
+      <p>Two shades count as neighbors when their distance in OKLab, a color space built so that equal distances look roughly equally different, is below 0.06. A pack counts toward a shade when a color that close covers at least a tenth of the pack.</p>
+    </div>
+    <div class="fams" id="fams"></div>
+    <div class="shades">
+      <div><div class="shade-map" id="shade-map"></div><div class="shade-scale"><span id="shade-l"></span><span>tile size shows how many packs use the shade</span><span id="shade-r"></span></div></div>
+      <aside class="sp" id="sp" aria-live="polite"></aside>
+    </div>
   </div>
-  <div class="m-panel" id="m-claims" hidden>
-    <div class="method-grid">
-      <div class="m-steps" id="c-steps">
-        <button data-step="0" class="on"><b>1. The words</b><span>Each record holds the pack's name, the claims and labels shoppers entered, sometimes a description, and text read automatically from the front photo. Many records hold only a few words.</span></button>
-        <button data-step="1"><b>2. The photo, without color</b><span>Where a record held too little text, which was true of 733 packs, the claims were read from the front photo instead, converted to greyscale so that the pack's colors could not influence the reading.</span></button>
-        <button data-step="2"><b>3. The qualities</b><span>The claims were sorted into twenty lifestyle qualities, such as naturalness, health, indulgence and trust, and the words that justified each quality were recorded beside it.</span></button>
+</section>
+
+<!-- IV -->
+<section class="act" id="spec">
+  <div class="wrap">
+    <p class="kick">IV. Opinionated colors</p>
+    <h2>Some colors know exactly which aisle they belong in.</h2>
+    <div class="prose">
+      <p>We grouped every measured color into 80 shade neighborhoods and asked two questions of each of the 78 with enough packs. Do the packs that carry it cluster in a particular aisle, and do they cluster around a particular claim?</p>
+      <p>The answers differ sharply. <b>Thirty-one of the 78</b> neighborhoods are concentrated in one aisle more than chance allows. A soft lavender (<span class="sw" style="background:#AD90C6"></span><span class="mono">#AD90C6</span>), for instance, belongs to shampoo brands nearly seven times as often as the shelf would predict. When we ask the same question of claims, after accounting for each pack's aisle and brand, <b>none of the 1,092</b> shade and claim pairs survives a correction for testing so many at once, and the share that looked notable before that correction, 4.9%, is almost exactly the 5% that chance alone would produce.</p>
+    </div>
+    <div class="lens" id="lens"><button class="pill on" data-l="aisle">Lens: aisle</button><button class="pill" data-l="life">Lens: lifestyle</button></div>
+    <p class="note" id="lens-note"></p>
+    <div class="spec"><div id="spec-map"></div><aside class="spec-card" id="spec-card"></aside></div>
+    <div class="prose" style="margin-top:34px">
+      <p>The one exception is a matter of ingredients. Before accounting for aisles, a single shade passes the correction, a chocolate brown (<span class="sw" style="background:#6C4434"></span><span class="mono">#6C4434</span>) that appears on packs claiming indulgence 56% of the time, against 31% of all coded packs. The only word on the packs that clings to any shade in the same way is <b>chocolate</b>, attached to a neighboring dark brown. Brown, it seems, is less a lifestyle than a flavor.</p>
+    </div>
+  </div>
+</section>
+
+<!-- V -->
+<section class="act" id="dop">
+  <div class="wrap">
+    <p class="kick">V. Same HEX, different life</p>
+    <h2>Same HEX. Different life.</h2>
+    <div class="prose"><p>If color carried a lifestyle on its own, packs that share a color should share their promises. Each pair below comes from different aisles and different brands, yet the two palettes are nearly identical by measurement. Claims the two packs share are filled in.</p></div>
+    <div class="dopf" id="dopf"><button class="pill on" data-f="all">All pairs</button><button class="pill" data-f="same">Promises overlap</button><button class="pill" data-f="diff">Nothing in common</button></div>
+    <div class="dop-list" id="dop-list"></div>
+    <div class="prose" style="margin-top:36px">
+      <p>The pattern holds beyond these examples. Across the 100 closest cross-aisle pairs among photos whose outlines were checked by eye, near-identical palettes share <b>24%</b> of their claims on average, against <b>21%</b> for two packs picked at random from different aisles.</p>
+      <p>Context can even reverse a color's meaning. Among sodas, packs that claim naturalness carry noticeable green far more often than other sodas (21% against 6%), while among yogurts, the natural packs carry it less often than other yogurts (4% against 12%).</p>
+      <h3 style="font-size:28px;margin:40px 0 12px">What color can and cannot predict</h3>
+      <p>To test this formally, we trained models to predict each pack's aisle and its claims from increasingly detailed descriptions of its color, from twelve broad families to 80 and 160 shade neighborhoods to whole palettes with their proportions, contrast and number of colors. Every model was scored on brands it had never seen.</p>
+      <p>Color predicts the aisle better than chance. Asked to choose a pack's product type from four options, a model given the twelve color families is right <b>40%</b> of the time, against 31% for one that knows only which aisles are most common, and finer shades do not improve on that. Claims are another matter. A model that knows only which claims are most common is right <b>64%</b> of the time, every color-based model lands within a point of that, and the product type alone reaches <b>74%</b>. Adding any description of color to the product type, however fine, leaves the figure between 73% and 74%.</p>
+      <p>Finer color, in other words, does not hide a second, subtler code. In this data, color is a contextual language, read through the aisle rather than on its own.</p>
+    </div>
+    <div class="models" id="models"></div>
+    <p class="note">Four-option accuracy, averaged over 20 random sets of wrong options per pack. Logistic regression with five-fold cross-validation grouped by brand, so that no brand appears in both training and testing. Product-type models use 1,343 packs and claim models 1,268. For each color model, the strength of regularization was chosen from three values, which can only flatter color.</p>
+  </div>
+</section>
+
+<!-- VI -->
+<section class="act" id="look">
+  <div class="wrap">
+    <p class="kick">VI. The lifestyle lookbook</p>
+    <h2>What color is a lifestyle?</h2>
+    <div class="prose">
+      <p>Reverse the question. Choose a quality to see the colors of the packs that claim it, the shades they use far more or far less than other packs, and a basket of real products from different aisles that make the same promise. Choose a second quality to compare them side by side.</p>
+      <p>The palettes are honest averages, so most are dominated by the same creams and greys as the shelf, and the interest lies at the edges. Packs that promise tranquility use a pale blue-grey (<span class="sw" style="background:#BEC6CF"></span><span class="mono">#BEC6CF</span>) nearly four times as often as other packs, packs that promise strength reach for a deep orange and a near-black, and packs that promise luxury use plain white about a fifth as often as everyone else.</p>
+    </div>
+    <div class="look-words" id="look-words"></div>
+    <p class="look-mode" id="look-mode"></p>
+    <div class="look" id="look-boards"></div>
+  </div>
+</section>
+
+<!-- VII -->
+<section class="act" id="seasons">
+  <div class="wrap">
+    <p class="kick">VII. A color analysis of capitalism</p>
+    <h2>The supermarket has seasons, and their borders are soft.</h2>
+    <div class="prose">
+      <p>Personal color analysis sorts people into seasons by the warmth, lightness and intensity of the colors that suit them. We applied the same logic to packs, describing each one by its overall lightness, color intensity, warmth, contrast, the intensity of its strongest accent and its number of colors, and letting a clustering algorithm find the groups rather than imposing four seasons in advance.</p>
+      <p>Four groups emerge consistently and reappear almost unchanged when the data is resampled, although many packs sit near their borders. Each group draws from many aisles. Only one leans toward a lifestyle in a way that survives a strict test, and it is the quietest of the four.</p>
+    </div>
+    <div class="s-tabs" id="s-tabs"></div>
+    <div class="seasons"><div id="s-map"></div><aside class="s-card" id="s-card"></aside></div>
+    <p class="note">Horizontal position is the pack's average color intensity (OKLCH chroma) and vertical position its average lightness, each weighted by area. Groups come from k-means on six standardized palette features. Four groups were the most stable choice (average adjusted Rand index of 0.90 across bootstrap resamples), with a silhouette score of 0.20, which indicates overlapping groups.</p>
+  </div>
+</section>
+
+<!-- VIII -->
+<section class="act" id="build">
+  <div class="wrap">
+    <p class="kick">VIII. Your turn</p>
+    <h2>Could you sell a lifestyle?</h2>
+    <div class="prose"><p>There are two ways to play. Design for a lifestyle by choosing an aisle and the qualities you want to claim, and the tool builds palettes from real packs that make those claims. Or discover your brand's lifestyle by choosing the colors yourself, and the tool finds the real packs whose palettes are closest and shows what they claim. Click any part of the package to recolor it. Either way, these are associations found in real packaging, not predictions of how shoppers will react.</p></div>
+    <div class="modes" id="modes"><button class="pill on" data-m="design">Design for a lifestyle</button><button class="pill" data-m="discover">Discover your brand's lifestyle</button></div>
+    <div class="build">
+      <div class="ctl" id="b-ctl"></div>
+      <div class="stage"><svg id="b-pack" viewBox="0 0 360 420" role="img" aria-label="Fictional package"></svg>
+        <div class="regions" id="b-regions"></div>
+        <div class="prop"><label>Share of the pack in the main color <input type="range" id="b-prop" min="40" max="85" value="62"></label></div>
       </div>
-      <div class="m-stage"><div class="c-view" id="c-view"></div><div class="m-pick" id="c-pick"></div></div>
-    </div>
-    <div class="aside c-check"><p>The author coded a sample of packs by hand without seeing their colors, and Claude, an AI model, coded the rest. On the 86 packs coded by both, agreement was good for health, naturalness and trust, the qualities this page relies on most, and weaker for the others, which are treated as exploratory.</p><div id="c-agree"></div></div>
-  </div>
-</section>
-
-<section id="f2" class="finding">
-  <div class="sec-head"><span class="num">02</span><div><h2>Each aisle wears a uniform</h2><p>Nearly half of all packs, 48%, are led by white, grey or black, and green leads on only 3% of packs despite its reputation as the color of nature. Sorting the packs by product type shows where color does vary. Protein powders are the most neutral aisle, with 75% of packs led by a neutral, sodas are the most colorful at 29%, and brown leads most often on ice creams, chocolates, shampoo and breakfast cereals.</p><p>The link between product type and lead color is moderate (Cramér's V of 0.17), which means that each aisle has a tendency rather than a rule. It is nonetheless the baseline against which every claim on this page is measured.</p></div></div>
-  <div class="chart-wrap"><div id="f2-chart"></div><p class="note">Each bar shows the share of a product type's packs led by each color family, ordered from the most neutral aisle to the most colorful. Product types with at least 30 packs. Hover over a segment for counts.</p></div>
-</section>
-
-<section id="cq" class="finding">
-  <div class="sec-head"><span class="num">03</span><div><h2>Each aisle makes its own promises</h2><p>Each pack's claims were coded into lifestyle qualities such as naturalness, health and indulgence. The coding used the pack's own text or, where the text was too thin, a greyscale photo of its front, so that the colors could not influence the codes.</p><p>The claims follow the aisle as closely as the colors do. Nearly every protein powder claims health (99%), almost every energy drink claims excitement (95%), and most ice creams claim indulgence (93%), while the share of packs claiming naturalness ranges from 30% of ice creams to 90% of plant-based milks. A lifestyle claim is, to a large degree, a convention of the product type.</p></div></div>
-  <div class="chart-wrap wide"><div id="cq-chart"></div><p class="note">Share of each product type's coded packs that make each claim. Lighter cells mean more common claims, and shares of 50% or more are labeled. Hover over a cell to compare it with all packs.</p></div>
-</section>
-
-<section id="s2" class="game">
-  <div class="sec-head"><span class="num">04</span><div><h2>Test yourself</h2><p>If color mainly signals the aisle, a pack's product type should be partly guessable from its colors, while its claims should be much harder to guess. Each round shows one real pack and asks one of three questions. Aisle rounds show the pack's measured colors and ask for its product type, claim rounds show the same kind of palette and ask which quality the pack claims, and palette rounds reverse the question by listing the claims and asking which palette belongs to the pack.</p><p>Only packs whose outline was checked by eye are used, so every palette comes from the pack itself rather than from its background.</p></div></div>
-  <div class="game-bar"><span id="g-round"></span><span id="g-score"></span><span id="g-split"></span><button id="g-new" class="ghost">New set of rounds</button></div>
-  <div class="game-card">
-    <div class="g-left"><div id="g-left"></div></div>
-    <div class="g-right">
-      <p class="g-q" id="g-q"></p>
-      <div id="g-opts" class="g-opts"></div>
-      <div id="g-reveal" class="g-reveal"></div>
+      <div class="side" id="b-side"></div>
     </div>
   </div>
 </section>
 
-<section id="pred" class="finding">
-  <div class="sec-head"><span class="num">05</span><div><h2>What color gives away</h2><p>The same guessing task can be given to a statistical model, which learns from most of the packs and is then scored on packs it has not seen, so that it cannot simply recall the answers. From colors alone, the model picks the right product type 40% of the time, against 31% for a guesser who knows only which product types are most common.</p><p>Claims behave differently. Knowing only which claims are most common already yields 64%, and adding the pack's colors leaves that figure at 64%. Knowing the product type raises it to 74%, and adding the colors to the product type adds nothing further. Color says something about the aisle, and the aisle says a great deal about the claims, but color says nothing about the claims that the aisle has not already said. Because the model sees color only as twelve broad families, these figures describe what those families reveal, and a finer description of color might reveal somewhat more. Your own score from the game appears beside the model's.</p></div></div>
-  <div class="chart-wrap wide"><div id="pred-chart"></div><div class="key" id="pred-key"></div></div>
-</section>
-
-<section id="pp" class="finding">
-  <div class="sec-head"><span class="num">06</span><div><h2>What each promise looks like</h2><p>The absence of a general link does not mean that no claim has a look. Across all packs, a few claims lean toward particular colors. Packs that claim strength carry black on 39% of packs against 16% of other packs, packs that claim indulgence carry brown on 44% against 26%, and packs that claim naturalness carry green on only 10%, against 6% of other packs.</p><p>Within a single product type, the same claim can point in opposite directions. Natural sodas carry green far more often than other sodas (21% against 6%), natural yogurts carry it less often than other yogurts (4% against 12%), and natural biscuits move away from the brown that most biscuits wear (31% against 69%). Selecting a claim below replaces the colors of all packs with the colors of the packs that make that claim, and choosing a product type makes the same comparison within one aisle.</p></div></div>
-  <div class="chart-wrap wide">
-    <div class="pw-ctl"><label>Within <select id="pw-cat"></select></label><span class="sub">Hover over a claim to preview it, and click it to keep it.</span></div>
-    <div class="pw-words" id="pw-words"></div>
-    <p class="pw-head" id="pw-head"></p>
-    <div class="pw-grid">
-      <div><div id="pw-waffle"></div><p class="note">Each square is half a percent of the packs' combined area, colored with the measured colors of those packs and grouped by color family.</p></div>
-      <div><div id="pw-fam"></div><p class="note">Bars show each family's share of the area for the selected packs. When a claim is selected, the white marks show the share for the packs that do not make it, and the figures at the right give the difference in percentage points.</p></div>
-    </div>
-    <div class="pw-packs" id="pw-packs"></div>
+<section class="act closing">
+  <div class="wrap prose">
+    <p class="kick">What the color is selling</p>
+    <p>Color is not a universal vocabulary of aspiration. On this shelf it is a set of aisle uniforms with a few local dialects, such as the chocolate brown of indulgence and the pale blue-grey of calm, which are worth noticing precisely because they are rare. The lifestyle a pack sells lives mostly in its words, and its colors mostly tell you where in the store you are standing.</p>
+    <p>The next time a package looks natural, it may be worth asking whether it looks natural or simply looks like its aisle.</p>
   </div>
-</section>
-
-<section id="s1" class="dark">
-  <div class="sp-layout">
-    <div class="sp-left">
-      <div class="sec-head"><span class="num">07</span><div><h2>Explore every shade on the shelf</h2><p>The charts above group colors into twelve families, which hides the range within each one. This map shows every shade measured on the shelf, arranged by hue from left to right and by lightness from top to bottom, with the near-neutrals in a separate column at the left and each tile sized by the number of packs that use it.</p><p>Hovering over a shade shows the packs that carry it, the claims those packs make most often and how those claims compare with the average pack. Clicking a shade keeps it in place, and the arrow keys then move to its neighbors.</p></div></div>
-      <div id="spectrum" class="spectrum"></div>
-      <div class="legend-row">
-        <span><i class="lg-sq s"></i><i class="lg-sq m"></i><i class="lg-sq l"></i> packs using the shade</span>
-        <span>Left column: near-neutrals.</span>
+  <div class="wrap">
+    <details class="method" id="method">
+      <summary>How this was made</summary>
+      <div class="mtabs"><button class="pill on" data-t="colors">Reading the colors</button><button class="pill" data-t="claims">Reading the claims</button></div>
+      <div id="m-colors" class="mgrid">
+        <div class="msteps" id="mc-steps">
+          <button data-step="0" class="on"><b>1. The photo</b>A shopper's photo, often with a shelf, hand or table around the pack. Blurry and dark photos were screened out, leaving 1,410 of 2,490 sampled products.</button>
+          <button data-step="1"><b>2. The outline</b>A segmentation model cuts the pack away from its background. The author checked 145 outlines by eye, and the outline was correct for 45 of the 49 photos in the verified set.</button>
+          <button data-step="2"><b>3. The palette</b>Every pixel inside the outline is converted to OKLab and grouped into at most ten colors, each keeping its share of the pack's area.</button>
+        </div>
+        <div class="mstage"><div id="mc-view"></div><div class="mpick" id="mc-pick"></div></div>
       </div>
-    </div>
-    <aside class="sp-panel" id="sp-panel" aria-live="polite">
-      <div class="sp-top"><div class="sp-sw" id="d-swatch"></div><div><div class="sp-hex" id="d-hex"></div><div class="sp-n" id="d-counts"></div><div class="sp-pin" id="d-pin"></div></div></div>
-      <p class="sp-head" id="readout"></p>
-      <p class="sp-sub" id="readout2"></p>
-      <div id="qbars" class="sp-bars"></div>
-      <div class="sp-cats" id="cats1"></div>
-      <div id="shelf" class="sp-shelf"></div>
-    </aside>
+      <div id="m-claims" class="mgrid" hidden>
+        <div class="msteps" id="mq-steps">
+          <button data-step="0" class="on"><b>1. The words</b>Each record holds the pack's name, the claims and labels shoppers entered, sometimes a description, and text read automatically from the front photo.</button>
+          <button data-step="1"><b>2. The photo, without color</b>Where a record held too little text, which was true of 733 packs, the claims were read from the front photo converted to greyscale, so that its colors could not influence the reading.</button>
+          <button data-step="2"><b>3. The qualities</b>The claims were sorted into twenty lifestyle qualities, and the words that justified each one were recorded beside it.</button>
+        </div>
+        <div class="mstage"><div id="mq-view"></div><div class="mpick" id="mq-pick"></div></div>
+      </div>
+      <div class="methodtext">
+        <h3>Data and sample</h3>
+        <p>Products come from Open Food Facts and Open Beauty Facts, two open databases built by shoppers. We sampled 2,490 products with a front-of-pack photo across 33 food, beverage and personal care product types, and kept the 1,410 whose photos passed screening for blur and darkness. They come from 944 brands. Comparisons between aisles use the 23 product types with at least 20 packs.</p>
+        <h3>Colors</h3>
+        <p>Each photo was segmented to separate the pack from its background, and the pixels inside the outline were clustered in OKLab, a perceptually uniform color space, into at most ten colors with their shares of the pack's area. Photos were taken under uncontrolled lighting, which shifts measured color, so the colors are measurements of photos rather than of brand specifications. The pack's lead color is its largest color, and a pack carries a color family or shade when that color covers at least 10% of the pack, or 8% for the 80 shade neighborhoods.</p>
+        <h3>Shades rather than HEX codes</h3>
+        <p>Exact HEX values almost never repeat across photos, so shades are treated as neighborhoods. The shade explorer gathers packs within an OKLab distance of 0.06 of the chosen shade, and the shade-level statistics use k-means neighborhoods in OKLab at three resolutions, 40, 80 and 160, weighted by area. The results reported in the text use 80 neighborhoods, and the other two resolutions lead to the same conclusions.</p>
+        <h3>Claims and their reliability</h3>
+        <p>Claims were coded into twenty lifestyle qualities for 1,331 packs. The author coded 87 packs blind to color, and Claude, an AI model, coded the remaining 1,244 from each pack's text or, where the text was thin, from a greyscale photo. On the 86 packs coded by both, agreement was good for health (precision 0.84, recall 0.79), naturalness (0.77, 0.84) and trust (0.79, 0.90), and weaker for the other qualities, which should be read as exploratory. The AI codes come from a single coder, with no second independent coder.</p>
+        <h3>Statistics</h3>
+        <ul>
+          <li>Aisle concentration of a shade compares the share of its brands in its most common aisle with that aisle's share of the shelf, using a one-sided binomial test on brands, so that a brand with many similar packs counts once.</li>
+          <li>Shade and claim associations compare the number of packs making a claim with the number expected from the aisles those packs come from, with packs first averaged within brand.</li>
+          <li>All families of tests are corrected for multiple comparisons with the Benjamini and Hochberg procedure, at a false discovery rate of 10% for claims and 5% for aisles and words.</li>
+          <li>Lifestyle palettes report each shade's average share of pack area for packs making a claim against packs that do not, with a 90% interval from resampling brands. A ringed shade is one whose interval excludes the comparison value.</li>
+          <li>Color doppelgängers compare the four largest colors of two packs by area-weighted nearest-color distance in OKLab, limited to packs with checked outlines, different aisles and different brands. Claim overlap is the Jaccard index of their sets of claims.</li>
+          <li>The four groups in the color analysis come from k-means on six standardized features, with three to eight groups compared by silhouette score and bootstrap stability. Claim leanings within a group are compared with what the group's aisles predict, and only the naturalness leaning of The Clean Slate survives correction across the 56 tests.</li>
+        </ul>
+        <h3>What this cannot tell you</h3>
+        <p>The data describes the colors brands put on packs and the qualities their words claim. It does not measure what shoppers perceive, feel or buy. Many colors are dictated by flavors and ingredients rather than by aspiration, small groups of packs are reported only with their sizes, and the sample, while varied, is not a random draw of everything on sale.</p>
+      </div>
+    </details>
   </div>
 </section>
 
-<section id="s4" class="byob">
-  <div class="sec-head"><span class="num">08</span><div><h2>Build your own brand</h2><p>The final tool reverses the question. A product type and a set of qualities produce a palette drawn from the real packs in that aisle that make those claims, weighted so that each brand counts once, and the packs behind the palette are shown beside it. Changing the qualities within one product type, and then changing the product type, shows on a single pack how far each choice moves the color.</p></div></div>
-  <div class="byob-grid">
-    <div class="byob-ctl">
-      <label class="ctl">Product type <select id="b-cat"></select></label>
-      <div class="ctl-label">Qualities to communicate</div>
-      <div id="b-q" class="qpick"></div>
-      <label class="ctl">Brand name <input id="b-name" type="text" maxlength="18" placeholder="Your brand"></label>
-      <p class="sub" id="b-n"></p>
-    </div>
-    <div class="byob-stage"><svg id="b-mock" viewBox="0 0 360 420"></svg><div id="b-hex" class="b-hex"></div></div>
-    <div class="byob-side"><h3>Also supported</h3><div id="b-alt"></div><h3 class="mt">Real packs behind this design</h3><div id="b-refs" class="shelf"></div></div>
-  </div>
+<footer><div class="wrap">Product data and photos from Open Food Facts and Open Beauty Facts contributors, under the Open Database License, with images under CC BY-SA. Analysis code is in this repository.</div></footer>
 
-</section>
-
-<section class="conclude" id="conclude">
-  <div class="sec-head"><span class="num"></span><div><h2>What the color is selling</h2>
-  <p>Across 1,410 packs, color sells the aisle more than it sells a lifestyle. Each product type keeps to its own palette and to its own set of claims, and once the product type is known, a pack's colors add nothing to a prediction of what it claims. The lifestyle a pack promises is carried mainly by its words, and the colors that seem to stand for that lifestyle, such as green for nature, largely reflect which aisles happen to make the promise.</p>
-  <p>The exceptions are few and small. The clearest is the black worn by packs that promise strength, which appears on more than twice the share of other packs, though it rests on only 67 packs. Shoppers who read color as a sign of a product's character are, on this evidence, mostly reading the conventions of the aisle.</p></div></div>
-  <div class="notes">
-    <h3>About the data</h3>
-    <ul>
-      <li>Packs come from Open Food Facts and Open Beauty Facts. Of 2,490 sampled products with a front-of-pack photo, 1,410 passed screening for blur and darkness. Product types with fewer than 20 packs are left out of the charts that compare aisles.</li>
-      <li>Colors were measured inside an outline drawn by a segmentation model and grouped in OKLab into at most ten colors per pack. In a check by eye, the outline was correct for 45 of 49 photos in the verified set. The photos were taken under uncontrolled lighting, which shifts measured color.</li>
-      <li>Claims were coded for 1,331 packs. The author coded 87 of them blind to color, and Claude, an AI model, coded the remaining 1,244 from the pack's text or from a greyscale photo. On the 86 packs coded by both, agreement was good for health (precision 0.84, recall 0.79), naturalness (0.77, 0.84) and trust (0.79, 0.90), and weaker for the other qualities, which are therefore exploratory. The AI codes come from a single coder, with no second independent coder.</li>
-      <li>The guessing models are logistic regressions scored with five-fold cross-validation. Each four-option question is repeated with random wrong options, and the reported figure is the share answered correctly.</li>
-    </ul>
-  </div>
-</section>
-
-<div id="tip" class="tip" role="tooltip"></div>
+<div id="tip" role="tooltip"></div>
 <script src="vendor/d3.min.js"></script>
 <script src="data/data.js"></script>
 <script src="data/findings.js"></script>
-<script src="data/explore.js"></script>
-<script src="data/predict.js"></script>
-<script src="story.js"></script>
-<script src="v3.js"></script>
-<script src="byob.js"></script>
+<script src="data/v5.js"></script>
+<script src="js/core.js"></script>
+<script src="js/acts1.js"></script>
+<script src="js/acts2.js"></script>
+<script src="js/acts3.js"></script>
 </body>
 </html>

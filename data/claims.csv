@@ -1,0 +1,1411 @@
+id,mode,thin,qualities,evidence,human_judged,human_qualities,final_source,final_qualities
+off:0687456218069,text,False,naturalness;trust,organic; sustainable,False,,claude,naturalness;trust
+off:0877693006219,text,False,health;indulgence;naturalness,organic claim; protein,False,,claude,health;indulgence;naturalness
+obf:0012044038918,text,False,naturalness;purity,aluminum free,True,strength;naturalness,human,strength;naturalness
+off:0745998991533,text,False,naturalness,organic,False,,claude,naturalness
+off:0011645004315,text,False,health;indulgence;naturalness,no preservatives; non GMO,False,,claude,health;indulgence;naturalness
+obf:0871760003095,text,False,health;luxury,premium,False,,claude,health;luxury
+obf:0819156021285,text,False,naturalness,naturally friendly,False,,claude,naturalness
+off:0079893159096,text,False,naturalness;trust,organic,False,,claude,naturalness;trust
+off:0632432000350,text,False,naturalness;trust,organic,False,,claude,naturalness;trust
+off:0850003023151,text,False,naturalness;trust,organic,False,,claude,naturalness;trust
+off:0755355005049,text,False,naturalness,non GMO,False,,claude,naturalness
+obf:0808124111639,text,False,comfort;effectiveness;nostalgia;tranquility,tough on dirt; gentle; aromatherapeutic; since,False,,claude,comfort;effectiveness;nostalgia;tranquility
+off:128509912498400399,text,False,naturalness,organic,False,,claude,naturalness
+off:0052159532505,text,False,naturalness,organic; non GMO,False,,claude,naturalness
+off:0021908133232,text,False,health;naturalness,organic; whole grain fiber,False,,claude,health;naturalness
+off:0011110094339,text,False,naturalness,organic; plant based,False,,claude,naturalness
+off:0011156050979,text,False,health;naturalness,"sugar free, caffeine free",False,,claude,health;naturalness
+obf:12311774,text,False,comfort;indulgence;naturalness;tranquility;trust,softening; calming aloe,False,,claude,comfort;indulgence;naturalness;tranquility;trust
+off:4779021230913,text,False,exclusivity;indulgence;purity,exclusive selection; pure cocoa butter,False,,claude,exclusivity;indulgence;purity
+off:0818290015204,text,False,health;naturalness;purity,"no artificial/preservatives; only natural ingredients; protein, no added sugar",False,,claude,health;naturalness;purity
+off:0025500304328,text,False,indulgence,rich finish,False,,claude,indulgence
+off:0077567003201,text,False,health;indulgence,carb smart,True,indulgence,human,indulgence
+off:0722252160195,text,False,excitement,sustained energy,True,health;indulgence;excitement,human,health;indulgence;excitement
+off:0850053830341,text,False,naturalness;trust,"keep it real, real sugar",False,,claude,naturalness;trust
+off:0068116105651,text,False,indulgence;naturalness,"organic, non GMO",False,,claude,indulgence;naturalness
+off:0850822006977,text,False,health;naturalness,"grass fed, pasture raised; never given hormones; protein",False,,claude,health;naturalness
+off:0795239450206,text,False,naturalness,organic,False,,claude,naturalness
+off:0016000123991,text,True,,gluten free only,False,,none,
+off:0070177154240,text,False,naturalness;purity;trust,pure black tea; non GMO,False,,claude,naturalness;purity;trust
+off:0016000275157,text,False,health;naturalness,"no artificial flavors; whole grain, vitamin",False,,claude,health;naturalness
+off:4061462405754,text,False,health;naturalness,whole grain; no artificial flavors,False,,claude,health;naturalness
+off:0618825150314,text,False,naturalness,organic herbal,True,indulgence;tranquility,human,indulgence;tranquility
+off:4251680814876,text,False,health;naturalness,low sugar; organic,False,,claude,health;naturalness
+off:0810003512741,text,False,naturalness,organic; non GMO,False,,claude,naturalness
+off:0086479200219,text,False,naturalness,organic,False,,claude,naturalness
+off:08748515,text,False,health;indulgence;naturalness;strength,no artificial; high-quality protein; lean muscle,False,,claude,health;indulgence;naturalness;strength
+off:0850033278934,text,False,naturalness,organic; eco-conscious,False,,claude,naturalness
+obf:1200198002735,text,False,naturalness,"made without parabens, phthalates, dyes",False,,claude,naturalness
+off:0085239196304,text,False,naturalness,no preservatives,False,,claude,naturalness
+off:0840023300073,text,False,health;luxury,premium whey protein,False,,claude,health;luxury
+off:0815099021696,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+off:00613460,text,False,naturalness,organic,False,,claude,naturalness
+obf:0012044013311,text,False,strength,high endurance,False,,claude,strength
+off:0757645021401,text,False,indulgence;naturalness,organic; no HFCS,False,,claude,indulgence;naturalness
+off:0030000577035,text,False,health;naturalness,"immunity, heart healthy; no artificial colors",False,,claude,health;naturalness
+off:0856481003807,text,False,health;indulgence;trust,no sugar added,False,,claude,health;indulgence;trust
+off:0072463000248,text,False,health;naturalness;nostalgia,traditional; whole grain,False,,claude,health;naturalness;nostalgia
+off:0077890170762,text,False,health;naturalness,"just tea, unsweetened; antioxidant",False,,claude,health;naturalness
+off:0850036699187,text,False,naturalness,non GMO,False,,claude,naturalness
+off:0722252100900,text,False,excitement,sustained energy,False,,claude,excitement
+obf:0022400393759,text,True,,moisture rich only,False,,none,
+obf:4005900342263,text,False,effectiveness,48h,False,,claude,effectiveness
+off:4099100223811,text,False,naturalness,"organic, non-GMO",False,,claude,naturalness
+off:0884912126115,text,False,naturalness,non GMO,False,,claude,naturalness
+obf:0070552250536,text,False,comfort;indulgence,smooth soften skin,False,,claude,comfort;indulgence
+obf:5045096475795,text,False,comfort;effectiveness;tranquility,pore purifying; soothe,False,,claude,comfort;effectiveness;tranquility
+off:0613302880012,text,False,health;naturalness,natural; slim dietary tea,False,,claude,health;naturalness
+obf:7700304333462,text,True,,,False,,none,
+off:0023249010180,text,False,health;naturalness;trust,"supports recovery; third party tested, we test you trust; non-GMO",False,,claude,health;naturalness;trust
+off:0850028051764,text,True,,,False,,none,
+off:0687456283142,text,False,indulgence;naturalness,"organic, non GMO; no artificial colors",False,,claude,indulgence;naturalness
+off:0708820157804,text,True,,,False,,none,
+off:0876941004069,text,False,indulgence;purity,"rich, pure taste",False,,claude,indulgence;purity
+obf:0086800870258,text,True,,,False,,none,
+obf:8806190718730,text,False,effectiveness,clarifying,True,health;tranquility;sophistication,human,health;tranquility;sophistication
+off:0048107213855,text,False,effectiveness;health;indulgence;intelligence;naturalness;strength;trust,increase muscle strength; proven; study,True,health;effectiveness;strength;naturalness;intelligence;trust,human,health;effectiveness;strength;naturalness;intelligence;trust
+obf:4067796179712,text,False,strength,power effect,False,,claude,strength
+obf:3606000537743,text,False,effectiveness;health;intelligence;trust,developed with dermatologists; restores barrier,False,,claude,effectiveness;health;intelligence;trust
+off:0785357023567,text,False,strength,robust full-bodied,False,,claude,strength
+off:0708656100005,text,False,indulgence;naturalness;trust,organic,False,,claude,indulgence;naturalness;trust
+off:0850041072050,text,False,health,"amino acids, protein",False,,claude,health
+obf:0735303504312,text,False,comfort;health;tranquility,soothing tired muscles,False,,claude,comfort;health;tranquility
+obf:8859362508868,text,True,,,False,,none,
+off:4068134022790,text,False,naturalness,organic,False,,claude,naturalness
+off:0044082561882,text,False,indulgence;naturalness,"organic, non GMO",False,,claude,indulgence;naturalness
+off:0813026021092,text,False,comfort;naturalness;tranquility,organic; night time chamomile; caressing,False,,claude,comfort;naturalness;tranquility
+off:4099100112337,text,False,indulgence;naturalness,organic,False,,claude,indulgence;naturalness
+off:0066368102121,text,False,indulgence;trust,velvety,False,,claude,indulgence;trust
+obf:8909106041875,text,False,health,health shampoo,False,,claude,health
+obf:0010181042645,text,False,effectiveness;health;indulgence;trust;youthfulness,firming; visibly smooths; dermatologist approved,False,,claude,effectiveness;health;indulgence;trust;youthfulness
+off:0044000051662,text,False,health;naturalness,whole grain; no artificial; non GMO,False,,claude,health;naturalness
+off:0099482421311,text,False,indulgence;naturalness,organic,False,,claude,indulgence;naturalness
+off:0085239143391,text,True,,,False,,none,
+obf:0079400075550,text,False,comfort;health;indulgence,"soft hair, moisturizing",True,health;tranquility,human,health;tranquility
+obf:8851932439756,text,False,health,healthy bright,False,,claude,health
+obf:0792850025004,text,False,health;naturalness,natural,False,,claude,health;naturalness
+off:0047495230512,text,False,health;naturalness,"real fruit, plant; whole grains; no HFCS",False,,claude,health;naturalness
+obf:0840044714095,text,False,comfort,cozy gentle,False,,claude,comfort
+obf:0722510926006,text,False,effectiveness;health;indulgence;trust,healthy feet; guaranteed relief,False,,claude,effectiveness;health;indulgence;trust
+off:7029121110538,text,False,effectiveness;health;indulgence,protein; performance,False,,claude,effectiveness;health;indulgence
+off:0032917000132,text,False,health;naturalness;trust,organic; supports throat health,False,,claude,health;naturalness;trust
+off:0810183490044,text,False,health;naturalness,zero sugar hydration,False,,claude,health;naturalness
+off:0044000073787,text,True,,gluten free only,False,,none,
+off:0198420649197,text,False,exclusivity;indulgence,limited offering,False,,claude,exclusivity;indulgence
+off:0850017468184,text,False,health;indulgence;naturalness,"protein, keto; no artificial; non GMO",False,,claude,health;indulgence;naturalness
+off:0041415038073,text,False,naturalness;trust,organic,False,,claude,naturalness;trust
+off:0021908453071,text,False,indulgence;naturalness,non GMO,False,,claude,indulgence;naturalness
+off:0036632029560,text,False,health;naturalness,supports gut health,False,,claude,health;naturalness
+off:0810091781586,text,False,naturalness,non GMO,False,,claude,naturalness
+obf:0071249665671,text,False,effectiveness;health,"72h, replumps",False,,claude,effectiveness;health
+off:0856416000710,text,False,indulgence;naturalness,wildly delicious; non GMO,False,,claude,indulgence;naturalness
+obf:0012044045947,text,True,,,False,,none,
+off:0705016521029,text,False,health;indulgence;naturalness;trust,"trusted by sport, tested; protein",False,,claude,health;indulgence;naturalness;trust
+off:0705599013416,text,False,health;indulgence;strength,"protein-packed, whole grain; power cup",False,,claude,health;indulgence;strength
+off:0041220880904,text,False,luxury;naturalness;tranquility,premium,False,,claude,luxury;naturalness;tranquility
+off:0857730006037,text,False,indulgence;naturalness,"organic, non GMO",True,health;naturalness;indulgence;nostalgia,human,health;naturalness;indulgence;nostalgia
+off:0011110102201,text,False,health,"calcium, vitamin",False,,claude,health
+obf:0037000976677,text,False,effectiveness;health;naturalness;trust,helps prevent staining,False,,claude,effectiveness;health;naturalness;trust
+obf:0840074307625,text,True,,,False,,none,
+off:0194346158294,text,False,indulgence;luxury;naturalness,premium; no artificial flavors or colors,True,luxury;naturalness;indulgence,human,luxury;naturalness;indulgence
+obf:0033200197935,text,False,naturalness;tranquility,"aluminum free, no parabens; natural deodorizers",False,,claude,naturalness;tranquility
+obf:0049696718660,text,False,effectiveness;health,"refresh nourish, split ends",False,,claude,effectiveness;health
+off:0016185132603,text,False,health;naturalness;trust;youthfulness,"fight signs of aging; nourish skin, healthy",False,,claude,health;naturalness;trust;youthfulness
+off:0888849006397,text,False,health;indulgence,"low sugar, high fiber",True,health;indulgence,human,health;indulgence
+obf:0829576020058,text,False,comfort;naturalness,gently cleanses; down-to-earth,False,,claude,comfort;naturalness
+off:4337256673181,text,False,naturalness,bio; no added flavourings,False,,claude,naturalness
+off:0039978003669,text,False,health;naturalness,non GMO; whole grain,False,,claude,health;naturalness
+obf:0854296004675,text,False,naturalness,"no artificial, no dyes, no SLS; natural flavor",False,,claude,naturalness
+off:0077890498538,text,False,naturalness,organic,False,,claude,naturalness
+off:0076950450424,text,False,health;naturalness;trust,organic; supports vitality,True,health;naturalness;purity;trust,human,health;naturalness;purity;trust
+obf:3605972264602,text,False,effectiveness;health;trust,full coverage; clinically tested,True,health;naturalness;trust,human,health;naturalness;trust
+off:0032917101730,text,False,naturalness;nostalgia;trust,"organic, naturally caffeine free; since",False,,claude,naturalness;nostalgia;trust
+obf:0078742208435,text,False,comfort;health,"ultra soft, comfort",False,,claude,comfort;health
+off:0859686004396,text,False,indulgence;naturalness;trust,non GMO,False,,claude,indulgence;naturalness;trust
+off:0034000460601,text,True,,,False,,none,
+obf:8909106028623,text,False,health,extra health,False,,claude,health
+off:0076950450677,text,False,health;naturalness,organic; detox,False,,claude,health;naturalness
+obf:0819156021278,text,False,effectiveness,24 hr,False,,claude,effectiveness
+obf:1200198038178,text,False,comfort;naturalness;purity,gentle clean; without sulfates parabens dyes,False,,claude,comfort;naturalness;purity
+off:0850028051375,text,False,naturalness,organic,False,,claude,naturalness
+obf:4066447468038,text,False,health;trust,dermatologically tested,False,,claude,health;trust
+off:0052603065009,text,False,health;naturalness,"organic, non GMO",False,,claude,health;naturalness
+off:0860004840473,text,False,health;naturalness,organic plant-based real food; no preservatives/fillers; protein,False,,claude,health;naturalness
+off:0685443700078,text,False,luxury;purity,premium; 100% pure,False,,claude,luxury;purity
+obf:0850370048481,text,False,effectiveness;health,oral wellness; whitening,False,,claude,effectiveness;health
+off:0041220851478,text,False,health;luxury;naturalness,premium herbal; caffeine free,False,,claude,health;luxury;naturalness
+off:0030000262917,text,False,health;naturalness,whole grain,False,,claude,health;naturalness
+off:0074027099033,text,False,luxury;nostalgia,premium; innovation since,False,,claude,luxury;nostalgia
+obf:0072140043247,text,False,comfort;health;indulgence;tranquility;trust,healing dry skin; soothes; tested,False,,claude,comfort;health;indulgence;tranquility;trust
+off:0078742236025,text,True,,natural flavor only,False,,none,
+off:0038000138607,text,True,,,False,,none,
+off:0058449450573,text,False,naturalness;nostalgia,"organic, non GMO; homestyle",False,,claude,naturalness;nostalgia
+off:0694990083640,text,False,indulgence;purity,pure cocoa butter,False,,claude,indulgence;purity
+off:4099100012392,text,False,excitement;naturalness;trust,adventure blend; fair trade,False,,claude,excitement;naturalness;trust
+off:6111243592093,text,False,health,"protein, no added sugar",False,,claude,health
+obf:0041507051614,text,False,comfort;health;naturalness,"cushions as it cleanses, hydrating",False,,claude,comfort;health;naturalness
+obf:0310158850007,text,False,comfort;effectiveness,gentle whitening,False,,claude,comfort;effectiveness
+off:0015000047320,text,False,naturalness,"no artificial, no preservatives; real fruit",False,,claude,naturalness
+off:0842595135077,text,False,excitement;health;naturalness,"energy; no artificial, no sugar; natural; supports",False,,claude,excitement;health;naturalness
+off:0016000163478,text,False,health;indulgence;naturalness,"heart healthy, lower cholesterol; no artificial flavors",False,,claude,health;indulgence;naturalness
+off:0068826212748,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+off:0052100070667,text,False,purity,pure anise extract,False,,claude,purity
+off:0039978033758,text,False,health;naturalness;nostalgia,old fashioned; whole grain; non GMO,False,,claude,health;naturalness;nostalgia
+off:0024474394304,text,False,excitement;health;naturalness,"energy; organic, naturally; zero sugar",False,,claude,excitement;health;naturalness
+off:4056489343301,text,False,naturalness,organic,False,,claude,naturalness
+obf:7290119489107,text,False,health,leaving healthy hair,False,,claude,health
+off:0889392080650,text,False,effectiveness;excitement;health;naturalness,"essential energy; live fit; accelerates metabolism, burns fat",True,health;strength;indulgence;excitement,human,health;strength;indulgence;excitement
+off:9010158016762,text,False,indulgence;naturalness;trust,organic,False,,claude,indulgence;naturalness;trust
+off:0860006881832,text,False,excitement;health;naturalness;purity,clean energy; zero preservatives; zero sugar,False,,claude,excitement;health;naturalness;purity
+off:0733739021724,text,False,health;naturalness;trust,"high quality protein, bioavailable; no GMOs",False,,claude,health;naturalness;trust
+off:0032917007841,text,False,health;naturalness,"immune, wellness; organic",False,,claude,health;naturalness
+off:0041190055623,text,False,health;indulgence;naturalness,organic; vitamins and calcium,False,,claude,health;indulgence;naturalness
+obf:0086800066507,text,False,effectiveness;health;naturalness;trust,"dermatologist recommended; won't clog pores, water resistant; oxybenzone free",False,,claude,effectiveness;health;naturalness;trust
+obf:0840797155350,text,False,comfort;health;indulgence,"gently cleanses, moisture rich",False,,claude,comfort;health;indulgence
+off:0681131284950,text,False,health;naturalness,overall health and wellness,False,,claude,health;naturalness
+off:0708820551183,text,False,indulgence;trust,smooth balanced,False,,claude,indulgence;trust
+off:0688267182495,text,False,health;naturalness,protein; no artificial/preservatives; plant blend,False,,claude,health;naturalness
+off:0017642779003,text,True,,naturally flavored only,False,,none,
+off:0601408305010,text,False,health;indulgence;naturalness;nostalgia,generations old recipe; no preservatives,True,sophistication,human,sophistication
+obf:0832992012675,text,False,naturalness,"organic, natural",False,,claude,naturalness
+off:4061463879929,text,True,,,False,,none,
+off:4335619250734,text,False,excitement;naturalness,energy drink,False,,claude,excitement;naturalness
+obf:0810051088557,text,False,comfort;effectiveness,"anti-sore, relieves discomfort",False,,claude,comfort;effectiveness
+off:0009542037949,text,True,,,False,,none,
+off:0857127003335,text,False,health;indulgence;naturalness;purity,nothing artificial; chewy delicious; whole grains; real,True,naturalness;purity;indulgence;excitement,human,naturalness;purity;indulgence;excitement
+off:0098100101291,text,False,excitement;health;naturalness,energy; zero sugar,False,,claude,excitement;health;naturalness
+off:0033674159033,text,False,health;naturalness;trust,"supports immune, heart; tested",True,femininity;health;naturalness;purity;trust,human,femininity;health;naturalness;purity;trust
+off:0850028051757,text,True,,naturally flavored only,False,,none,
+off:0613008720711,text,False,health;naturalness,"100% natural; diet, ginseng",False,,claude,health;naturalness
+off:0034000018710,text,True,,,False,,none,
+off:0850036606031,text,False,naturalness,organic,False,,claude,naturalness
+obf:9312657008027,text,False,naturalness;trust,natural certified,False,,claude,naturalness;trust
+off:0811620021968,text,False,health;strength,protein; core power,False,,claude,health;strength
+obf:9000101813111,text,True,,,False,,none,
+obf:0022796916167,text,False,youthfulness,renewing,False,,claude,youthfulness
+off:0686207009147,text,False,indulgence;naturalness,non GMO,False,,claude,indulgence;naturalness
+obf:3606000560239,text,False,health;intelligence;naturalness;trust,"developed with dermatologists; without parabens, dyes",False,,claude,health;intelligence;naturalness;trust
+off:0070177229863,text,False,excitement;health;naturalness;purity,pure peppermint; caffeine free; uplifting,False,,claude,excitement;health;naturalness;purity
+obf:0022796936974,text,False,effectiveness;health;trust,"nutrient rich, heals dry damaged ends",True,health;purity,human,health;purity
+off:0052159000066,text,False,naturalness,organic,False,,claude,naturalness
+obf:0812154038507,text,False,naturalness;purity,"silicone/sulfate/paraben free, clean ingredients",False,,claude,naturalness;purity
+off:5021991200113,text,False,naturalness,organic,False,,claude,naturalness
+off:0860006506841,text,False,health;trust;youthfulness,"keto, joint; skin radiance; NSF/GMP certified",False,,claude,health;trust;youthfulness
+obf:0654749361269,text,False,effectiveness;naturalness,organics; thicker fuller hair; no GMOs,False,,claude,effectiveness;naturalness
+obf:0289841361833,text,False,excitement;masculinity,working man's; energize,True,strength;naturalness;excitement,human,strength;naturalness;excitement
+off:0036632042644,text,False,health;naturalness,"protein, no added sugar",False,,claude,health;naturalness
+off:0018627115113,text,False,health;naturalness,organic; whole wheat,False,,claude,health;naturalness
+off:0041570110195,text,False,health;naturalness,no added sugar; non GMO,False,,claude,health;naturalness
+obf:0086800687900,text,False,effectiveness;health;purity;trust,"dermatologist recommended; water resistant; clean feel, oxybenzone free",True,health;naturalness;trust,human,health;naturalness;trust
+obf:00992008,text,False,health;indulgence;naturalness,fragrance/oil free; enriched with vitamin,False,,claude,health;indulgence;naturalness
+off:0810091781418,text,False,naturalness,non GMO; dairy free avocado oil,True,naturalness,human,naturalness
+off:0849429001461,text,False,naturalness,organic,False,,claude,naturalness
+off:5060403118936,text,False,indulgence;naturalness,creamy; organic,False,,claude,indulgence;naturalness
+obf:0810170040085,text,False,youthfulness,"gorgeous, radiant skin",False,,claude,youthfulness
+off:5900102018086,text,False,health;indulgence;naturalness,"no artificial; feeling better, doing better",False,,claude,health;indulgence;naturalness
+off:0025500304076,text,False,indulgence;strength,smooth; robust flavor,False,,claude,indulgence;strength
+obf:9877837036783,text,True,,,False,,none,
+off:0074312055355,text,False,health;intelligence;naturalness;purity;trust,"trusted quality, guaranteed, tested; purest ingredients, free-from; backed by science; committed to your health",True,health;effectiveness;naturalness;purity;intelligence;trust,human,health;effectiveness;naturalness;purity;intelligence;trust
+obf:0850020056545,text,False,effectiveness;health;naturalness;trust,dermatologist tested; protect,False,,claude,effectiveness;health;naturalness;trust
+off:0645860018880,text,False,sophistication,cafe artesanal,False,,claude,sophistication
+obf:0035000985378,text,False,effectiveness;health;indulgence;purity,eliminates bacteria; clean protect,False,,claude,effectiveness;health;indulgence;purity
+off:0041415481435,text,True,,,False,,none,
+obf:8052211975723,text,True,,,False,,none,
+off:00593229,text,True,,,False,,none,
+off:0766536009800,text,False,health;indulgence;naturalness,"organic, plant; protein, easy to digest",False,,claude,health;indulgence;naturalness
+obf:0026395101085,text,False,comfort;health;tranquility,soothing,False,,claude,comfort;health;tranquility
+obf:0667559287339,text,False,comfort;purity,gentle; made without dye,False,,claude,comfort;purity
+off:0602652434051,text,False,health;indulgence,"protein, whole grains, fiber",True,health;naturalness;indulgence,human,health;naturalness;indulgence
+off:4061463369949,text,False,health;naturalness,"organic, natural; health star",False,,claude,health;naturalness
+off:00789004,text,False,indulgence,thick and creamy,False,,claude,indulgence
+off:0686207401170,text,False,indulgence;naturalness,non GMO,True,naturalness;indulgence,human,naturalness;indulgence
+off:0642461220803,text,False,indulgence,"rich Belgian chocolate, crunchy",False,,claude,indulgence
+off:7896078301926,text,False,indulgence;sophistication,gourmet,False,,claude,indulgence;sophistication
+off:0020735161753,text,False,indulgence;luxury;nostalgia,"homemade, old-fashioned; premium",False,,claude,indulgence;luxury;nostalgia
+off:0867657000407,text,False,effectiveness;excitement;health,healthy energy; calorie burning,False,,claude,effectiveness;excitement;health
+off:00861618,text,True,,nutrition panel only,False,,none,
+obf:3614229839456,text,False,purity,purity made simple,False,,claude,purity
+off:0015839097190,text,False,naturalness,organic,False,,claude,naturalness
+obf:0302990532364,text,False,comfort;effectiveness;health;indulgence;naturalness;purity,"gentle; renewal, softer smoother; hypoallergenic, without paraben",True,health;naturalness;comfort;tranquility,human,health;naturalness;comfort;tranquility
+obf:0810095596339,text,False,health;naturalness,sulfate paraben free,True,health;naturalness;tranquility,human,health;naturalness;tranquility
+off:4061459178982,text,False,excitement,adventure blend,False,,claude,excitement
+off:0049000547436,text,False,exclusivity,limited edition,True,indulgence,human,indulgence
+off:0705599018930,text,False,health,protein oatmeal,False,,claude,health
+off:0850003833262,text,False,excitement;health;indulgence;intelligence,functional protein; wake caffeine; focus,False,,claude,excitement;health;indulgence;intelligence
+off:0078742204956,text,False,naturalness,organic,False,,claude,naturalness
+obf:8809990960200,text,False,comfort;health;indulgence;innocence;naturalness;tranquility;trust,"baby; soothing; fragrance/steroid free; eczema association, tested",True,health;naturalness;purity;trust,human,health;naturalness;purity;trust
+off:0819573013764,text,False,health;naturalness,"organic, no GMOs; protein, fiber",False,,claude,health;naturalness
+off:0850003748771,text,False,health;naturalness,organic; hydrating,False,,claude,health;naturalness
+obf:4751024880425,text,False,naturalness,organic; pure (brand stripped),True,naturalness,human,naturalness
+obf:9421035739887,text,False,comfort;health;naturalness;youthfulness,naturally derived; soft resilient skin; firming,False,,claude,comfort;health;naturalness;youthfulness
+off:4099100221275,text,False,naturalness,organic,False,,claude,naturalness
+off:0689544081562,text,False,naturalness,non GMO; rBGH free,False,,claude,naturalness
+off:0851770008686,text,False,health;naturalness,organic; protein,False,,claude,health;naturalness
+off:0041220775873,text,False,health;indulgence;naturalness,protein; no artificial flavors,False,,claude,health;indulgence;naturalness
+off:0074312553684,text,False,effectiveness;health;luxury;naturalness;strength;trust,"rebuild lean muscle, push harder; protein; premium whey; recovers faster",True,health;effectiveness;strength;intelligence;trust,human,health;effectiveness;strength;intelligence;trust
+obf:0840044707103,text,False,comfort;health;indulgence,cozy,False,,claude,comfort;health;indulgence
+obf:0198168001646,text,False,naturalness;purity,pure all natural,False,,claude,naturalness;purity
+off:3608393164858,text,False,health;purity,pure whey protein,False,,claude,health;purity
+off:0027917009179,text,False,health;indulgence;naturalness;trust,"America's #1; delicious yummy; immune, bone support; no HFCS",False,,claude,health;indulgence;naturalness;trust
+off:0030000567296,text,False,health;naturalness,whole grain; heart healthy,False,,claude,health;naturalness
+off:0817670012321,text,False,indulgence;naturalness;trust,organic; no additives,False,,claude,indulgence;naturalness;trust
+off:0894162002039,text,False,indulgence;luxury;nostalgia,finest quality; European tradition,False,,claude,indulgence;luxury;nostalgia
+off:0702669932868,text,False,health;naturalness;trust,"third party tested, quality guaranteed; protein; non-GMO",False,,claude,health;naturalness;trust
+obf:0030772218662,text,False,comfort;naturalness,gentle; free added dyes,False,,claude,comfort;naturalness
+obf:0022796900920,text,False,comfort;health;indulgence;naturalness,"decadent, sweet; softness, nourishing",False,,claude,comfort;health;indulgence;naturalness
+off:0705599019401,text,False,health;indulgence,protein packed,False,,claude,health;indulgence
+off:0053600164337,text,False,naturalness,"natural dahi, fresh",False,,claude,naturalness
+off:0889392021455,text,False,effectiveness;excitement;health;naturalness,live fit; accelerates metabolism burns fat,True,naturalness;indulgence;excitement,human,naturalness;indulgence;excitement
+obf:0820645226067,text,False,health;indulgence;naturalness,luscious; no sulfates parabens artificial colors,True,health;indulgence,human,health;indulgence
+off:0810151650326,text,False,luxury;naturalness,premium,False,,claude,luxury;naturalness
+off:0613008715267,text,False,indulgence;naturalness,"100% natural; no artificial, no preservatives",False,,claude,indulgence;naturalness
+obf:2000000151843,text,False,comfort;naturalness;purity;sensuality,wetter sex; gentle formula; not made with parabens etc,True,naturalness;comfort;tranquility;sensuality,human,naturalness;comfort;tranquility;sensuality
+off:0036632040916,text,False,health,gut health,False,,claude,health
+off:0850024267930,text,False,indulgence;naturalness;trust,"get back to simple, no refined sugar; organic grass-fed",False,,claude,indulgence;naturalness;trust
+off:0072392322183,text,False,health;purity,zero sugar hydration; pure,False,,claude,health;purity
+off:04358004,text,False,excitement;health;naturalness,energy; B vitamins,False,,claude,excitement;health;naturalness
+off:0012000182839,text,False,purity,unsweetened pure brewed tea,False,,claude,purity
+obf:0022400011240,text,False,effectiveness;health;naturalness,natural origin ingredients; 48h protection,False,,claude,effectiveness;health;naturalness
+off:0810049184520,text,False,naturalness,organic,False,,claude,naturalness
+off:0011110099488,text,False,excitement;exclusivity;indulgence,extreme; private selection,False,,claude,excitement;exclusivity;indulgence
+off:0815211010201,text,False,health;indulgence;luxury;naturalness;strength,"premium; organic, non GMO; protein; power",False,,claude,health;indulgence;luxury;naturalness;strength
+off:0722430500164,text,False,naturalness,"organic, no GMOs",False,,claude,naturalness
+obf:0773602040605,text,False,nostalgia,retro matte,True,nostalgia,human,nostalgia
+off:0081312400009,text,False,health;naturalness,organic; active probiotics,False,,claude,health;naturalness
+obf:0810095594656,text,False,indulgence;masculinity;naturalness;trust,tested by men; natural; aluminum free,False,,claude,indulgence;masculinity;naturalness;trust
+off:0637480020848,text,False,health;indulgence;naturalness,no artificial colors/flavors/preservatives; protein meal,False,,claude,health;indulgence;naturalness
+off:0099482472351,text,False,health;indulgence;naturalness,"plant-based, non GMO; protein",False,,claude,health;indulgence;naturalness
+off:0023249091042,text,False,health;intelligence;naturalness,"plant-based, non GMO; bone; sports research",False,,claude,health;intelligence;naturalness
+off:0070847899433,text,False,excitement,high caffeine monster,False,,claude,excitement
+off:2000000162524,text,False,health;indulgence,"light, protein; chocolatey goodness",False,,claude,health;indulgence
+off:0745998500254,text,False,naturalness,organic; small farmers,False,,claude,naturalness
+off:0033984036727,text,False,effectiveness;health;indulgence;naturalness,excellent protein; natural source; highly efficient,False,,claude,effectiveness;health;indulgence;naturalness
+off:0884912004710,text,False,health;naturalness,"whole grain, fiber, 0g added sugar; non GMO",False,,claude,health;naturalness
+off:0681131386937,text,False,effectiveness;health;indulgence;intelligence;naturalness,plant protein; advanced recovery,False,,claude,effectiveness;health;indulgence;intelligence;naturalness
+off:0020200070337,text,False,excitement;indulgence;naturalness,explore; ice-cream inspired,False,,claude,excitement;indulgence;naturalness
+obf:0736150172129,text,False,effectiveness;health;naturalness,natural skin perfector; broad spectrum,False,,claude,effectiveness;health;naturalness
+obf:0381372026967,text,False,comfort;health;innocence,"baby, delicate; gently",False,,claude,comfort;health;innocence
+obf:3337872418570,text,False,effectiveness;health;innocence;naturalness,"triple repair, 48hr; fragrance/paraben free; babies",False,,claude,effectiveness;health;innocence;naturalness
+obf:0041167096109,text,False,effectiveness;naturalness;trust,anticavity; alcohol free,False,,claude,effectiveness;naturalness;trust
+off:0794522904006,text,False,naturalness,organic,True,health;naturalness;indulgence,human,health;naturalness;indulgence
+off:0850064950106,text,False,comfort;health;indulgence,"protein, no added sugar; soft",False,,claude,comfort;health;indulgence
+off:00681896,text,False,naturalness,organic,True,health;naturalness;indulgence;trust,human,health;naturalness;indulgence;trust
+off:4099100167931,text,True,,,False,,none,
+off:7790045000907,text,False,health,"no added salt, no cholesterol, omega-9",False,,claude,health
+off:0085239097397,text,False,indulgence;trust,smooth finish,False,,claude,indulgence;trust
+obf:0041167093818,text,False,effectiveness;naturalness,helps prevent cavities; alcohol free,False,,claude,effectiveness;naturalness
+off:0829515326517,text,False,naturalness,no artificial; real corn and vegetables,False,,claude,naturalness
+off:0023923202009,text,False,health;indulgence;naturalness,"organic, non GMO; iron, vitamins",True,health;naturalness;indulgence,human,health;naturalness;indulgence
+off:0089094021191,text,False,health;naturalness;purity;strength,"muscle, lean mean machine; pure, no impurities; protein",False,,claude,health;naturalness;purity;strength
+off:0073472002551,text,False,health;naturalness;nostalgia,"organic, sprouted; whole grain; holy scriptures",False,,claude,health;naturalness;nostalgia
+off:0705016520312,text,False,effectiveness;health;indulgence;naturalness;trust,"award winning, trusted by sport; fast absorbing; rich chocolate; protein",True,health;effectiveness;strength;naturalness;purity;intelligence;trust,human,health;effectiveness;strength;naturalness;purity;intelligence;trust
+obf:0057521282200,text,False,effectiveness,triple action,False,,claude,effectiveness
+obf:0850075780020,text,False,effectiveness;health;intelligence;naturalness,"reduces sensitivity, builds protection; nano-hydroxyapatite",False,,claude,effectiveness;health;intelligence;naturalness
+off:0658564723981,text,False,excitement,exotic tropical,False,,claude,excitement
+off:00776165,text,False,excitement;naturalness,energy bar; organic,False,,claude,excitement;naturalness
+off:0016000163676,text,False,health;naturalness,"whole grain, lower cholesterol",False,,claude,health;naturalness
+off:0898220010646,text,False,health;intelligence;naturalness;trust,"no artificial, no fillers; state-of-the-art technology; protein",False,,claude,health;intelligence;naturalness;trust
+off:0099482497989,text,True,,,False,,none,
+off:00865623,text,False,naturalness,organic,False,,claude,naturalness
+off:0850028062890,text,False,naturalness,no GMOs,False,,claude,naturalness
+off:0020662101266,text,False,naturalness;nostalgia,old fashioned; no HFCS,False,,claude,naturalness;nostalgia
+obf:0681131151351,text,False,youthfulness,renewing,False,,claude,youthfulness
+obf:0022796916129,text,False,luxury;sensuality;youthfulness,"renewing, restored; precious; seductive",True,health;effectiveness;naturalness,human,health;effectiveness;naturalness
+off:0822249011582,text,False,health;indulgence,"protein, 3g sugar",False,,claude,health;indulgence
+off:0076950450172,text,False,health;naturalness;trust,organic; supports healthy digestion,False,,claude,health;naturalness;trust
+off:0037014321074,text,False,naturalness;trust,"plant-based, non GMO; 10% profits to wildlife",False,,claude,naturalness;trust
+obf:0383711005305,text,False,effectiveness;health,"visibly repairs damage, prevents breakage",True,health,human,health
+off:0745998412014,text,False,naturalness,organic,False,,claude,naturalness
+off:0099482472085,text,False,health;naturalness,organic; live active cultures,False,,claude,health;naturalness
+obf:0634084471403,text,False,effectiveness;health;naturalness,mineral; water resistant,False,,claude,effectiveness;health;naturalness
+off:0079893400327,text,False,naturalness;trust,"organic, non GMO",False,,claude,naturalness;trust
+obf:0814627025007,text,False,effectiveness;health;naturalness,triple action; vitamin C,False,,claude,effectiveness;health;naturalness
+obf:0812326012281,text,False,naturalness,sulfate-free; fresh ingredients,False,,claude,naturalness
+off:0857064007113,text,False,indulgence;naturalness,no preservatives,False,,claude,indulgence;naturalness
+off:0894058000958,text,False,naturalness,"organic, whole leaf, plant based packaging",False,,claude,naturalness
+off:0660726534212,text,False,health;strength,"muscle rebuilding; protein, vitamins",True,health;strength;naturalness,human,health;strength;naturalness
+off:0813636022366,text,False,naturalness;trust,direct trade better coffee,False,,claude,naturalness;trust
+off:0733739021229,text,False,health;naturalness;trust,complete protein; natural,False,,claude,health;naturalness;trust
+off:0787572101723,text,False,comfort;health;naturalness,organic; may reduce cholesterol; hearty,False,,claude,comfort;health;naturalness
+off:0850025850599,text,True,,,False,,none,
+off:0829835000128,text,False,health;indulgence;naturalness;nostalgia,"health wellness, nutritious; superfoods, farm; family farm roots; great tasting",False,,claude,health;indulgence;naturalness;nostalgia
+off:0039278030525,text,False,health,promotes healthy blood pressure,False,,claude,health
+obf:3574661491875,text,False,effectiveness,"whiter teeth, removes tough stains",False,,claude,effectiveness
+obf:0052800482319,text,False,effectiveness;health;indulgence;intelligence;purity,"clinically shown, 24hr; advanced therapy; clean non-greasy",False,,claude,effectiveness;health;indulgence;intelligence;purity
+off:0033984032293,text,False,health;naturalness,"supports energy, heart health; vegan no sugar",True,health,human,health
+obf:0017000118567,text,False,youthfulness,refresh and renew,False,,claude,youthfulness
+off:0850041023069,text,False,health;indulgence;naturalness,plant-based; heavenly dreamy; no added sugar,False,,claude,health;indulgence;naturalness
+off:0096619277810,text,False,health;naturalness,no added sugar; free of dairy lactose soy,False,,claude,health;naturalness
+off:0860008560520,text,False,naturalness,natural,False,,claude,naturalness
+off:0850473002083,text,False,health;indulgence;naturalness;nostalgia;trust,natural; probiotic; family-owned; since established,False,,claude,health;indulgence;naturalness;nostalgia;trust
+obf:0072140633820,text,False,effectiveness;health;indulgence;naturalness,"repairs, immediately smoothes; natural moisturizing factors",False,,claude,effectiveness;health;indulgence;naturalness
+off:4061463945525,text,False,exclusivity;trust,guarantee; sold exclusively,False,,claude,exclusivity;trust
+off:0850002207286,text,False,naturalness;purity,clean coffee; organic,False,,claude,naturalness;purity
+off:0864421000359,text,False,naturalness,organic,False,,claude,naturalness
+off:5011835103823,text,False,indulgence;naturalness,organic; no artificial preservatives,False,,claude,indulgence;naturalness
+obf:0072140110475,text,False,comfort;effectiveness;health;naturalness;tranquility,proven to restore; soothing; no preservatives/fragrance; healthy skin,False,,claude,comfort;effectiveness;health;naturalness;tranquility
+off:0886926497496,text,True,,,False,,none,
+off:0733739021564,text,False,health;naturalness;trust,"good health, complete protein; non GMO",False,,claude,health;naturalness;trust
+obf:0840797140479,text,False,naturalness,natural deodorant,False,,claude,naturalness
+off:0810116126804,text,False,health;naturalness,"hydration, zero added sugar; no artificial; naturally flavored",False,,claude,health;naturalness
+obf:0057800814214,text,True,,,False,,none,
+off:0041260381591,text,False,health;indulgence;naturalness,plant based; protein,False,,claude,health;indulgence;naturalness
+off:0850059419236,text,False,health;indulgence;naturalness;purity,certified organic plant based; only ingredients; protein,False,,claude,health;indulgence;naturalness;purity
+off:0636046355431,text,False,naturalness;sophistication,organic; master tea blender,False,,claude,naturalness;sophistication
+off:0041220659814,text,False,health;indulgence,creamy; vitamin,False,,claude,health;indulgence
+off:0070177250997,text,False,comfort;health;naturalness;tranquility,"soothing; living well, do you good",False,,claude,comfort;health;naturalness;tranquility
+off:0745998411086,text,False,naturalness,organic,False,,claude,naturalness
+off:0044000050986,text,False,naturalness,"quality, simply; non GMO, grown",False,,claude,naturalness
+off:0028000771652,text,False,excitement;indulgence,rich taste; refreshing,False,,claude,excitement;indulgence
+off:00007361,text,False,health;naturalness;purity,grass-fed; pure protein; gut bone joint health,False,,claude,health;naturalness;purity
+off:4008713756661,text,False,comfort;health;naturalness,"high fibre, lowers cholesterol; extra suaves",False,,claude,comfort;health;naturalness
+off:0602938513715,text,False,health;naturalness,"protein, no sugar; 100% grass fed; no artificial sweeteners",False,,claude,health;naturalness
+off:0194346157204,text,False,indulgence;luxury;strength;trust,premium Swiss; deep and intense; fair trade sourced,False,,claude,indulgence;luxury;strength;trust
+off:0658010115933,text,False,indulgence;naturalness;trust,"raw organic, non GMO",False,,claude,indulgence;naturalness;trust
+off:0076950203471,text,False,naturalness;nostalgia;tranquility,"calming, mild sedative; organic; traditionally used",True,naturalness;tranquility,human,naturalness;tranquility
+off:0719410205003,text,False,excitement,energy,False,,claude,excitement
+off:4260582962554,text,False,naturalness,organic,False,,claude,naturalness
+off:0078742349565,text,False,health;naturalness,no added sugar; non GMO,False,,claude,health;naturalness
+off:0749826003207,text,False,health;indulgence;naturalness,high protein; pure; deluxe chocolate,False,,claude,health;indulgence;naturalness
+off:0079893602806,text,False,naturalness,organic,False,,claude,naturalness
+obf:2000000151856,text,False,health;intelligence;youthfulness,anti-wrinkle; stem cellular,False,,claude,health;intelligence;youthfulness
+off:0705599014185,text,False,health;indulgence;naturalness,protein-packed; no GMOs,False,,claude,health;indulgence;naturalness
+off:0079893302478,text,False,health;indulgence;naturalness,"plant-based, naturally; protein",False,,claude,health;indulgence;naturalness
+off:0099482479657,text,False,health;naturalness,"real organic maple, non GMO; fiber",False,,claude,health;naturalness
+off:45538599,text,False,naturalness,dairy free lactose free,False,,claude,naturalness
+off:0072310010833,text,True,,"caffeine free, freshness",False,,none,
+off:0859969210452,text,False,health;indulgence;naturalness;trust,organic; low GI,False,,claude,health;indulgence;naturalness;trust
+off:0680275036241,text,False,indulgence;naturalness;trust,"rich, tea of all teas; organic, fairtrade",False,,claude,indulgence;naturalness;trust
+obf:0840435401726,text,False,sophistication;tranquility,inspired by California coast; art,True,indulgence;tranquility,human,indulgence;tranquility
+off:5011835100624,text,False,indulgence;naturalness;trust,organic,False,,claude,indulgence;naturalness;trust
+off:0850029742814,text,False,health;intelligence,"high protein, low sugar; ultra-filtered",True,health;naturalness;purity,human,health;naturalness;purity
+obf:0022796901217,text,False,comfort;effectiveness;naturalness;strength;trust,"strength, damage remedy, transforms; silky soft; sulfate/paraben free",False,,claude,comfort;effectiveness;naturalness;strength;trust
+off:0015794020004,text,False,health;indulgence;intelligence;naturalness;trust,"science by nature, technologies; grass-fed, non-GMO; immune digestible",False,,claude,health;indulgence;intelligence;naturalness;trust
+obf:0037000290353,text,False,effectiveness;health,"dandruff, scalp balancing",True,health;effectiveness;tranquility,human,health;effectiveness;tranquility
+off:0050428355336,text,False,health,excellent source of protein,False,,claude,health
+obf:0639844110301,text,False,luxury;naturalness;nostalgia,since; premium coconut oil; castile,False,,claude,luxury;naturalness;nostalgia
+off:0846034056107,text,False,health;luxury,gold,False,,claude,health;luxury
+off:0851770006897,text,False,health;innocence;naturalness,organic; protein; kids,False,,claude,health;innocence;naturalness
+obf:0080878171354,text,False,effectiveness;health,moisture renewal,False,,claude,effectiveness;health
+off:0195893120581,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+obf:0810207680680,text,False,comfort;health;naturalness;tranquility,"microbiome, prebiotic; alcohol/fluoride free; soothing aloe",False,,claude,comfort;health;naturalness;tranquility
+off:0072036987549,text,True,,,False,,none,
+off:0036632081377,text,False,health;naturalness,"protein, less sugar; non GMO",False,,claude,health;naturalness
+off:0857640006158,text,False,health;naturalness,full disclosure; protein,False,,claude,health;naturalness
+off:0898999012452,text,False,naturalness,"organic, non GMO",True,naturalness;indulgence,human,naturalness;indulgence
+off:4067796063585,text,False,naturalness;tranquility,organic,True,naturalness,human,naturalness
+off:0818290011046,text,True,,,False,,none,
+off:0794522003549,text,False,comfort;health;naturalness;tranquility;trust,"calm, unwind, relaxing; soothing; regenerative organic",False,,claude,comfort;health;naturalness;tranquility;trust
+obf:0827854007081,text,False,effectiveness;health;naturalness,complete protection; aluminum free,False,,claude,effectiveness;health;naturalness
+off:7501032300272,text,False,health;indulgence,"rico; calcium, sin azucar",False,,claude,health;indulgence
+obf:6938270103036,text,True,,,False,,none,
+off:0042400217879,text,False,health;naturalness;nostalgia,"old fashioned, mom's; non GMO; no artificial",False,,claude,health;naturalness;nostalgia
+obf:7501054549857,text,False,effectiveness;intelligence,48h protection; anti-pollution technology,False,,claude,effectiveness;intelligence
+off:0009800800162,text,True,,,False,,none,
+off:0787651760230,text,False,effectiveness;health;intelligence;naturalness;trust,"urinary tract health; clinical strength, cleanse protect; studies",True,health;effectiveness;naturalness;purity;intelligence;trust,human,health;effectiveness;naturalness;purity;intelligence;trust
+obf:0810019610462,text,False,effectiveness;health;intelligence;youthfulness,plump fine lines; deep hydration; molecules,True,health;youthfulness,human,health;youthfulness
+off:4099100225396,text,False,health;indulgence,"functional protein, omega, MCT",False,,claude,health;indulgence
+off:00741941,text,False,health,"supports skin, bones",False,,claude,health
+off:0705016353132,text,False,effectiveness;health;indulgence;naturalness;trust,"we test you trust, trusted leader; ultra-fast absorbing performance; protein",False,,claude,effectiveness;health;indulgence;naturalness;trust
+off:0890985001884,text,False,health;naturalness,complete protein; non-GMO,True,health;naturalness;purity,human,health;naturalness;purity
+off:87170726,text,True,,,False,,none,
+off:0024182025057,text,False,naturalness,organic,False,,claude,naturalness
+off:0085239295991,text,False,naturalness;tranquility;trust,organic; chamomile lavender herbal,False,,claude,naturalness;tranquility;trust
+off:0070177231446,text,False,indulgence;naturalness;nostalgia;sophistication,to her majesty; rich mellow,False,,claude,indulgence;naturalness;nostalgia;sophistication
+off:0658010118729,text,False,health;indulgence;naturalness,organic plant; protein & greens,False,,claude,health;indulgence;naturalness
+off:0723800965002,text,False,indulgence;intelligence;luxury;nostalgia,finest; best aroma technology; master of over years,False,,claude,indulgence;intelligence;luxury;nostalgia
+off:0856496006213,text,False,excitement;naturalness;purity,pick me up energy; clean; organic,False,,claude,excitement;naturalness;purity
+off:0646670311413,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+obf:0810171575975,text,False,effectiveness;health;indulgence,"protection, invisible glide",False,,claude,effectiveness;health;indulgence
+obf:0840315303546,text,False,comfort;health;naturalness,organic; gentle hydrating,False,,claude,comfort;health;naturalness
+off:0794522703005,text,False,indulgence;nostalgia,"classic; rich, smooth",False,,claude,indulgence;nostalgia
+obf:4047247998000,text,True,,,False,,none,
+off:0855140002687,text,False,indulgence;naturalness;purity;trust,"organic, non GMO; pure; salty-sweet crunchy",False,,claude,indulgence;naturalness;purity;trust
+off:0657622527790,text,False,naturalness;trust,"organic, no GMOs; honest",False,,claude,naturalness;trust
+off:0041820814330,text,False,indulgence;naturalness;trust,distinctly smooth; organic,False,,claude,indulgence;naturalness;trust
+off:0072310000407,text,False,health;indulgence;nostalgia;trust,America's #1; since; freshly baked peach pie,False,,claude,health;indulgence;nostalgia;trust
+off:0024474007853,text,False,excitement;naturalness,organic plant-based; energy,False,,claude,excitement;naturalness
+off:0874492005887,text,False,indulgence;naturalness;trust,organic,False,,claude,indulgence;naturalness;trust
+off:0072310370418,text,False,comfort;naturalness;purity;tranquility,cozy; pure; non GMO,False,,claude,comfort;naturalness;purity;tranquility
+obf:0187132005827,text,False,innocence;naturalness;tranquility,babies & kids; shea,False,,claude,innocence;naturalness;tranquility
+off:8682368978737,text,False,health;naturalness,plant based superfood greens; protein fiber,False,,claude,health;naturalness
+off:0888670110805,text,False,indulgence;luxury;naturalness,premium; no artificial growth hormones/colors,False,,claude,indulgence;luxury;naturalness
+off:0031604043452,text,False,health;naturalness;purity;trust,#1 pharmacist recommended; immune bone; guaranteed purity,True,health;effectiveness;naturalness;intelligence;trust,human,health;effectiveness;naturalness;intelligence;trust
+off:0038000278051,text,True,,,False,,none,
+obf:0018084829202,text,False,purity,pure essences,False,,claude,purity
+obf:0032251985799,text,False,comfort;effectiveness;health;indulgence,soft shiny hair; for dry damaged,False,,claude,comfort;effectiveness;health;indulgence
+off:4099100218923,text,False,health;naturalness,organic; detox,False,,claude,health;naturalness
+obf:8809925134911,text,False,comfort;health;indulgence;tranquility,soothing,False,,claude,comfort;health;indulgence;tranquility
+obf:0890051002203,text,False,health;intelligence,"prebiotic, actually nutritious; ionic minerals",False,,claude,health;intelligence
+off:0074312131028,text,False,health;intelligence;naturalness;purity;trust,"heart health; trusted guaranteed tested; purest, purified; backed by science",True,health;naturalness;intelligence;trust,human,health;naturalness;intelligence;trust
+off:0036632077608,text,False,indulgence,smooth creamy,False,,claude,indulgence
+off:0859484007124,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+obf:3380810427349,text,False,comfort;naturalness;sophistication;youthfulness,gentle; renewing; alpine herbs; Paris,False,,claude,comfort;naturalness;sophistication;youthfulness
+off:0041220477784,text,False,health;naturalness,"organic, natural; cardiovascular health",False,,claude,health;naturalness
+off:5901483120054,text,False,naturalness,organic,False,,claude,naturalness
+obf:0810207680727,text,False,effectiveness;excitement;health;naturalness,"sensitive protection, white; refreshing",False,,claude,effectiveness;excitement;health;naturalness
+off:0810104461412,text,False,health;indulgence,"protein, no added sugar, grain free",False,,claude,health;indulgence
+off:0041152102730,text,False,naturalness,organic,False,,claude,naturalness
+obf:0037000733591,text,False,masculinity;nostalgia,legendary scent; bearglove,False,,claude,masculinity;nostalgia
+off:0070177050740,text,False,comfort;nostalgia;sophistication,est. London; gently blended; scented,False,,claude,comfort;nostalgia;sophistication
+obf:0017000046211,text,False,masculinity,mens,True,health,human,health
+off:0856072004541,text,False,naturalness;nostalgia,"organic, non GMO; stone ground Mexican-style",False,,claude,naturalness;nostalgia
+obf:0860002624006,text,False,indulgence;masculinity;nostalgia;strength,gents grooming; firm hold; outlaws,False,,claude,indulgence;masculinity;nostalgia;strength
+obf:0833884000091,text,False,health;naturalness,eczema psoriasis formula; raw coconut oil,False,,claude,health;naturalness
+obf:0074469484800,text,False,health,long & healthy,False,,claude,health
+obf:0854764005142,text,False,naturalness;tranquility,natural soap,False,,claude,naturalness;tranquility
+obf:0018787774328,text,False,naturalness;purity;tranquility;trust,"pure-castile, no detergents; organic; certified fair for life",False,,claude,naturalness;purity;tranquility;trust
+obf:0884400052421,text,False,health;indulgence;naturalness,botanical; fragrance-free,False,,claude,health;indulgence;naturalness
+off:0840093102232,text,False,health;indulgence;naturalness;trust,satisfaction guarantee; healthy hair skin; delicious; non-GMO; no artificial,True,health;naturalness;purity;indulgence;trust,human,health;naturalness;purity;indulgence;trust
+obf:0810016292548,text,False,health;naturalness,promotes healthy skin; sea minerals,False,,claude,health;naturalness
+off:3585810108605,text,False,naturalness,organic,False,,claude,naturalness
+off:0604183180506,text,False,health;naturalness,"whole grain, no cholesterol; non GMO",True,naturalness;purity;indulgence,human,naturalness;purity;indulgence
+obf:6977196696918,text,False,comfort;health;indulgence;naturalness,herb; gentle feeling,False,,claude,comfort;health;indulgence;naturalness
+off:0036632032553,text,False,health;naturalness,"light, fewer calories",False,,claude,health;naturalness
+off:0039047001312,text,False,naturalness;nostalgia,established; pur beurre,True,indulgence,human,indulgence
+off:0754697670359,text,False,health;indulgence;sophistication,gourmet; lean whey,False,,claude,health;indulgence;sophistication
+off:0748927021332,text,False,health;intelligence;purity;strength;trust,"true strength, explosive muscle; patented; informed choice; pure creatine",False,,claude,health;intelligence;purity;strength;trust
+off:0632432000046,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+obf:0383711001222,text,False,effectiveness;health,repairs damage in one use,False,,claude,effectiveness;health
+off:0096619490004,text,False,health;indulgence;naturalness,"organic, North American grown; protein, cholesterol free",False,,claude,health;indulgence;naturalness
+obf:0884486510259,text,False,comfort,all soft,False,,claude,comfort
+obf:0899681002041,text,False,effectiveness;health;naturalness,certified performance complex; sulfate free,False,,claude,effectiveness;health;naturalness
+off:0894773001018,text,False,health;naturalness,"zero calorie; naturally flavored, non GMO",False,,claude,health;naturalness
+off:0754686002147,text,False,health;naturalness,"organic, non GMO; no artificial, no preservatives; no cholesterol",False,,claude,health;naturalness
+obf:0055086009096,text,False,naturalness;purity,"green clay eucalyptus; clean, sulfate/paraben free",False,,claude,naturalness;purity
+obf:3606000534711,text,False,effectiveness;health;intelligence;trust,developed with dermatologist; restore barrier,False,,claude,effectiveness;health;intelligence;trust
+off:6287019320419,text,False,naturalness,organic,False,,claude,naturalness
+off:0079893413754,text,False,naturalness;trust,organic,False,,claude,naturalness;trust
+obf:0080878197637,text,False,naturalness,botanicals; without paraben/phthalates,False,,claude,naturalness
+off:0852614006806,text,False,health;naturalness,organic; probiotic,False,,claude,health;naturalness
+off:0015000047306,text,False,naturalness,"no artificial, no preservatives; real fruit",False,,claude,naturalness
+off:0675625358067,text,False,health;naturalness,"organic, sprouted, farmers; whole grain",False,,claude,health;naturalness
+off:0874492003258,text,False,indulgence;naturalness;trust,"organic, non GMO",False,,claude,indulgence;naturalness;trust
+off:0027800062700,text,False,comfort,soft batch,False,,claude,comfort
+obf:6972049996641,text,False,effectiveness;youthfulness,dandruff; more beautiful,False,,claude,effectiveness;youthfulness
+off:0786468680892,text,False,naturalness;tranquility,golden slumber; organic,True,tranquility,human,tranquility
+obf:1200198011676,text,False,comfort;purity,gentle & clean,False,,claude,comfort;purity
+off:0084114903846,text,False,indulgence;naturalness,"non GMO, naturally; great taste",False,,claude,indulgence;naturalness
+off:0059290311419,text,False,health;naturalness;nostalgia,the original; no artificial flavors,False,,claude,health;naturalness;nostalgia
+off:0688267039287,text,False,naturalness,organic,False,,claude,naturalness
+off:7640141021217,text,False,exclusivity;indulgence;naturalness;sophistication,single plantation estate; chocolate academy,False,,claude,exclusivity;indulgence;naturalness;sophistication
+off:93140232,text,False,health;naturalness,soy protein,False,,claude,health;naturalness
+off:0718604971380,text,True,,,False,,none,
+off:3149330009530,text,False,indulgence;nostalgia,classico,False,,claude,indulgence;nostalgia
+off:0649908500313,text,False,health;indulgence;naturalness;purity;trust,"no spiking, full disclosure; complete protein; supports growth",True,health;naturalness,human,health;naturalness
+off:0016291441231,text,False,naturalness,non GMO; preservative free,True,health;naturalness,human,health;naturalness
+off:0850044456161,text,False,health;indulgence;naturalness,just ingredients; creamy,False,,claude,health;indulgence;naturalness
+off:7790580111243,text,True,,warning labels only,False,,none,
+off:0850004554869,text,False,health;indulgence;intelligence;naturalness,"smart, IQ; plant protein, non GMO; low net carbs",False,,claude,health;indulgence;intelligence;naturalness
+off:0850017468085,text,False,health;naturalness,"protein, keto; no artificial; non GMO",False,,claude,health;naturalness
+off:0852909003305,text,False,naturalness,"farms, non GMO; BPA/carrageenan free",False,,claude,naturalness
+off:0719782000237,text,False,luxury;naturalness,"organic, grown by farmers; finest",False,,claude,luxury;naturalness
+obf:0381371196944,text,False,comfort;effectiveness;health;indulgence;tranquility;trust,dermatologist recommended; proven; soothing oat,True,health;effectiveness;trust,human,health;effectiveness;trust
+off:8901262070454,text,False,health;indulgence;luxury,made from finest; antioxidants,False,,claude,health;indulgence;luxury
+obf:0810112569162,text,False,femininity;sensuality,for women; irresistible scent,True,femininity;health;indulgence,human,femininity;health;indulgence
+obf:0819156020233,text,False,effectiveness;naturalness,"naturally, grown mint; anticavity",False,,claude,effectiveness;naturalness
+obf:0846733034703,text,False,purity,squeezy clean,False,,claude,purity
+off:0011110038500,text,False,health;naturalness,calcium vitamins; lactose soy nut free,False,,claude,health;naturalness
+off:0708820831841,text,False,health,protein amino acid profile,False,,claude,health
+obf:0033200005469,text,False,effectiveness;health;naturalness,natural deodorizers; more odor fighters protection; no aluminum parabens,False,,claude,effectiveness;health;naturalness
+off:0840160200380,text,False,health;masculinity,men's multi,False,,claude,health;masculinity
+off:0850010013053,text,False,health;indulgence;luxury;sophistication,"keto, protein, <1g sugar; gourmet; premium MCTs",True,luxury;health;indulgence,human,luxury;health;indulgence
+obf:0856556004111,text,False,effectiveness;health;youthfulness,firm brighten,False,,claude,effectiveness;health;youthfulness
+off:0818290016997,text,False,naturalness,"natural flavors, no gluten",False,,claude,naturalness
+off:0671635706270,text,False,health;naturalness,organic; helps support,False,,claude,health;naturalness
+off:0753656709505,text,False,indulgence;intelligence,think!,False,,claude,indulgence;intelligence
+off:0039978001849,text,False,health;naturalness,non GMO; flax chia,False,,claude,health;naturalness
+off:0071202003342,text,False,indulgence,treat,False,,claude,indulgence
+off:8719418015026,text,False,sophistication,grand maestro,False,,claude,sophistication
+off:0818290015624,text,False,health;indulgence;naturalness,only natural; protein zero added sugar,False,,claude,health;indulgence;naturalness
+off:0021908455594,text,False,health;indulgence;naturalness,"organic, non GMO",False,,claude,health;indulgence;naturalness
+off:0857730006006,text,False,naturalness;nostalgia;tranquility,traditional; no additives; savor the moment; non GMO,False,,claude,naturalness;nostalgia;tranquility
+off:0021908129464,text,False,indulgence;naturalness;trust,organic; restoring cascading change,False,,claude,indulgence;naturalness;trust
+off:0851856008333,text,False,health;naturalness,organic plant based; protein,False,,claude,health;naturalness
+obf:0812154033298,text,False,naturalness;purity,"sulfate/paraben/dye free, clean ingredients",False,,claude,naturalness;purity
+obf:0037000680994,text,False,comfort;effectiveness,"tough on sweat; gentle, pH balanced",False,,claude,comfort;effectiveness
+obf:0859748001134,text,False,indulgence;naturalness,organic,False,,claude,indulgence;naturalness
+obf:3600524122737,text,False,effectiveness;health,"bright reveal, reduces dark spots, high protection",False,,claude,effectiveness;health
+off:0892241000686,text,False,naturalness;nostalgia,organic; legends of China,False,,claude,naturalness;nostalgia
+off:0853923002336,text,False,indulgence;luxury;naturalness,finest; fresh,False,,claude,indulgence;luxury;naturalness
+off:4099100029680,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+off:0602652251023,text,False,health;naturalness,"healthy grains, protein, whole",False,,claude,health;naturalness
+obf:0772618072280,text,False,comfort;effectiveness;health;trust,dermatologist recommended; instantly nourishes; sensitive skin,True,health;trust,human,health;trust
+obf:9327693001161,text,False,naturalness,botanical; soap free,False,,claude,naturalness
+obf:0846733031467,text,True,,,False,,none,
+obf:0735546024257,text,False,effectiveness;health;indulgence;nostalgia,since; moisturizing treatment,False,,claude,effectiveness;health;indulgence;nostalgia
+off:0076950207639,text,False,health;naturalness,"immune function, vitamin C; organic non GMO",False,,claude,health;naturalness
+off:0015000070519,text,False,innocence;naturalness;trust,pediatricians supported; baby; non GMO,False,,claude,innocence;naturalness;trust
+off:0793573293725,text,False,naturalness;sophistication,all natural; hand made,True,naturalness;purity;indulgence,human,naturalness;purity;indulgence
+off:0025293004474,text,False,naturalness;trust,non GMO,False,,claude,naturalness;trust
+off:0083057170469,text,True,,,False,,none,
+off:00778145,text,False,health;naturalness,calcium; organic,False,,claude,health;naturalness
+off:0728028505153,text,False,health;indulgence;naturalness,soft serve,False,,claude,health;indulgence;naturalness
+off:0076950400030,text,False,comfort;excitement;health;indulgence;naturalness;nostalgia;trust,traditional Ayurvedic; healthy digestion; organic; delicious; warming; exotic,True,naturalness;indulgence;nostalgia,human,naturalness;indulgence;nostalgia
+off:0039442039644,text,False,health;intelligence;naturalness;purity;strength;trust,"muscle strength; recovery; cognitive, clinically; pure creatine",True,health;effectiveness;strength;excitement,human,health;effectiveness;strength;excitement
+off:0795709085129,text,False,indulgence;naturalness,"organic, all natural",False,,claude,indulgence;naturalness
+off:0044000051006,text,False,health;naturalness,"whole grain, low sodium; grown in USA, non GMO; no artificial colors",False,,claude,health;naturalness
+obf:0041840001062,text,False,comfort;health;nostalgia;tranquility,"soothe, gently; London",False,,claude,comfort;health;nostalgia;tranquility
+off:0016000234833,text,False,indulgence;naturalness,crispy creamy,False,,claude,indulgence;naturalness
+off:0028400014236,text,False,health;naturalness;trust,free of artificial colors flavors; guarantee,False,,claude,health;naturalness;trust
+off:0032959442310,text,False,naturalness;trust,"organic, non GMO",False,,claude,naturalness;trust
+off:0819019020233,text,False,indulgence;naturalness,"organic, sustainable",False,,claude,indulgence;naturalness
+off:0850031261464,text,False,indulgence;intelligence,"mental, cognitive mushroom; smooth",False,,claude,indulgence;intelligence
+off:00847551,text,False,indulgence;naturalness,super smooth Belgian; no preservatives,False,,claude,indulgence;naturalness
+off:0039978118820,text,False,health;naturalness,organic; whole grain,False,,claude,health;naturalness
+off:0052603067133,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+off:8410109000078,text,True,,,False,,none,
+off:0850060644139,text,False,indulgence,dusted with chocolate and cinnamon cookies,False,,claude,indulgence
+obf:3605972076168,text,False,naturalness;nostalgia,since 1851; herbal,False,,claude,naturalness;nostalgia
+off:0018627115694,text,False,health;naturalness,plant protein; non GMO,False,,claude,health;naturalness
+obf:0037000806608,text,False,effectiveness,"removes surface stains, whitening",False,,claude,effectiveness
+off:0810076290096,text,True,,,True,health;naturalness;indulgence,human,health;naturalness;indulgence
+off:0076840551941,text,False,indulgence,cheesecake core,False,,claude,indulgence
+off:0894700010045,text,False,naturalness,only natural ingredients,False,,claude,naturalness
+off:0810090752808,text,False,health;indulgence;naturalness,protein; crème brûlée; no artificial,False,,claude,health;indulgence;naturalness
+off:0784830100955,text,False,indulgence;naturalness,"organic, non GMO",False,,claude,indulgence;naturalness
+off:0810143513783,text,False,health;indulgence;naturalness,no sweeteners; grass-fed; stabilize blood sugar,False,,claude,health;indulgence;naturalness
+off:0810003512260,text,False,health;naturalness,"organic, non GMO; no added sugar",False,,claude,health;naturalness
+off:0082666722007,text,False,health;naturalness,less fat than fried,False,,claude,health;naturalness
+off:0036800335011,text,False,naturalness,"non GMO, natural",False,,claude,naturalness
+off:0096619237494,text,False,naturalness,organic,False,,claude,naturalness
+off:0020652005918,text,False,indulgence,creamy,False,,claude,indulgence
+obf:0041260010781,text,False,effectiveness;strength,"maximum strength; quickly removes, professional quality",False,,claude,effectiveness;strength
+obf:0811346020269,text,False,health;tranquility,unwind,True,health;indulgence;tranquility,human,health;indulgence;tranquility
+off:0850036825470,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+off:0856920005324,text,False,indulgence;naturalness;trust,"organic; fair trade, plastic neutral",False,,claude,indulgence;naturalness;trust
+obf:0006516000077,text,False,health;indulgence;luxury;naturalness,"supreme; real, cold pressed virgin",False,,claude,health;indulgence;luxury;naturalness
+obf:0812154033250,text,False,health;naturalness;purity,clean simple ingredients,False,,claude,health;naturalness;purity
+obf:0830668008601,text,False,health;indulgence;naturalness;youthfulness,"wrinkle, retinol; paraben free",False,,claude,health;indulgence;naturalness;youthfulness
+off:0012000046438,text,False,naturalness,unsweetened pure,False,,claude,naturalness
+obf:0381371192915,text,False,comfort;health;tranquility,"stress relief, calms; smoothes",False,,claude,comfort;health;tranquility
+obf:0812154036923,text,False,comfort;effectiveness;naturalness,dye/sulfate free; gentle; 24-hr freshness,False,,claude,comfort;effectiveness;naturalness
+off:0603198003022,text,False,comfort;naturalness,suave duradera,False,,claude,comfort;naturalness
+off:0602938513609,text,False,health;naturalness,"protein, no sugar; grass fed; no artificial sweeteners",False,,claude,health;naturalness
+off:0749826003139,text,False,health;purity;strength,lean muscle; pure,False,,claude,health;purity;strength
+obf:0194346459025,text,False,effectiveness;health;trust,dermatologist tested; fight acne,False,,claude,effectiveness;health;trust
+off:0856568007100,text,True,,,False,,none,
+off:0850033354027,text,False,excitement;indulgence;naturalness,"organic, unrefined; perfectly unrefined; wicked",False,,claude,excitement;indulgence;naturalness
+off:0041000008429,text,False,health;naturalness,"healthy heart, superfruit",False,,claude,health;naturalness
+off:0810116126309,text,False,health,hydration,False,,claude,health
+off:0029839006137,text,False,indulgence;nostalgia,rich and creamy; since,False,,claude,indulgence;nostalgia
+off:6111243860376,text,True,,,False,,none,
+obf:3616303321963,text,False,excitement,cool aquatic ice dive,False,,claude,excitement
+off:0099482440961,text,False,naturalness,"organic, naturally flavored",False,,claude,naturalness
+off:0643843806028,text,False,excitement;health,"protein, no added sugar; energy",False,,claude,excitement;health
+off:0044000050153,text,False,excitement;health,nutritious steady energy,False,,claude,excitement;health
+off:0850180006046,text,False,health;indulgence;naturalness;trust,"simple, no refined sugar; organic; paleo",False,,claude,health;indulgence;naturalness;trust
+obf:1200198011430,text,False,health,nourished healthy looking skin,False,,claude,health
+off:0850083873301,text,False,health;innocence;naturalness,protein; school friendly,False,,claude,health;innocence;naturalness
+off:5060394429851,text,False,comfort;health;naturalness,maintain health of liver; delicate,False,,claude,comfort;health;naturalness
+obf:7750075063563,text,False,effectiveness;health;naturalness,"deep hydration, anti-breakage; sulfate free",False,,claude,effectiveness;health;naturalness
+obf:0684742647138,text,False,excitement,slaying dragons,False,,claude,excitement
+off:0602652674051,text,False,health,good source of protein,False,,claude,health
+off:0048107225780,text,False,effectiveness;health;indulgence;naturalness;purity;strength;trust,"ultra pure; muscle growth, athletic strength; trusted by sport; fast-digesting",True,health;effectiveness;strength;naturalness;purity;intelligence;trust,human,health;effectiveness;strength;naturalness;purity;intelligence;trust
+off:0024682313418,text,False,indulgence;luxury,"premium, signature collection",False,,claude,indulgence;luxury
+obf:0312547701525,text,False,effectiveness,"kills germs, reduce gingivitis",False,,claude,effectiveness
+off:0812827003870,text,False,indulgence;naturalness;trust,"plant based, non GMO; no artificial",False,,claude,indulgence;naturalness;trust
+obf:0840472901814,text,False,naturalness;strength,strengthening; phthalate/dye/paraben free,False,,claude,naturalness;strength
+off:4012346537504,text,False,comfort;nostalgia,mild aromatisch; das Original,False,,claude,comfort;nostalgia
+off:0078742122113,text,False,health;naturalness,"heart healthy, fiber",False,,claude,health;naturalness
+off:0766536060078,text,False,health;indulgence;naturalness,natural whey protein,False,,claude,health;indulgence;naturalness
+off:0077324565232,text,True,,,False,,none,
+off:0722252192240,text,False,excitement;health;naturalness,organic; whole grain; energy,False,,claude,excitement;health;naturalness
+off:0860005141999,text,False,health;naturalness,organic; grain-free,False,,claude,health;naturalness
+off:0070038648352,text,False,indulgence;luxury,premium; berry delicious,False,,claude,indulgence;luxury
+obf:0381371019427,text,False,comfort;health;innocence;naturalness;tranquility;trust,"calming; comfort, gently; baby; pediatricians dermatologists; natural oat",True,indulgence;comfort;tranquility;trust,human,indulgence;comfort;tranquility;trust
+obf:0383711001505,text,False,effectiveness;masculinity,men; 48H,False,,claude,effectiveness;masculinity
+obf:0810021200019,text,False,naturalness;tranquility,aluminum free,False,,claude,naturalness;tranquility
+obf:0605069064835,text,False,effectiveness;naturalness,"no artificial, fluoride/SLS free; botanique; whitens fights plaque",False,,claude,effectiveness;naturalness
+off:0815099021665,text,False,naturalness,"organic, non GMO",False,,claude,naturalness
+off:0077890477052,text,False,exclusivity;indulgence;naturalness,limited edition; no artificial colors,True,exclusivity;naturalness;indulgence,human,exclusivity;naturalness;indulgence
+obf:0667659325153,text,False,comfort;effectiveness;health,daily nourishing; 24 hour moisture,False,,claude,comfort;effectiveness;health
+obf:0072613468805,text,False,comfort;health;naturalness;trust,recommended by pediatricians; free of perfumes dyes; sensitive,False,,claude,comfort;health;naturalness;trust
+off:0810167392227,text,False,health;indulgence,protein; creamy,False,,claude,health;indulgence
+off:0076840004546,text,False,indulgence;trust,gobs of chocolate,False,,claude,indulgence;trust
+off:0840229307111,text,False,health;naturalness,protein plus collagen,False,,claude,health;naturalness
+off:7630477890816,text,False,indulgence,chocolate toasted nut notes,False,,claude,indulgence
+obf:0646670539701,text,False,naturalness;purity;strength,powerful; plant derived; clean,True,strength;naturalness,human,strength;naturalness
+off:39398512,text,True,,,False,,none,
+off:0048107252755,text,False,health;naturalness,"no artificial, no preservatives; protein",False,,claude,health;naturalness
+off:0076950203532,text,False,comfort;indulgence;naturalness;tranquility,soothing; bedtime good sleep; organic,False,,claude,comfort;indulgence;naturalness;tranquility
+off:0054881020398,text,False,health;naturalness,natural benefit,False,,claude,health;naturalness
+obf:0697029974285,text,False,effectiveness;health;trust,healthy gums; antigingivitis; dentist,True,health;trust,human,health;trust
+off:0035046132408,text,False,health;naturalness,"digestive health, fiber",False,,claude,health;naturalness
+off:0079893602783,text,False,naturalness,organic,False,,claude,naturalness
+off:0744473915156,text,False,health;naturalness,soy/dairy free; calcium,False,,claude,health;naturalness
+off:8000500126936,text,False,naturalness,pur beurre de cacao,False,,claude,naturalness
+off:0850029742913,text,False,health,high protein,False,,claude,health
+off:0814784029818,text,False,health;intelligence;naturalness;strength;trust,"we test you trust; brain cognition; strength, muscle",False,,claude,health;intelligence;naturalness;strength;trust
+off:0856429008116,text,False,health;naturalness,"gut health, prebiotics; organic",False,,claude,health;naturalness
+off:0850067422297,text,False,health;luxury;naturalness,plant-based; protein; elite,False,,claude,health;luxury;naturalness
+obf:0810112516128,text,False,exclusivity;naturalness,limited edition; aluminum free,False,,claude,exclusivity;naturalness
+off:0086854054345,text,False,health;naturalness,"cholesterol free, drink plenty; non GMO",False,,claude,health;naturalness
+off:4335619267442,text,False,health;luxury,premium,False,,claude,health;luxury
+obf:0812154035162,text,True,,,False,,none,
+off:0854092006194,text,False,health;naturalness,protein; non GMO,False,,claude,health;naturalness
+off:0068958355078,text,False,health;naturalness;purity,organic; pure food; greens protein,False,,claude,health;naturalness;purity
+off:0857898005279,text,False,excitement;naturalness,wild child; natural,True,naturalness;indulgence,human,naturalness;indulgence
+obf:0840797140622,text,False,naturalness,naturally derived,False,,claude,naturalness
+obf:3380810427318,text,False,comfort;naturalness;purity;sophistication,purifying; gentle; alpine herbs; Paris,False,,claude,comfort;naturalness;purity;sophistication
+off:0658010132961,text,False,health;indulgence;naturalness,organic plant-based; protein,False,,claude,health;indulgence;naturalness
+obf:0080878204618,text,False,health;naturalness,essential botanicals; sulfate/phthalate free,False,,claude,health;naturalness
+off:0025293600270,text,False,naturalness;trust,non GMO,False,,claude,naturalness;trust
+obf:0086800211549,text,False,effectiveness;health;intelligence;trust;youthfulness,skin-aging protection; technology; dry-touch,False,,claude,effectiveness;health;intelligence;trust;youthfulness
+off:0602652434778,text,False,health;naturalness,"high protein, keto, 1g sugar",False,,claude,health;naturalness
+off:0860004216735,text,False,health,"gut friendly, digestive health, low FODMAP",False,,claude,health
+obf:0381371177301,text,False,comfort;innocence;purity,"baby; no more tears, gentle; as pure water",False,,claude,comfort;innocence;purity
+off:8906159840004,text,False,indulgence;naturalness;nostalgia,classic crunch,False,,claude,indulgence;naturalness;nostalgia
+off:4099100221251,text,False,naturalness,"organic, non GMO, simply nature",False,,claude,naturalness
+off:0025713921305,text,False,excitement;naturalness,mental physical energy; natural caffeine,False,,claude,excitement;naturalness
+obf:0850031459014,text,False,effectiveness;health;indulgence;luxury;youthfulness,luxury Japanese; firming wrinkles; brightening; rich texture,False,,claude,effectiveness;health;indulgence;luxury;youthfulness
+off:0856496006732,text,False,naturalness;purity;trust,organic; clean energy,False,,claude,naturalness;purity;trust
+obf:0345334300137,text,False,comfort;effectiveness;health,clinically proven 24H; sensitive,False,,claude,comfort;effectiveness;health
+off:0682830801158,text,False,health;naturalness,"whole grain, zero trans fat; no preservatives no HFCS",False,,claude,health;naturalness
+off:0850243008932,text,False,health;naturalness;trust,"immunity, recovery; we test you trust NSF; grass fed",False,,claude,health;naturalness;trust
+obf:0808124121034,text,False,comfort;naturalness,clean; gentle,False,,claude,comfort;naturalness
+off:0658010117418,text,False,effectiveness;health;naturalness;trust,"weight loss, lean muscle; burns fat; organic plant; trusted by sport",False,,claude,effectiveness;health;naturalness;trust
+obf:0072140021092,text,False,comfort;innocence;naturalness;tranquility;trust,"baby, tear-free; pediatrician brand; natural chamomile; paraben/fragrance free",True,health;naturalness;trust,human,health;naturalness;trust
+off:0023923330122,text,False,indulgence;naturalness,organic,False,,claude,indulgence;naturalness
+off:0835143010506,text,False,health;naturalness,"no added sugar, unsweetened; non GMO",False,,claude,health;naturalness
+obf:0309047751273,text,False,effectiveness;health,effective relief; therapeutic,True,health;effectiveness;tranquility,human,health;effectiveness;tranquility
+off:0861083002622,text,False,health;intelligence,superfoods adaptogens probiotics; clevr,False,,claude,health;intelligence
+obf:0810051086669,text,False,health,healthy hair appearance,False,,claude,health
+obf:0640986309263,text,True,,,False,,none,
+off:5060465381361,text,False,health;indulgence;intelligence;naturalness,science-backed; from nature; no additives; creamy; complete protein,True,health;naturalness;trust,human,health;naturalness;trust
+obf:3614274315448,text,False,exclusivity;luxury,Prada collection; coffret,False,,claude,exclusivity;luxury
+off:00709156,text,True,,gluten free only,False,,none,
+off:00691697,image,True,,greek yogurt plain only,False,,none,
+off:0028400083140,image,False,naturalness;excitement,"no preservatives, no artificial; party size",False,,claude,naturalness;excitement
+off:7340131603484,image,False,excitement;intelligence;health,caffeine; focus; sugar free,False,,claude,excitement;intelligence;health
+off:3700256704123,image,False,luxury;sophistication,savour the best of tea; Paris,False,,claude,luxury;sophistication
+off:4061463945211,image,False,naturalness;tranquility;trust,herbal flower imagery; chamomile caffeine free; rainforest alliance,False,,claude,naturalness;tranquility;trust
+off:0049000045666,image,False,health;effectiveness,electrolytes; more than leading sports drink,False,,claude,health;effectiveness
+off:0842379189814,image,False,health;naturalness,"unsweetened, free of lactose dairy soy; almond imagery",False,,claude,health;naturalness
+obf:0816494025517,image,False,health;naturalness;purity,"holistic oral care, feed your teeth; plant extracts, natural biologics; SLS/fluoride free",False,,claude,health;naturalness;purity
+off:0613008722210,image,False,nostalgia;naturalness;indulgence,"southern style, steamboat imagery; real brewed; sweet tea",False,,claude,nostalgia;naturalness;indulgence
+obf:0810018879860,image,False,excitement;femininity,I am magic; women illustration,False,,claude,excitement;femininity
+obf:0636874120140,image,False,tranquility;naturalness,"be relaxed, french lavender; essential oils",False,,claude,tranquility;naturalness
+obf:4045787726671,image,False,youthfulness;effectiveness;purity,time restore Q10 for mature hair; performance; clean,False,,claude,youthfulness;effectiveness;purity
+off:0035826106377,image,False,health;trust,"source of protein, 90 calories; money back guarantee",False,,claude,health;trust
+off:8690624304718,image,True,,,False,,none,
+off:0044000033392,image,False,indulgence,"chewy, cookie imagery",False,,claude,indulgence
+off:0025000040863,image,False,naturalness,"all natural, not from concentrate, real strawberry",False,,claude,naturalness
+off:0034856198864,image,False,naturalness;health;trust,real fruit; low fat; family farmer owned,False,,claude,naturalness;health;trust
+off:0021130098880,image,False,indulgence,"caramel, toffee, caramel cups",False,,claude,indulgence
+off:01771879,image,False,health;naturalness,"wholegrain oats, high in fibre; plump sultanas crunchy nuts",False,,claude,health;naturalness
+off:00532150,image,False,health;indulgence;naturalness,calcium vitamins; smooth and creamy; real California almonds,False,,claude,health;indulgence;naturalness
+off:00966955,image,False,nostalgia,ode to the classic,False,,claude,nostalgia
+obf:0070018001009,image,False,strength,"fierce shaper, professional",False,,claude,strength
+off:0680499821807,image,False,health;excitement;trust,turmeric lion's mane kombucha; after party; trust your gut,False,,claude,health;excitement;trust
+off:00514248,image,False,naturalness;comfort,"harvest blend herbal, autumn leaves; caffeine free cozy fox",False,,claude,naturalness;comfort
+off:0044000060275,image,False,indulgence,"golden oreo sandwich cookies, family size",False,,claude,indulgence
+off:0613008738495,image,False,health;naturalness,"green tea with ginseng & honey, blossom imagery",False,,claude,health;naturalness
+off:0070734101311,image,False,naturalness;indulgence,"true blueberry herbal, caffeine free, fruit imagery",False,,claude,naturalness;indulgence
+obf:0852474169222,image,False,tranquility;luxury,spa soap,False,,claude,tranquility;luxury
+off:4061459566956,image,False,nostalgia;indulgence;trust,established 1979; toasted coconut vanilla; friendly farms,False,,claude,nostalgia;indulgence;trust
+off:0851818001655,image,False,naturalness;sophistication,"cucumber naturally flavored, non GMO; crisp fresh dry",False,,claude,naturalness;sophistication
+obf:0578303697260,image,False,comfort;naturalness,gentle jelly cleanser; rose flower,False,,claude,comfort;naturalness
+off:0030100112334,image,True,,,False,,none,
+obf:0785364010277,image,False,nostalgia;naturalness,established 1967; seaweed,False,,claude,nostalgia;naturalness
+obf:0810095594625,image,False,masculinity;naturalness;effectiveness,"men's natural, over 98% natural origin; 72 hour protection, aluminum free",False,,claude,masculinity;naturalness;effectiveness
+obf:0803821641113,image,False,luxury;sophistication;femininity,"glamorous wash, fine laundry detergent; diva",False,,claude,luxury;sophistication;femininity
+off:0090478216225,image,False,naturalness;nostalgia,"sabor natural, 100% natural; traditional jarritos",False,,claude,naturalness;nostalgia
+off:00833684,image,True,,,False,,none,
+off:0786162412058,image,False,health;excitement,"vitamin water, recharge battery",False,,claude,health;excitement
+off:0810093782697,image,False,health;excitement;purity;naturalness,"20g grass-fed protein; energy; clean simple, clear focus; grass-fed",False,,claude,health;excitement;purity;naturalness
+off:0888849006656,image,False,health,"20g protein, 3g net carbs",False,,claude,health
+off:5000112519945,image,False,health;excitement,sem acucar sem calorias; make your summer unforgettable,False,,claude,health;excitement
+off:0055000890373,image,False,indulgence;luxury,cappuccino gold,False,,claude,indulgence;luxury
+off:8888196121028,image,False,nostalgia;luxury;indulgence,since 1972; gold; milk coffee real brewed,False,,claude,nostalgia;luxury;indulgence
+off:0041415577640,image,False,naturalness;health,"organic, cows not treated; 16g protein fat-free",False,,claude,naturalness;health
+off:0840229308064,image,False,health;indulgence,"17g protein plus collagen; peanut butter cup, brownie batter",False,,claude,health;indulgence
+off:0855088005351,image,False,naturalness;health,100% grassfed organic; probiotics; pasture imagery,False,,claude,naturalness;health
+off:0810030513391,image,False,excitement;health,200mg caffeine energy; 0 sugar,False,,claude,excitement;health
+off:0078000035544,image,False,indulgence,berry lemonade,False,,claude,indulgence
+off:0028400794619,image,False,naturalness;purity,no artificial colors or flavors added; simply,False,,claude,naturalness;purity
+obf:0667554738478,image,False,femininity;effectiveness;health,"hello beautiful, florals; 24 hour moisture; hyaluronic acid hydration",False,,claude,femininity;effectiveness;health
+off:0810175042435,image,False,excitement,energy; skull dagger imagery,False,,claude,excitement
+off:7350104405120,image,False,health;indulgence,"12g protein, no added sugar; brownie",False,,claude,health;indulgence
+off:00247689,image,False,health;strength,whey protein; athletic icons,False,,claude,health;strength
+obf:0381371164509,image,False,innocence;trust;health;naturalness,baby; pediatrician recommended; continuous protection sensitive skin; naturally-sourced mineral,False,,claude,innocence;trust;health;naturalness
+off:0017642781501,image,False,health;excitement,"24g protein, 2g carbs; active",False,,claude,health;excitement
+obf:4800310116790,image,True,,,False,,none,
+off:0810607020697,image,False,naturalness;health,no artificial colors flavors; popped not fried,False,,claude,naturalness;health
+obf:0050428283127,image,False,youthfulness;excitement,pop glitter,False,,claude,youthfulness;excitement
+off:0874659000670,image,False,health;naturalness;trust,"grass-fed protein, whole food carbs, healthy fats; transparent labs, informed choice",False,,claude,health;naturalness;trust
+off:0850032825047,image,False,naturalness;health,vegan non-GMO; light,False,,claude,naturalness;health
+off:4311501049532,image,True,,too small to read,False,,none,
+obf:5060056480947,image,False,tranquility;luxury;comfort,sanctuary spa; aromatic; silky,False,,claude,tranquility;luxury;comfort
+off:0895557001651,image,False,excitement;indulgence,spicy chocolate,False,,claude,excitement;indulgence
+obf:0081555566128,image,False,strength;excitement,with hardeners; color craze,False,,claude,strength;excitement
+off:0041415022058,image,False,nostalgia;health,old fashioned; good source of fiber,False,,claude,nostalgia;health
+off:0096619615162,image,False,naturalness,"pink salt, kettle cooked; gluten free",False,,claude,naturalness
+off:0042400388883,image,True,,cocoa dyno-bites only,False,,none,
+off:0071464016975,image,False,exclusivity;naturalness;indulgence,"limited edition; no artificial flavors, farms; watermelon mint",False,,claude,exclusivity;naturalness;indulgence
+off:5053990174034,image,True,,,False,,none,
+off:0024474394335,image,False,naturalness;health;excitement;purity,"organic, naturally flavored; zero sugar; energy; pure peach",False,,claude,naturalness;health;excitement;purity
+off:0629069000259,image,False,health;luxury;naturalness,detox; supreme; earth tea,False,,claude,health;luxury;naturalness
+off:0628942641336,image,False,excitement;health;indulgence,steady energy; plant protein; chocolate brownie,False,,claude,excitement;health;indulgence
+off:0611269003109,image,False,excitement;health,energy drink vitalizes body and mind,False,,claude,excitement;health
+off:0028400805148,image,False,naturalness;excitement,"simply NKD, no dyes; dinamita chile limon",False,,claude,naturalness;excitement
+obf:0303162046450,image,False,comfort;naturalness;trust;health,"sensitive, soothing; organic aloe mineral; trusted by dermatologists; UVA/UVB protection",False,,claude,comfort;naturalness;trust;health
+off:0604913120178,image,False,naturalness;indulgence;sophistication,USDA organic; notes of maraschino cherry caramel; drip coffee,False,,claude,naturalness;indulgence;sophistication
+off:0090341006502,image,False,naturalness;sophistication;strength,"all-natural, fresh ginger; craft; extra",False,,claude,naturalness;sophistication;strength
+obf:4823107605703,image,True,,unreadable,False,,none,
+off:0810607024978,image,False,naturalness;health,"never fried, no artificial",False,,claude,naturalness;health
+off:0199284874763,image,False,health;indulgence,40g protein per pint; apple pie,False,,claude,health;indulgence
+off:0078000054163,image,False,indulgence,sparkling vanilla cream soda,False,,claude,indulgence
+off:0191414017941,image,False,indulgence;excitement,milk chocolate pistachio cream crispy; just the fun part,False,,claude,indulgence;excitement
+off:0047677376885,image,False,indulgence,silky smooth vanilla ice cream dark chocolate,False,,claude,indulgence
+off:0851770008785,image,False,health;naturalness,"collagen probiotics, hair skin joint gut support; grass-fed",False,,claude,health;naturalness
+obf:0017000121581,image,False,effectiveness;comfort;purity,washes away bacteria; gentle; clean,False,,claude,effectiveness;comfort;purity
+off:0072323051212,image,False,indulgence;exclusivity;nostalgia;sophistication,sweet floral aroma winey notes; family reserve; since; 100% Colombian,False,,claude,indulgence;exclusivity;nostalgia;sophistication
+off:0860000365963,image,False,naturalness,100% organic; no added colors or preservatives,False,,claude,naturalness
+off:0071123000338,image,False,naturalness;health;nostalgia;trust,all natural; zero trans fat; classic; best quality,False,,claude,naturalness;health;nostalgia;trust
+obf:0065656915245,image,False,health;effectiveness;naturalness,"hydration, vitamin B3; 48H; aloe vera",False,,claude,health;effectiveness;naturalness
+off:0077567002563,image,False,naturalness;indulgence,real almond milk; non dairy; mint chocolate chip,False,,claude,naturalness;indulgence
+off:0196633850652,image,False,strength;excitement,sport drink,False,,claude,strength;excitement
+off:8423352869040,image,False,naturalness;purity,"natrue, mountain water, additive free; plant imagery",False,,claude,naturalness;purity
+off:4099100239553,image,False,health,"antioxidant vitamin C, 100 calories",False,,claude,health
+off:0079916991511,image,True,,,False,,none,
+off:4099100166316,image,False,health;naturalness,diet; naturally flavored,False,,claude,health;naturalness
+off:03801002,image,False,health;indulgence,12g protein; chocolate peanut butter,False,,claude,health;indulgence
+off:9837934007536,image,False,health;indulgence,"vitamin & protein bar, gluten free; chocolate peanut butter",False,,claude,health;indulgence
+off:0853736005432,image,False,health;indulgence;naturalness,"probiotic, less sugar; tastes great; nature imagery",False,,claude,health;indulgence;naturalness
+off:7394376620157,image,False,naturalness;nostalgia;sophistication,"totally vegan, climate footprint; the original; barista edition",False,,claude,naturalness;nostalgia;sophistication
+off:0722252168504,image,False,health;naturalness;strength,"20g complete plant protein, low glycemic; non-GMO; builders",False,,claude,health;naturalness;strength
+off:5905187114692,image,False,indulgence;excitement,crunchips x-cut,False,,claude,indulgence;excitement
+off:0096619462421,image,False,nostalgia,vintage map imagery; fine grind,False,,claude,nostalgia
+off:0637480021012,image,False,health;indulgence,16g protein 3g net carbs; chocolate peanut butter,False,,claude,health;indulgence
+off:0078742087146,image,True,,,False,,none,
+obf:6043000035300,image,False,luxury;youthfulness;naturalness;effectiveness,"gold, precious; rejuvenating glowing; plant oils; even tone",False,,claude,luxury;youthfulness;naturalness;effectiveness
+off:0049000024692,image,False,health,no sugar no calories,False,,claude,health
+off:0016229005474,image,False,naturalness,coconut imagery,False,,claude,naturalness
+off:0829515302047,image,True,,nutrition panel only,False,,none,
+obf:0810095593031,image,False,naturalness;purity;intelligence;nostalgia,"natural deodorant, no aluminum; always the clean version; odor-blocking technology; jukebox retro",False,,claude,naturalness;purity;intelligence;nostalgia
+off:0070847022800,image,False,excitement,monster energy,False,,claude,excitement
+off:0065684137480,image,False,indulgence;health;luxury,"stracciatella, chocolate; 13g protein; collection",False,,claude,indulgence;health;luxury
+off:0011110144188,image,False,health,"0g added sugar, 9g protein, 70 calories, vitamins",False,,claude,health
+obf:0840191600890,image,False,effectiveness;purity;trust,repair dry damaged; no parabens sulfates; dermatologically tested,False,,claude,effectiveness;purity;trust
+off:7622210449283,image,False,health;indulgence;nostalgia,blé complet whole wheat; chocolat; prince,False,,claude,health;indulgence;nostalgia
+off:0025000120084,image,False,naturalness;indulgence;health,almond vanilla imagery; 90 calories,False,,claude,naturalness;indulgence;health
+off:4099100029369,image,False,indulgence;health,oats & honey granola crunch; whole grain,False,,claude,indulgence;health
+off:0070074407111,image,False,health;nostalgia,nutrition shake 9g protein 27 vitamins; original,False,,claude,health;nostalgia
+obf:0037000772521,image,False,effectiveness;intelligence,advanced whitening; 3D,False,,claude,effectiveness;intelligence
+off:5056281197644,image,False,health;purity,20g protein; clear whey isolate,False,,claude,health;purity
+off:7622210296085,image,False,health;excitement,breakfast biscuits steady energy,False,,claude,health;excitement
+obf:0850003310312,image,False,naturalness;health;purity;effectiveness;nostalgia,probiotics superfoods; purifying; clean & effective; cult classic,False,,claude,naturalness;health;purity;effectiveness;nostalgia
+off:0012000240607,image,False,excitement;strength,rockstar punched; sustained,False,,claude,excitement;strength
+off:07826502,image,False,nostalgia;naturalness,"since 1904; real juice, naturally flavored",False,,claude,nostalgia;naturalness
+obf:0012044046029,image,False,effectiveness;masculinity;strength,deep clean; intense; old spice ship,False,,claude,effectiveness;masculinity;strength
+off:0754686001683,image,False,purity;health,dairy/gluten/soy free; 90 calories,False,,claude,purity;health
+off:0016000275652,image,False,strength;health;trust,"breakfast of champions, athlete; 100% whole wheat",False,,claude,strength;health;trust
+off:0030000575468,image,False,health;excitement,"heart healthy, whole grain, vitamins; kick it up",False,,claude,health;excitement
+off:0011110102249,image,False,naturalness;indulgence,"plant based, vegan, non GMO; chocolate",False,,claude,naturalness;indulgence
+off:00849784,image,True,,,False,,none,
+off:0075450172829,image,False,excitement;indulgence,we all scream; chocolate chip,False,,claude,excitement;indulgence
+off:0048107258641,image,False,excitement;intelligence,"energy & focus, lit; cognizin",False,,claude,excitement;intelligence
+off:0012000250910,image,False,indulgence;nostalgia,cream soda; est 1940,False,,claude,indulgence;nostalgia
+off:0041735056313,image,False,health;naturalness,"unsweetened 30 cal; gluten free, almond imagery",True,health;naturalness,human,health;naturalness
+off:07832309,image,False,health;nostalgia,diet; est. 1885,False,,claude,health;nostalgia
+off:4099100222777,image,False,naturalness;health,ginger turmeric herbal; botanical imagery,False,,claude,naturalness;health
+off:0850003797403,image,False,purity;naturalness;health;trust,clean; yerba mate organic leaves; zero calorie; cause,True,indulgence,human,indulgence
+off:0602652674037,image,False,health;indulgence;naturalness,good source of protein; honey oat imagery,False,,claude,health;indulgence;naturalness
+obf:0054402250624,image,False,excitement;effectiveness;trust,"exotic blend, bronzer; water resistant broad spectrum; #1 fragrance",False,,claude,excitement;effectiveness;trust
+off:0021908122816,image,False,naturalness;purity;health;nostalgia,"real fruit & nut, plant based, vegan; just 3 real ingredients; no sugar added, fiber; the original",False,,claude,naturalness;purity;health;nostalgia
+obf:0074182290948,image,False,indulgence;comfort;naturalness,milk & golden honey; moisturizing,False,,claude,indulgence;comfort;naturalness
+off:4099100258967,image,False,health;strength;effectiveness,"30g protein, 1g sugar, vitamins; high performance",False,,claude,health;strength;effectiveness
+off:0637480021531,image,False,health;indulgence,7g protein 3g net carbs fiber; caramel chocolate nut roll,False,,claude,health;indulgence
+off:0049000024685,image,False,nostalgia;indulgence;excitement,original taste; delicious; refreshing,False,,claude,nostalgia;indulgence;excitement
+off:0613008725914,image,False,health;nostalgia;sophistication,lite; Arnold Palmer,False,,claude,health;nostalgia;sophistication
+off:0070640014736,image,False,nostalgia;trust,"quality since 1913, classics, blue ribbon",False,,claude,nostalgia;trust
+off:10818701,image,False,health;excitement,multivitamins healthcare revitalise,False,,claude,health;excitement
+off:0040000522744,image,False,indulgence;excitement,nice list overrated; peanut chocolate,False,,claude,indulgence;excitement
+off:0041000001215,image,False,excitement;tranquility;naturalness,"a moment to refresh, feel good; natural flavor",False,,claude,excitement;tranquility;naturalness
+off:0782605161064,image,False,sophistication;exclusivity;naturalness,"Hawaiian estate-sourced, pacific horizon",False,,claude,sophistication;exclusivity;naturalness
+off:5204193841944,image,False,naturalness;purity,"real natural potatoes; no preservatives, no artificial colors",False,,claude,naturalness;purity
+off:0044000008789,image,False,health;naturalness;excitement,"100% whole grain; no artificial flavors; big, dip it top it",False,,claude,health;naturalness;excitement
+off:00673013,image,False,nostalgia;sophistication,"specialty teas, English breakfast heritage design",False,,claude,nostalgia;sophistication
+off:0850064950311,image,False,health;indulgence,"protein, no added sugar; peanut butter",False,,claude,health;indulgence
+off:0049000072235,image,False,health;naturalness,zero calorie; naturally flavored,False,,claude,health;naturalness
+obf:0041260384790,image,False,health;effectiveness;naturalness,"vitamins B5 & E, extra dry skin hydrating; paraben free",False,,claude,health;effectiveness;naturalness
+off:0052548709853,image,False,naturalness;indulgence,made with real sugar; peach imagery,False,,claude,naturalness;indulgence
+obf:0687735305046,image,False,youthfulness;naturalness;purity,"wake up beautiful; quinoa mushrooms, 100% vegan; sulfate-free",False,,claude,youthfulness;naturalness;purity
+off:4061462138829,image,False,trust;indulgence;naturalness,"support cocoa farmers, fairtrade; salty fudge almond",False,,claude,trust;indulgence;naturalness
+off:50201969,image,False,indulgence,caramel,False,,claude,indulgence
+obf:0072785103207,image,False,effectiveness;trust;health,"kills germs, antigingivitis; ADA accepted",False,,claude,effectiveness;trust;health
+off:0857690008065,image,False,health;naturalness;purity,"30g plant protein, 0g sugar, superfoods; dairy/gluten free",True,health;naturalness,human,health;naturalness
+obf:5902230522824,image,False,strength;effectiveness,"strong formula, color protection",False,,claude,strength;effectiveness
+obf:0682698581377,image,False,femininity;naturalness,herstyler; argan oil botanical imagery,False,,claude,femininity;naturalness
+off:0681131099004,image,False,health,"hair skin nail health, vitamin C",False,,claude,health
+obf:0011111018723,image,False,comfort;trust;nostalgia,moisturizing cream; #1; original,False,,claude,comfort;trust;nostalgia
+off:0840229307425,image,False,health;indulgence,15g protein; dreamwich cookie butter,False,,claude,health;indulgence
+off:0194346193882,image,False,health;naturalness,"unsweetened 30 cal, vitamins; plant-based",False,,claude,health;naturalness
+off:0076840003082,image,False,indulgence,"brown butter bourbon, whiskey caramel, ganache",False,,claude,indulgence
+off:0191552975332,image,False,health;excitement,"hydrating, B vitamins; energy",False,,claude,health;excitement
+off:07834200,image,False,health;nostalgia;luxury,diet; since 1904; crown,False,,claude,health;nostalgia;luxury
+off:00784443,image,False,indulgence;naturalness,vanilla bean; made with whole milk,False,,claude,indulgence;naturalness
+obf:0383711004544,image,False,comfort;effectiveness;naturalness,softening moisturizing; long lasting; cherry blossom extract vitamin E,False,,claude,comfort;effectiveness;naturalness
+off:0850064638981,image,False,health;purity;indulgence,"protein, no artificial sweeteners, prebiotic; iced cinnamon roll",False,,claude,health;purity;indulgence
+off:0046675000792,image,False,indulgence;health,m&m's chocolate candies; good source of protein calcium,False,,claude,indulgence;health
+obf:0603084560691,image,False,effectiveness;naturalness;trust,repairing damage; whole blends honey complex; 100% recycled plastic,False,,claude,effectiveness;naturalness;trust
+off:0024100104451,image,False,indulgence;excitement;naturalness,bold cheddar; grooves; 100% real cheese,False,,claude,indulgence;excitement;naturalness
+off:0041498203467,image,False,health;nostalgia;naturalness,unsweetened 30 cal; established 1979; almond imagery,False,,claude,health;nostalgia;naturalness
+off:0028400759014,image,False,naturalness;nostalgia;trust,"no artificial colors/flavors, real potatoes; est. 1938; guaranteed",False,,claude,naturalness;nostalgia;trust
+off:0090478216270,image,False,naturalness,"sabor natural, real sugar",False,,claude,naturalness
+obf:0030772183502,image,False,indulgence;naturalness;purity,blueberry cobbler; sulfate/paraben/dye free,False,,claude,indulgence;naturalness;purity
+obf:0840408164115,image,False,effectiveness;nostalgia;intelligence,rapid resurfacing; 1802; 15% glycolic acid,False,,claude,effectiveness;nostalgia;intelligence
+off:0024606941468,image,False,health;naturalness,"20g protein, 0g sugar; grass-fed",False,,claude,health;naturalness
+off:0822514225348,image,False,naturalness;trust,"mint herbal, 100% natural; quality seal",False,,claude,naturalness;trust
+off:0041780271495,image,False,excitement;nostalgia;sophistication,party size; original; crafted,False,,claude,excitement;nostalgia;sophistication
+off:0036632008374,image,False,health;naturalness,"15g protein, 0 added sugar, 0 artificial sweeteners",False,,claude,health;naturalness
+off:0028400055109,image,True,,,False,,none,
+off:0071899081333,image,False,health;indulgence,high protein 33g; strawberry,False,,claude,health;indulgence
+off:0722252128140,image,False,excitement;indulgence,energy bar; white chocolate macadamia,False,,claude,excitement;indulgence
+obf:8809803573733,image,False,effectiveness;health,water bank hyaluronic moisturizer,False,,claude,effectiveness;health
+obf:0839977006438,image,False,effectiveness;health,fights 5 stubborn acne problems; acne medication,False,,claude,effectiveness;health
+obf:0810020170177,image,False,health;effectiveness;naturalness,"very high protection SPF50, moisturising vitamin E; 4hr water resistant; fragrance free reef friendly",False,,claude,health;effectiveness;naturalness
+off:0070847892540,image,False,health;excitement,recover; monster rehab,False,,claude,health;excitement
+off:0191907992823,image,False,health;indulgence,25g protein; vanilla imagery,False,,claude,health;indulgence
+off:5900259094704,image,False,excitement,"official partner of Formula 1, race car",True,indulgence,human,indulgence
+off:0037014000498,image,False,indulgence;trust;naturalness,"caramel & sea salt; fair trade, non-GMO seals; endangered species wildlife",False,,claude,indulgence;trust;naturalness
+off:0788434106238,image,False,health;excitement,20g protein 1g sugar; eyes on the pies,False,,claude,health;excitement
+off:0055270953594,image,False,nostalgia;trust;naturalness,"quality since 1922, classic; coconut imagery",False,,claude,nostalgia;trust;naturalness
+obf:0099482503178,image,False,effectiveness;naturalness;health,volume & thickness; rosemary mint botanical; rice protein collagen,False,,claude,effectiveness;naturalness;health
+off:0066415029238,image,False,luxury;indulgence,"premium milk chocolate, luscious ribbon of creamy caramel",False,,claude,luxury;indulgence
+off:0810035972520,image,False,health;indulgence;nostalgia,20g protein; s'mores pastry; legendary,False,,claude,health;indulgence;nostalgia
+obf:0785364010253,image,False,nostalgia;naturalness,established 1967; orange cleansing,False,,claude,nostalgia;naturalness
+off:0011594271035,image,False,excitement;indulgence,"party size; sweet Maui onion, Hawaiian surf imagery, crispy crunchy",False,,claude,excitement;indulgence
+off:0036632078070,image,False,indulgence;strength;excitement,still smooth; espresso blend black; bold lightning,False,,claude,indulgence;strength;excitement
+off:0688267542299,image,False,purity;health;naturalness,"free from, no preservatives; calcium vitamin D; nature's promise",False,,claude,purity;health;naturalness
+off:8436589810433,image,False,strength;purity;tranquility,sport creatine; micronized flavorless; zenement,False,,claude,strength;purity;tranquility
+off:0012000213366,image,False,health,immune support vitamin C zinc; diet,False,,claude,health
+obf:0081738546015,image,False,health;comfort;naturalness,magnesium for muscles & joints; rub on; leaf imagery,False,,claude,health;comfort;naturalness
+obf:0701853046145,image,False,naturalness;comfort,"origins tree; frothy, checks and balances",False,,claude,naturalness;comfort
+obf:0074182292669,image,False,effectiveness;purity;comfort,"washes away bacteria, advanced clean; enriched with moisturizer",False,,claude,effectiveness;purity;comfort
+obf:0681131039130,image,False,health;effectiveness;purity,advanced recovery skin care; hypoallergenic fragrance free,False,,claude,health;effectiveness;purity
+obf:0840044713401,image,False,comfort;naturalness,"evolution of smooth; natural, sensitive skin",False,,claude,comfort;naturalness
+off:0735143004355,image,False,nostalgia;naturalness,since 1930; orange blossom flowers,False,,claude,nostalgia;naturalness
+obf:0030772081242,image,False,effectiveness;innocence,50% less scrubbing; duckling,True,effectiveness;comfort,human,effectiveness;comfort
+off:0046000279183,image,False,purity;nostalgia,made with 3 ingredients; established; new & improved taste,False,,claude,purity;nostalgia
+obf:0194346056217,image,False,effectiveness;trust;purity;naturalness,helps kill harmful germs; dermatologist tested; paraben free; berries white tea,False,,claude,effectiveness;trust;purity;naturalness
+obf:0810132570407,image,False,sophistication,"Nécessaire, French",False,,claude,sophistication
+off:0717544301233,image,True,,unreadable,False,,none,
+off:7790040147720,image,False,indulgence,"surtido cookies, chocolate",False,,claude,indulgence
+off:0044000060169,image,False,indulgence;naturalness,"chocolate sandwich cookies, always made with real cocoa",False,,claude,indulgence;naturalness
+off:0860013397241,image,False,excitement;health;tranquility,"yerba magic, energy no crash, healthy gut, reduce brain fog; ignite; awaken the day",False,,claude,excitement;health;tranquility
+off:7792710000090,image,False,exclusivity;nostalgia,selección especial; elaborada,False,,claude,exclusivity;nostalgia
+off:0742676404408,image,False,naturalness;health,"natural hibiscus superflower, caffeine-free, unbleached; herbal supplement",False,,claude,naturalness;health
+off:0020735097243,image,False,health;naturalness,"light, 70% fewer calories; real sugar",False,,claude,health;naturalness
+off:5902781000376,image,False,naturalness;tranquility;trust,100% chamomile herbal; flowers; herbaty z pasją,False,,claude,naturalness;tranquility;trust
+off:0012000013812,image,False,naturalness,real apple juice,False,,claude,naturalness
+off:0072036953063,image,True,,sweet tea only,False,,none,
+off:8901764972041,image,False,excitement;strength;health,all thunder xforce; no sugar,False,,claude,excitement;strength;health
+off:00569521,image,True,,,False,,none,
+obf:0676280041783,image,False,naturalness;purity;health,"100% pure natural hemp seed oil, rainforest extracts; clean sweep; CBD",False,,claude,naturalness;purity;health
+off:8690504115304,image,False,indulgence,cocoa cream biscuit extra,False,,claude,indulgence
+obf:0030772233542,image,False,purity;naturalness,aluminum/paraben free; sea salt & cedar,False,,claude,purity;naturalness
+off:0815154020077,image,False,excitement;effectiveness;intelligence,high performance energy; vital focus,False,,claude,excitement;effectiveness;intelligence
+off:0011110100009,image,False,purity;health;naturalness,free from lactose soy; calcium vitamin D; plant based non-GMO,False,,claude,purity;health;naturalness
+off:0840121600334,image,False,naturalness;indulgence;nostalgia,organic; creamy & caramel; est. coffee roasters,False,,claude,naturalness;indulgence;nostalgia
+off:0070847036944,image,False,excitement,chaotic juice monster energy,False,,claude,excitement
+obf:8714789917146,image,False,effectiveness;health,"triple action antibacterial, strengthens enamel",False,,claude,effectiveness;health
+off:0851387008437,image,False,strength;health;trust,"combat, athletes; complete protein 25g; informed choice",False,,claude,strength;health;trust
+obf:8809970758940,image,False,health;effectiveness;naturalness,UV defense SPF50; dark spot; vita-C green tangerine,False,,claude,health;effectiveness;naturalness
+off:9363363050565,image,False,excitement;intelligence;health,real energy zero crash; focus memory; sugar free 10 calories,False,,claude,excitement;intelligence;health
+off:0850064930016,image,False,health;indulgence,"15g protein, 100% whole grains, no refined sugar; peanut butter chocolate chip",False,,claude,health;indulgence
+obf:8000036021712,image,False,effectiveness;trust;purity,"triple protection, non stop 24h efficacy; clinically tested; no alcohol",False,,claude,effectiveness;trust;purity
+off:0850018471787,image,False,health;naturalness;purity;nostalgia,"energy beauty immunity, multivitamin; vegan; dairy/gluten/sugar free; vintage illustration family friendly",False,,claude,health;naturalness;purity;nostalgia
+obf:0381519493379,image,False,effectiveness;naturalness,total miracle; apricot oil,False,,claude,effectiveness;naturalness
+off:0637480004312,image,False,health;indulgence,7g protein 3g net carbs; caramel chocolate nut roll,False,,claude,health;indulgence
+off:0025500204819,image,False,nostalgia;indulgence;sophistication,since 1850; rich and lively; roast master series,False,,claude,nostalgia;indulgence;sophistication
+obf:0086449300031,image,False,naturalness;purity;effectiveness,"mineral, natural heritage; no aluminum chlorohydrate, paraben free; 24hr odor protection",False,,claude,naturalness;purity;effectiveness
+off:0850027959610,image,False,purity;health;naturalness,"clean simple eats; 20g protein; 100% grass fed whey, no artificial",False,,claude,purity;health;naturalness
+off:0842595106596,image,False,excitement;effectiveness;health,performance energy sport fitness; zero sugar,False,,claude,excitement;effectiveness;health
+off:4099100189797,image,False,health;effectiveness,"keto support, 17g protein, 1g sugar; advance",False,,claude,health;effectiveness
+obf:0843246110153,image,False,effectiveness;health,conditioning peptide mascara,False,,claude,effectiveness;health
+off:07803802,image,False,indulgence,lemon lime soda,False,,claude,indulgence
+off:4062139007806,image,False,health,low in calories,False,,claude,health
+off:00954174,image,True,,,False,,none,
+obf:0667553897497,image,False,indulgence,kitchen lemon,False,,claude,indulgence
+off:5000112666427,image,False,nostalgia;luxury,"1783, royal crest",False,,claude,nostalgia;luxury
+off:0611269002706,image,False,excitement;health,energy drink vitalizes body and mind,False,,claude,excitement;health
+off:0810030511007,image,False,excitement;strength,pre-workout energy endurance pump,False,,claude,excitement;strength
+off:4260487727999,image,False,strength;luxury;effectiveness,creatine; premium quality; performance line,False,,claude,strength;luxury;effectiveness
+off:9356421001043,image,False,health;strength;indulgence,"21g protein, 98% sugar free; gym bod; choc pudding",False,,claude,health;strength;indulgence
+off:4901201101731,image,False,sophistication;indulgence,"the choice of taste, selected from 500 blend samples; sweet and mellow",False,,claude,sophistication;indulgence
+obf:0030772288542,image,False,effectiveness;health,"48-hr moisturizing, skin barrier",False,,claude,effectiveness;health
+off:0051179320604,image,True,,,False,,none,
+off:0851280008121,image,False,naturalness;tranquility;sophistication,"botanical, naturally flavored; lavender; dry",False,,claude,naturalness;tranquility;sophistication
+off:0045255115055,image,True,,no label,False,,none,
+off:0810172671263,image,False,health;indulgence;trust,"23g protein, vitamins A&D; chocolate; fairtrade",False,,claude,health;indulgence;trust
+off:0840229305506,image,False,health;indulgence,17g protein plus collagen; cookies n cream,False,,claude,health;indulgence
+off:0072904007041,image,False,health;naturalness,"8g protein, unsweetened, 11 live cultures, probiotic; goat",False,,claude,health;naturalness
+off:0818290019646,image,True,,unreadable,False,,none,
+obf:2000000151857,image,False,naturalness;purity;health;trust,"natural care, vegan, ocean lovers, biodegradable, plastic free; hypoallergenic non nano; SPF protection",False,,claude,naturalness;purity;health;trust
+off:0070470137797,image,False,innocence;excitement;indulgence,kids Disney Frozen; strawberry ice castle,False,,claude,innocence;excitement;indulgence
+off:0810113832012,image,False,health;strength,"25 calories, electrolytes, vitamins; bodyarmor sports drink",False,,claude,health;strength
+off:0028400201285,image,False,indulgence,dill pickle,False,,claude,indulgence
+off:0037600354608,image,False,nostalgia;excitement;health,original; let the fiesta begin; 0g trans fat,False,,claude,nostalgia;excitement;health
+obf:0667554197350,image,False,femininity;naturalness,floral cherry blossom fine fragrance mist,False,,claude,femininity;naturalness
+off:04913207,image,False,naturalness,"100% natural flavors, no caffeine",False,,claude,naturalness
+off:0787692360024,image,False,health;indulgence;excitement,"24g plant protein, gluten free; cookies & creme; cookie-fied big bar",False,,claude,health;indulgence;excitement
+off:4099100223804,image,False,naturalness;indulgence,"organic, non-GMO; vanilla bean whole milk",False,,claude,naturalness;indulgence
+off:0855186006281,image,False,nostalgia;naturalness;indulgence,estd 1999; organic; vanilla cocoa founder's blend,False,,claude,nostalgia;naturalness;indulgence
+off:9421907725772,image,False,health;indulgence;tranquility,14g protein crisp bar; strawberry vanilla; moodi,False,,claude,health;indulgence;tranquility
+off:0074570651481,image,False,indulgence;luxury;purity,rich milk chocolate almonds toffee; Häagen-Dazs; no rBST,False,,claude,indulgence;luxury;purity
+off:0643843801672,image,False,health;naturalness;indulgence,20g protein 5g sugar; non-dairy almond; chocolate,False,,claude,health;naturalness;indulgence
+off:0812603018135,image,False,sophistication;indulgence;naturalness;exclusivity,distinguished cacao experience; lush fruity truffle fudgy; 100% plant based; single-origin,False,,claude,sophistication;indulgence;naturalness;exclusivity
+off:0611269003727,image,False,health;excitement,sugarfree energy drink vitalizes body and mind,False,,claude,health;excitement
+off:4008391042179,image,False,health,nur 3g zucker pro portion,False,,claude,health
+off:0688267548093,image,False,indulgence;trust;naturalness,real ice cream chocolate moose tracks; 100% quality guarantee,False,,claude,indulgence;trust;naturalness
+off:6931708306030,image,False,nostalgia;sophistication,"temple du ciel, traditional ornament",False,,claude,nostalgia;sophistication
+obf:0052800673779,image,False,luxury;effectiveness;naturalness;excitement,luxuriously touchable; deeply restoring recovery; Brazilian pracaxi oil; exotic jungle journey,False,,claude,luxury;effectiveness;naturalness;excitement
+off:0743234002180,image,False,nostalgia;indulgence,sweet joe tea; vintage truck,False,,claude,nostalgia;indulgence
+off:0850002887419,image,False,health;excitement;indulgence,13g protein 0g sugar 4g net carbs; astronaut fun; cocoa,False,,claude,health;excitement;indulgence
+off:0020200000013,image,False,indulgence;innocence,peanut butter patties crispy chocolatey; girl scouts,False,,claude,indulgence;innocence
+off:0018627703273,image,False,health;naturalness;indulgence,"protein & fiber, plant protein; non GMO; cinnamon crunch",False,,claude,health;naturalness;indulgence
+off:0810113830018,image,False,health;naturalness;purity;strength,electrolytes vitamins antioxidants coconut water; natural flavors; no artificial dyes; sports drink bodyarmor,False,,claude,health;naturalness;purity;strength
+off:5057780031606,image,False,indulgence;purity,smooth & creamy; 100% oats,False,,claude,indulgence;purity
+off:0691355890455,image,False,indulgence;nostalgia,PB&J sandwich milk chocolate; Hammond's heritage,False,,claude,indulgence;nostalgia
+off:0840344601576,image,False,excitement;health,energy drink protein 8g 0 sugar; sparkling strawberry pop,False,,claude,excitement;health
+off:0072830081412,image,False,indulgence;trust;nostalgia,chocolate collection cookies & cream; farmer owned; est. 1909,False,,claude,indulgence;trust;nostalgia
+off:4099100032239,image,False,indulgence,"delicious crispy, irresistible crème filling, chocolate fudge",False,,claude,indulgence
+off:0028000774578,image,False,indulgence;excitement,refreshing & rich taste; ice roast,False,,claude,indulgence;excitement
+off:0897351000229,image,False,excitement;naturalness,"energy, guarana; sparkling grapefruit",False,,claude,excitement;naturalness
+off:21322853,image,False,naturalness;trust;health,"organic, plant based wrappers, non-GMO; fair trade; caffeine free turmeric",False,,claude,naturalness;trust;health
+off:0732388991242,image,False,indulgence;health,amazingly delicious candy bar; 20g protein no sugar alcohols,False,,claude,indulgence;health
+off:0072368569901,image,False,nostalgia;indulgence,since 1950; rich flavor tiramisu,False,,claude,nostalgia;indulgence
+obf:0722510927584,image,False,effectiveness;trust;masculinity,"heals relieves extremely dry skin, 48 hour; guaranteed relief; working hands",False,,claude,effectiveness;trust;masculinity
+off:0085239162125,image,False,indulgence,yum chocolate,False,,claude,indulgence
+off:0070847896159,image,False,excitement,monster energy juice,False,,claude,excitement
+off:4067776074815,image,False,excitement;health,crazy wolf energy drink; sugarfree,False,,claude,excitement;health
+off:9555369944553,image,False,health;indulgence,21g protein 1g sugar 15g fiber; cookies & cream,False,,claude,health;indulgence
+off:0810076291673,image,False,health;naturalness;strength,"22g protein, grassfed, naturally sweetened, easy digestion; jocko",False,,claude,health;naturalness;strength
+off:0070801103026,image,False,strength;naturalness,power shake real dairy; sport,False,,claude,strength;naturalness
+off:0888849015771,image,False,health;indulgence,20g protein 1g sugar; chocolate explosion,False,,claude,health;indulgence
+off:0850043157366,image,False,health;strength,"functional protein, creatine",False,,claude,health;strength
+obf:8720633004115,image,False,comfort;naturalness,silky hands; silk oil elixir moisturizing,False,,claude,comfort;naturalness
+off:0030100215981,image,False,innocence;health;indulgence,Scooby-Doo kids; whole grain; cinnamon graham,False,,claude,innocence;health;indulgence
+off:0044000004576,image,False,health;naturalness;purity,8g whole grain; made with real cinnamon; no HFCS,False,,claude,health;naturalness;purity
+off:0052548560713,image,True,,shelf price tag only,False,,none,
+off:0070847898405,image,False,excitement;strength,"killer brew triple shot, skull",False,,claude,excitement;strength
+obf:0605069200257,image,False,naturalness;purity;indulgence,botanique; fluoride/SLS/gluten free; bursting with flavor and foam,False,,claude,naturalness;purity;indulgence
+off:0070847019206,image,False,excitement,monster energy,False,,claude,excitement
+off:0862284000011,image,False,naturalness;sophistication;trust,"handcrafted, pure water, fair trade certified cane; caffeine free",False,,claude,naturalness;sophistication;trust
+obf:0072785147324,image,False,comfort;health;indulgence;naturalness,reviving; hydrating nourishes; cocoa butter coconut oil,False,,claude,comfort;health;indulgence;naturalness
+obf:0812154033243,image,False,purity;strength;naturalness,"silicone/sulfate/paraben free, clean ingredients; strengthening; almond shea",False,,claude,purity;strength;naturalness
+off:0854080006120,image,False,health;naturalness;tranquility,zero sugar calories; naturally caffeine-free herbal; island vibes shaka,False,,claude,health;naturalness;tranquility
+off:0813636024049,image,False,exclusivity;naturalness,"limited edition; farms, unsweetened",False,,claude,exclusivity;naturalness
+off:0011110123886,image,False,naturalness;purity;trust,"organic, non GMO; free from no preservatives; fair trade",False,,claude,naturalness;purity;trust
+off:0718262820006,image,True,,unreadable,False,,none,
+off:0070470407418,image,False,innocence;health,Disney Moana Frozen kids; low fat yogurt vitamins,False,,claude,innocence;health
+off:0038000182631,image,False,indulgence;excitement,bursting with flavor; great for lunches,False,,claude,indulgence;excitement
+obf:0850044065219,image,False,sensuality;health;naturalness;intelligence;trust,better-for-you pleasure; vaginal pH balance; organic coconut; bio-match technology; certified B,False,,claude,sensuality;health;naturalness;intelligence;trust
+off:0810039121504,image,False,health;naturalness;indulgence,15g plant protein 10g fiber 5g sugar; no cow; chocolate caramel,False,,claude,health;naturalness;indulgence
+off:0889392002775,image,False,health;purity;naturalness;excitement,"zero sugar, 7 vitamins; no artificial colors; non GMO vegan; live fit go",False,,claude,health;purity;naturalness;excitement
+obf:0093000001344,image,False,naturalness,lip naturals,False,,claude,naturalness
+obf:2000000151847,image,False,tranquility;health;naturalness,calms reactive skin minimizes redness; probiotic; plant-derived squalane,False,,claude,tranquility;health;naturalness
+off:0052000104332,image,False,health;strength,20g protein; Gatorade sport,False,,claude,health;strength
+off:0859174003597,image,False,naturalness;purity,"herbal & fruit, not from concentrate; no artificial colors",False,,claude,naturalness;purity
+off:0011110107176,image,False,health;purity,17g protein nonfat; no artificial sweeteners,False,,claude,health;purity
+off:0850033318807,image,False,excitement;intelligence;health,energy + focus; B6 B12 vitamins,False,,claude,excitement;intelligence;health
+off:6221048700705,image,False,luxury;trust,"finest blend, quality no.1",False,,claude,luxury;trust
+off:4099100079333,image,False,naturalness;purity;nostalgia,"non GMO, plant based; soy/dairy/nut free; established 1979",False,,claude,naturalness;purity;nostalgia
+off:0627788001397,image,False,health;trust;femininity,protein bars fibres; women owned,False,,claude,health;trust;femininity
+obf:0381370012979,image,False,health;comfort;trust;naturalness,"nourishes dry skin, healthier-looking; daily moisturizing; dermatologist recommended; oat prebiotic",False,,claude,health;comfort;trust;naturalness
+obf:5012583210764,image,False,excitement;strength,"insane volume, crazy boost, body building hold",False,,claude,excitement;strength
+off:0889392002706,image,False,exclusivity;excitement;effectiveness;health,limited edition; electric vibe essential energy; accelerates metabolism burns body fat; 0 sugar,False,,claude,exclusivity;excitement;effectiveness;health
+off:0850184008725,image,False,strength;effectiveness;health,extra strength; high absorption; nerve bone muscle health,False,,claude,strength;effectiveness;health
+off:0810039910795,image,False,naturalness;purity;health;indulgence,organic vegan; certified clean; 12g protein; white chocolate celestial delight,False,,claude,naturalness;purity;health;indulgence
+off:0028000714567,image,False,nostalgia;indulgence,café de olla traditional; cinnamon,False,,claude,nostalgia;indulgence
+off:0036632013743,image,False,health;naturalness,low fat; non-GMO,False,,claude,health;naturalness
+off:0850039016011,image,False,purity;naturalness;health;indulgence,"all real; plastic free, Irish grass-fed; 20g protein; cashew cookie dough",False,,claude,purity;naturalness;health;indulgence
+off:0036632039224,image,False,health;purity;naturalness,12g protein 2g sugar; no artificial sweeteners; coconut,False,,claude,health;purity;naturalness
+off:4061464211124,image,False,purity;indulgence;trust,no synthetic colors or artificial flavors; essential goodness; strawberry pastry,False,,claude,purity;indulgence;trust
+off:4061461283308,image,False,health;excitement;naturalness,prebiotic energy 0g sugar; natural flavors,False,,claude,health;excitement;naturalness
+off:0810169601082,image,False,health;excitement,whey protein isolate 25g; ghost,False,,claude,health;excitement
+obf:2000000151845,image,False,purity;naturalness;health,"unscented, no oxybenzone/octinoxate; mineral zinc; SPF 30",False,,claude,purity;naturalness;health
+off:0070470217932,image,False,health,15g protein 3g sugar,False,,claude,health
+off:0056800959772,image,False,naturalness;health;nostalgia,"plant-based coconut, unsweetened; est. 1977",False,,claude,naturalness;health;nostalgia
+off:5391526040010,image,False,naturalness;health,"raw organic live kombucha, cultures",False,,claude,naturalness;health
+obf:0079656049718,image,False,effectiveness;strength;trust,"sport performance, long-lasting, water/sweat resistant; sun-tested sun-proven",False,,claude,effectiveness;strength;trust
+off:0049000058499,image,False,health,zero calorie zero sugar,False,,claude,health
+off:0028000157852,image,False,nostalgia;innocence,"Abuelita grandmother, hecho en México, authentic",False,,claude,nostalgia;innocence
+off:0078742158693,image,False,health;naturalness,"14g protein nonfat; natural flavor, strawberry",False,,claude,health;naturalness
+off:0031200201676,image,False,health;trust;naturalness,100% vitamin C; 100% profits to farmers; fruit,False,,claude,health;trust;naturalness
+off:04940308,image,False,indulgence;health,cherry; diet,False,,claude,indulgence;health
+obf:0810202750630,image,False,excitement;health;masculinity,Harry Potter potions dark arts forbidden forest; hydrating; every man jack,False,,claude,excitement;health;masculinity
+off:0043268092967,image,False,luxury;trust,world's finest chocolate; fund community,False,,claude,luxury;trust
+off:8692345530513,image,False,indulgence;luxury;sophistication,pistachio kadayif milk chocolate; Dubai style,False,,claude,indulgence;luxury;sophistication
+off:0075856078626,image,False,indulgence,chocolate chip cookies ice cream sandwiches,False,,claude,indulgence
+off:4061462454141,image,False,indulgence;naturalness;trust,real hazelnut spread almonds; rainforest alliance,False,,claude,indulgence;naturalness;trust
+off:4061462908132,image,False,sophistication;indulgence;trust,privat chocolatiers; chocolate mousse; fairtrade,False,,claude,sophistication;indulgence;trust
+off:0099482532406,image,False,health;strength,25g protein; supports muscle growth,True,health,human,health
+off:0855109005414,image,False,innocence;excitement;indulgence,unicorn sprinkle cookie; color swirl,False,,claude,innocence;excitement;indulgence
+obf:0827854001898,image,False,effectiveness;trust;health,"total active prevention, 24hr; ADA accepted; gum health",False,,claude,effectiveness;trust;health
+off:7898596081663,image,False,health,light 40% menos calorias,False,,claude,health
+off:0731216105783,image,True,,,False,,none,
+off:0643843802945,image,False,health;indulgence,30g protein 24 vitamins no added sugar; coffeehouse caramel macchiato,False,,claude,health;indulgence
+off:0034361724633,image,False,health;indulgence,"15g protein, 0 fat; peanut butter banana",False,,claude,health;indulgence
+off:0090478216218,image,False,naturalness,"natural flavor, 100% sugar",False,,claude,naturalness
+off:0046000453958,image,False,indulgence;excitement,bold nacho cheese,False,,claude,indulgence;excitement
+off:8000070053571,image,False,nostalgia;sophistication;naturalness;trust,Torino 1895; espresso maestro; bright sun floral notes; zero CO2 impact,False,,claude,nostalgia;sophistication;naturalness;trust
+off:0857851008446,image,False,health;naturalness;trust,"reduces cholesterol, antioxidant; non GMO; guaranteed",False,,claude,health;naturalness;trust
+obf:0651473710028,image,False,effectiveness;health;intelligence,vitamin C ester brightening; MD,False,,claude,effectiveness;health;intelligence
+off:5060512100600,image,False,excitement;indulgence;trust,positively energising; rich smooth; top rated,False,,claude,excitement;indulgence;trust
+off:07812208,image,False,nostalgia;health,since 1904; sodium free,False,,claude,nostalgia;health
+off:7622300736019,image,False,indulgence;trust,fruit & nut dairy milk; cocoa life,False,,claude,indulgence;trust
+obf:3337875598774,image,False,intelligence;health;purity,developed with dermatologists; ceramides niacinamide skin barrier; fragrance free,False,,claude,intelligence;health;purity
+off:4823077639074,image,True,,,False,,none,
+off:5060495117558,image,False,health,"100% nutritionally complete protein, 20g, 27 vitamins",False,,claude,health
+off:0036632029621,image,False,health,supports gut health,False,,claude,health
+off:0028400517966,image,False,naturalness;purity,whole corn kernels; no artificial colors or preservatives,False,,claude,naturalness;purity
+off:0708000190164,image,False,sophistication;nostalgia;naturalness;indulgence,Italian ingredients make the difference; signor wafer; hazelnut,False,,claude,sophistication;nostalgia;naturalness;indulgence
+off:8888196145017,image,False,purity;luxury;nostalgia,"100% real brewed, no preservatives; premium tea leaves; Japanese quality",False,,claude,purity;luxury;nostalgia
+obf:0850074689577,image,False,effectiveness;purity;strength,72hr odor control stops odor; aluminum free; pro sport whole body,False,,claude,effectiveness;purity;strength
+off:0031604030223,image,False,trust;health,"#1 pharmacist recommended, USP; antioxidant immune support",False,,claude,trust;health
+off:4061461190668,image,False,naturalness;purity,"made with avocado oil, kettle cooked; gluten free",False,,claude,naturalness;purity
+off:5063334048068,image,False,nostalgia;sophistication,authentic Greek from Macedonian region; taste the difference,False,,claude,nostalgia;sophistication
+off:0815154021906,image,False,excitement;strength;health,"total body fuel, reign; BCAA aminos",False,,claude,excitement;strength;health
+obf:0070501017128,image,False,effectiveness;trust;intelligence,oil-free acne wash; #1 dermatologist recommended; microclear technology,False,,claude,effectiveness;trust;intelligence
+off:0028400159609,image,False,indulgence;excitement,cheddar & sour cream; party size; ridges,False,,claude,indulgence;excitement
+off:0643843716983,image,False,health;indulgence,30g protein immune health; caramel,False,,claude,health;indulgence
+off:0611269000979,image,False,excitement;health,energy drink vitalizes body and mind,False,,claude,excitement;health
+off:0036632002020,image,False,health,low fat,False,,claude,health
+off:00765725,image,False,indulgence,chocolate vanilla creme sandwich cookies; cute characters,False,,claude,indulgence
+off:4712959007493,image,False,nostalgia;luxury;naturalness,tradition; best oolong; tea leaves,False,,claude,nostalgia;luxury;naturalness
+off:0180626000155,image,False,nostalgia;naturalness,estd 1999 roasters; ground coffee,False,,claude,nostalgia;naturalness
+off:0011152071817,image,False,naturalness;nostalgia,coconut imagery; imperial dragon ornament,False,,claude,naturalness;nostalgia
+off:0810126810335,image,False,sophistication;nostalgia,French ice cream; est. Brooklyn 2008,False,,claude,sophistication;nostalgia
+obf:0383711008252,image,False,effectiveness;purity,24hr sweat odor protection; talc-free,False,,claude,effectiveness;purity
+obf:0030772149379,image,False,effectiveness;trust;purity,clinical triple sweat protection; #1 spray; completely clean,False,,claude,effectiveness;trust;purity
+obf:0078347555507,image,False,naturalness;effectiveness;intelligence,"nature's gate tree, oak-derived; odor blocker; advanced European formula",False,,claude,naturalness;effectiveness;intelligence
+off:0691535451018,image,False,health;naturalness;purity;indulgence,"probiotics digestive health immune, rice protein; vegan non-GMO; gluten free; real dark chocolate made delicious",False,,claude,health;naturalness;purity;indulgence
+off:0076840003853,image,False,indulgence;luxury,mousse pie milk chocolate; Vermont's finest,False,,claude,indulgence;luxury
+off:0857849006102,image,False,strength;nostalgia,"coffee or die snake, American flag",False,,claude,strength;nostalgia
+off:0049000555318,image,False,indulgence;naturalness,cherry lime; natural flavors,False,,claude,indulgence;naturalness
+obf:0018084997451,image,False,naturalness;sophistication,cherry almond botanical; art and science of pure flower and plant essences,False,,claude,naturalness;sophistication
+off:4099100301960,image,False,indulgence;purity;naturalness,creamy chocolate; no artificial flavors no HFCS; no rBST,False,,claude,indulgence;purity;naturalness
+off:0611269003642,image,False,excitement;health,energy drink vitalizes body and mind,False,,claude,excitement;health
+off:0889392000931,image,False,health;excitement;effectiveness;purity;trust,0 sugar; essential energy; accelerates metabolism burns fat; no preservatives; clinically proven,False,,claude,health;excitement;effectiveness;purity;trust
+off:0040000580126,image,False,indulgence,milk chocolate m&m's,False,,claude,indulgence
+obf:0609332822177,image,False,effectiveness;intelligence,"superclarify, clarify lift impurities; niacinamide",False,,claude,effectiveness;intelligence
+off:4099100343007,image,False,indulgence;luxury;trust,Belgian chocolate cookie dough almond cream mousse; rainforest alliance,False,,claude,indulgence;luxury;trust
+off:8901030882579,image,False,naturalness;health;nostalgia,"natural care, 5 Ayurvedic ingredients; enhances immunity",False,,claude,naturalness;health;nostalgia
+off:4820097816508,image,False,nostalgia;sophistication;femininity,"1001 nights, ornate roses; lovare",False,,claude,nostalgia;sophistication;femininity
+off:0038000222719,image,False,indulgence;nostalgia,frosted strawberry; proudly baked in USA,False,,claude,indulgence;nostalgia
+off:0840229306473,image,False,health;indulgence,17g protein plus collagen; peanut butter cup s'mores,False,,claude,health;indulgence
+off:0070847891857,image,False,health;excitement,zero sugar; monster energy ultra,False,,claude,health;excitement
+off:0070038646976,image,False,naturalness,coconut imagery,False,,claude,naturalness
+obf:0666151031081,image,False,youthfulness;effectiveness;intelligence,age smart dynamic skin recovery; SPF 50; dermal institute research,False,,claude,youthfulness;effectiveness;intelligence
+off:0819019021056,image,False,health;naturalness;strength,4g protein less sugar 8g fiber; organic; warrior imagery,False,,claude,health;naturalness;strength
+off:0850064303179,image,False,health,28g protein 150 calories 0g sugar,False,,claude,health
+off:0400000020280,image,False,health;indulgence,no sugar added 4g protein; butterscotch,False,,claude,health;indulgence
+off:0078742430416,image,False,health;excitement,diet; excite your tastebuds,False,,claude,health;excitement
+off:4902201418782,image,False,sophistication;indulgence,"carefully selected beans, deep rich Costa Rica blend",False,,claude,sophistication;indulgence
+off:0090478410098,image,False,naturalness;nostalgia,"natural flavor soda, 100% sugar; Jarritos tradition",False,,claude,naturalness;nostalgia
+off:0041190084197,image,False,health;purity;nostalgia,"heart healthy, cholesterol free; no artificial flavors no synthetic colors; original",False,,claude,health;purity;nostalgia
+off:0070470003108,image,False,naturalness;health;nostalgia,made with real fruit; low fat vitamins A&D; original,False,,claude,naturalness;health;nostalgia
+off:0857965007861,image,False,naturalness;health;purity;strength,"grass fed; 24g protein, BCAAs; no artificial ingredients; builds lean muscle",False,,claude,naturalness;health;purity;strength
+obf:0011111638082,image,False,innocence;comfort;naturalness;purity,"baby; sensitive skin, rich moisture; skin-natural nutrients; hypoallergenic no parabens dyes phthalates",False,,claude,innocence;comfort;naturalness;purity
+off:0888849014460,image,False,health;excitement,30g protein 1g sugar; caffeine coffee,False,,claude,health;excitement
+obf:0850042058794,image,False,effectiveness;naturalness,sweat control whole body; lavender sage,False,,claude,effectiveness;naturalness
+obf:8006530178181,image,False,sophistication;effectiveness,"French aroma, Eiffel tower; concentrated formula",False,,claude,sophistication;effectiveness
+obf:0007550000092,image,False,youthfulness;health;effectiveness,firming; vitamin C; glycolic acid,False,,claude,youthfulness;health;effectiveness
+off:0816680010051,image,False,indulgence;sophistication,dipped in rich dark chocolate; Mediterranean mint gelato,False,,claude,indulgence;sophistication
+obf:0030772283905,image,False,effectiveness;naturalness,odor protection invisible spray; white pumpkin & clove,False,,claude,effectiveness;naturalness
+off:0836093021048,image,False,naturalness;indulgence,juice beverage natural flavors; sparkling grapefruit,False,,claude,naturalness;indulgence
+obf:0859871004453,image,False,innocence;trust;comfort;purity;effectiveness,"kids; dermatologist recommended; gentle for sensitive skin; free of harmful chemicals, reef friendly; water resistant SPF 50",False,,claude,innocence;trust;comfort;purity;effectiveness
+off:7622300624859,image,False,health;excitement,"energy for the whole morning, 5 whole grains",False,,claude,health;excitement
+off:4099100031065,image,False,health;purity;trust,"heart healthy, whole grain; no artificial flavors no HFCS no synthetic colors; essential goodness",False,,claude,health;purity;trust
+obf:0681131128957,image,False,effectiveness;health,"extra whitening, sensitive, cavity prevention 24/7",False,,claude,effectiveness;health
+off:0028400516310,image,False,excitement,Stranger Things; cool ranch,False,,claude,excitement
+off:7610403081006,image,False,luxury;sophistication,Goldkenn Switzerland; mix of flavours,False,,claude,luxury;sophistication
+off:0077260105530,image,False,indulgence;innocence,caramel milk chocolate pumpkin character; 30% more,False,,claude,indulgence;innocence
+obf:0850009608710,image,False,trust;naturalness;health;comfort,"dermatologist tested, eczema association; plant-based, synthetic fragrance free; pre-probiotics hyaluronic; sensitive scalp",False,,claude,trust;naturalness;health;comfort
+off:5607780059270,image,False,naturalness;purity;indulgence;health,baked with love; preservative-free coloring-free; speculoos; less sugar,False,,claude,naturalness;purity;indulgence;health
+obf:2000000151854,image,False,naturalness;health,green defense mineral; SPF 30; botanical leaves,False,,claude,naturalness;health
+off:12481741,image,False,naturalness;health,coconut imagery; unsweetened,False,,claude,naturalness;health
+off:0072830081320,image,False,indulgence;nostalgia;trust,"fudge ribbon, old-fashioned vanilla; est. 1909; farmer owned",False,,claude,indulgence;nostalgia;trust
+off:0810139572619,image,False,health;effectiveness,"electrolytes hydration, 7 vitamins zero sugar; advanced complex",False,,claude,health;effectiveness
+off:5201054058114,image,False,indulgence,denso e cremoso; vaniglia fruits,True,health;naturalness,human,health;naturalness
+obf:0850101000269,image,False,strength,forte hold,False,,claude,strength
+obf:0070501027004,image,False,purity;comfort,alcohol-free; won't strip skin's natural moisture,False,,claude,purity;comfort
+obf:0017000169859,image,False,effectiveness;purity;comfort,washes away bacteria; clean; gentle; ocean splash,False,,claude,effectiveness;purity;comfort
+off:5000168041629,image,False,innocence;indulgence,smiling biscuit character; strawberry,False,,claude,innocence;indulgence
+off:0860009532205,image,False,excitement;intelligence;health;indulgence;naturalness,"perform, raise your vibes; lion's mane cordyceps; protein; damn delicious; vegan",False,,claude,excitement;intelligence;health;indulgence;naturalness
+off:3701184007126,image,False,nostalgia;sophistication;naturalness,traditional Japanese gastronomy; Kyoto matcha,False,,claude,nostalgia;sophistication;naturalness
+off:8801056005672,image,False,indulgence;excitement,melon carbonated; whimsical illustration,False,,claude,indulgence;excitement
+off:0070640023493,image,False,health,"light 360 calories per pint, protein",False,,claude,health
+off:0078742010588,image,False,health;indulgence,low fat; vanilla ice cream bars,False,,claude,health;indulgence
+obf:8720181079160,image,False,masculinity;effectiveness;excitement,lynx men 3in1; all day fresh long lasting; claw imagery,False,,claude,masculinity;effectiveness;excitement
+obf:0819793019256,image,False,naturalness;trust;youthfulness;health,"hemp plant-based, socially responsible; younger-looking skin; moisturizers",False,,claude,naturalness;trust;youthfulness;health
+off:0829576088812,image,False,health,25g protein 170 calories,False,,claude,health
+off:0850069104993,image,False,excitement,3D energy,False,,claude,excitement
+off:0071146002487,image,False,naturalness;health,harvest snaps green pea crisps,False,,claude,naturalness;health
+obf:0810071910647,image,False,youthfulness;effectiveness,smooth and beautiful finish,False,,claude,youthfulness;effectiveness
+off:0044000004880,image,False,health;nostalgia,8g whole grain; original,False,,claude,health;nostalgia
+off:0036800340121,image,False,nostalgia;excitement,since 1945; add flavor to life,False,,claude,nostalgia;excitement
+off:0084253222167,image,False,health;naturalness,"enriched calcium vitamin D, easy to digest; non GMO rice",False,,claude,health;naturalness
+off:4099100301991,image,False,purity;naturalness;indulgence,no artificial flavors no HFCS no rBST; real strawberries creamy,False,,claude,purity;naturalness;indulgence
+obf:0850056288972,image,False,naturalness;purity,California naturals; clean frizz-free,False,,claude,naturalness;purity
+off:0851724008960,image,False,health;indulgence,15g protein 1g sugar; Reese's peanut butter,False,,claude,health;indulgence
+obf:0795847829265,image,False,health;naturalness,"vitamin C; made in Oregon, sun",False,,claude,health;naturalness
+off:0850064930023,image,False,health;indulgence,no refined sugar 15g protein whole grains; double chocolate,False,,claude,health;indulgence
+off:00987400,image,False,indulgence,smooth maple creme filling,False,,claude,indulgence
+obf:4005800151514,image,False,masculinity;comfort;purity;effectiveness,men; sensitive; 0% alcohol; instant protection 5 signs of irritation,False,,claude,masculinity;comfort;purity;effectiveness
+off:0850067740858,image,False,health;naturalness,30g protein zero sugar; natural flavors,False,,claude,health;naturalness
+obf:0041220706495,image,False,naturalness;purity,"honey shea butter, botanical; no parabens silicones phthalates",False,,claude,naturalness;purity
+off:0850041914718,image,False,health;indulgence;strength,loaded premium whey protein; chocolate cookie blast,False,,claude,health;indulgence;strength
+off:4099100066692,image,False,indulgence;excitement,"wavy, dip it",False,,claude,indulgence;excitement
+obf:0198168184868,image,True,,unreadable,False,,none,
+obf:0843585155532,image,False,naturalness;effectiveness,"botanical illustration; grow more, glossy locks",False,,claude,naturalness;effectiveness
+off:0078742095141,image,False,health;purity;indulgence,8g whole grain; no HFCS no artificial; cinnamon,False,,claude,health;purity;indulgence
+off:1901007829993,image,False,nostalgia;sophistication,din 1890; ciocolata fina 80% cacao,False,,claude,nostalgia;sophistication
+obf:0878639014527,image,False,excitement;masculinity,Harry Potter defense against dark arts forbidden forest; every man jack,False,,claude,excitement;masculinity
+off:0749826126517,image,False,health;indulgence,21g protein 3g sugar; chocolate deluxe,False,,claude,health;indulgence
+off:09322882,image,False,health;naturalness,reduced fat; coconut imagery,False,,claude,health;naturalness
+off:0044000030483,image,False,excitement;nostalgia,perfect for entertaining; flavor originals,False,,claude,excitement;nostalgia
+obf:8699009458398,image,False,comfort;effectiveness,sensitive cool; 3x action professional,False,,claude,comfort;effectiveness
+off:0850041914220,image,False,health;indulgence;innocence,loaded protein; jet-puffed marshmallow; smiling marshmallows,False,,claude,health;indulgence;innocence
+off:9311493750015,image,False,nostalgia;sophistication,brewed to be better; traditional brewer imagery,False,,claude,nostalgia;sophistication
+obf:0062600654557,image,False,strength;excitement;naturalness;purity,"extra strength refreshing scalp, fortifié; rosemary mint; sulfate/paraben free",False,,claude,strength;excitement;naturalness;purity
+off:0688267011504,image,False,health;purity,lowfat vitamins A&D; no artificial colors or flavors,False,,claude,health;purity
+off:0060383056469,image,False,health;nostalgia,16g protein; classical column imagery,False,,claude,health;nostalgia
+off:0858176002799,image,False,health;naturalness;purity,15 calories electrolytes vitamins; natural flavors; no artificial dyes,False,,claude,health;naturalness;purity
+obf:0079400118028,image,False,effectiveness;intelligence,72H advanced motionsense,False,,claude,effectiveness;intelligence
+off:0070568100252,image,False,nostalgia;trust,"New Orleans famous, since 18xx",False,,claude,nostalgia;trust
+obf:0071164304112,image,False,comfort;naturalness;effectiveness,moisturizing; coconut argan oil; maintains curls,False,,claude,comfort;naturalness;effectiveness
+off:0842595113471,image,False,health;purity;naturalness,25g protein 100% whey isolate; natural flavours; chocolate lava cake,False,,claude,health;purity;naturalness
+obf:0044600008899,image,False,effectiveness,"kills 99.9% of germs, removes 100% grease & grime",False,,claude,effectiveness
+off:0850064930009,image,False,health;indulgence,no refined sugar 15g protein whole grains; maple cinnamon,False,,claude,health;indulgence
+obf:0079400352972,image,False,effectiveness;intelligence,"72h odor & wetness protection; pro-ceramide technology, advanced care",False,,claude,effectiveness;intelligence
+off:0850068585359,image,False,health;naturalness;effectiveness,collagen bio-peptides protein; grassfed; superior absorption,False,,claude,health;naturalness;effectiveness
+off:0046675013501,image,False,indulgence;health,Oreo crunch; lowfat yogurt,False,,claude,indulgence;health
+off:0041262286634,image,False,nostalgia;trust,golden original; living life wisely,False,,claude,nostalgia;trust
+obf:0666151010734,image,False,youthfulness;effectiveness;intelligence,age smart; skin resurfacing; dermalogica,False,,claude,youthfulness;effectiveness;intelligence
+off:00176279,image,True,,shelf bin label,False,,none,
+off:4099100153767,image,False,naturalness;trust,green tea leaves imagery; recyclable paper,False,,claude,naturalness;trust
+off:0795981220058,image,False,health;naturalness,lite; coconut imagery,False,,claude,health;naturalness
+off:0631656716719,image,False,strength;health;effectiveness,supports muscle building & recovery; 30g protein BCAAs; athlete,False,,claude,strength;health;effectiveness
+off:0075270001941,image,False,luxury;naturalness;nostalgia,"premium quality; mountain, cow, cultured in cup; low fat vanilla",False,,claude,luxury;naturalness;nostalgia
+off:8695077154156,image,False,naturalness;health;excitement,"vegan, gluten free, şekersiz no sugar; cyclist imagery",False,,claude,naturalness;health;excitement
+off:0850064303155,image,False,health,28g protein 150 calories 0g sugar,False,,claude,health
+off:8718989001971,image,False,indulgence;naturalness,good idea cook & relax with coconut; coconut imagery,False,,claude,indulgence;naturalness
+off:0197854378192,image,False,health;strength;excitement,50g protein max; lactose free; rockin',False,,claude,health;strength;excitement
+off:0744473470112,image,False,purity;indulgence;naturalness,dairy free; vanilla bean; so delicious coconut,False,,claude,purity;indulgence;naturalness
+obf:0035000971654,image,False,effectiveness,"removes 5 years of stains, advanced optic white",False,,claude,effectiveness
+obf:0860013794446,image,False,purity;effectiveness;naturalness,paraben free non-toxic; rich color; natural look,False,,claude,purity;effectiveness;naturalness
+off:0850017270091,image,False,naturalness;indulgence,coconut ice cream with real coconut,False,,claude,naturalness;indulgence
+off:0708163261220,image,False,naturalness;health,made with avocado oil; non-GMO; mountain imagery,False,,claude,naturalness;health
+off:0810126810281,image,False,sophistication;nostalgia;indulgence,French ice cream; est. Brooklyn 2008; vanilla bean,False,,claude,sophistication;nostalgia;indulgence
+obf:0840315303331,image,False,effectiveness;naturalness,the grow pro; passion fruit marula,False,,claude,effectiveness;naturalness
+off:2024000045098,image,False,indulgence,sour cream & onion,False,,claude,indulgence
+obf:0302994145003,image,False,health;naturalness;comfort,"SPF 40 protects, antioxidant vitamin E; 100% mineral filters; hydrating soothes",False,,claude,health;naturalness;comfort
+off:4061462059834,image,False,indulgence;nostalgia;sophistication,46% cocoa cream filling; authentic German food; imported from Germany,False,,claude,indulgence;nostalgia;sophistication
+off:0038000198410,image,False,health;nostalgia,high fiber 44%; original; wheat imagery,False,,claude,health;nostalgia
+off:0877693004772,image,False,naturalness;health;indulgence,"organic; 4g sugars; oatmeal cookie crunch, hummingbirds",False,,claude,naturalness;health;indulgence
+off:0039278620306,image,False,naturalness;health;nostalgia,American ginseng root; traditional Chinese labels,False,,claude,naturalness;health;nostalgia
+obf:7702018980932,image,False,comfort;nostalgia,sensitive; original scent,False,,claude,comfort;nostalgia
+off:0012000212048,image,False,excitement;naturalness,"energy, caffeine naturally found in coffee fruit",False,,claude,excitement;naturalness
+obf:0018787780169,image,False,purity;naturalness;nostalgia;trust,"18-in-1 pure-castile; organic oils, fair trade; family soapmakers since 1858",False,,claude,purity;naturalness;nostalgia;trust
+off:0078000041408,image,False,nostalgia;luxury,"est. 1905, royal crown",False,,claude,nostalgia;luxury
+off:0028400420631,image,False,indulgence;trust,limón; guaranteed fresh,False,,claude,indulgence;trust
+off:0848860048165,image,False,innocence;health;naturalness,kids characters; 4g protein calcium vitamin D; real yogurt & fruit,False,,claude,innocence;health;naturalness
+obf:8690529009855,image,False,naturalness;effectiveness,"%85 doğal zeytinyağı natural olive oil, vegan; 72h moisture, repairing",False,,claude,naturalness;effectiveness
+obf:0022200941525,image,False,effectiveness,24 hr protection,False,,claude,effectiveness
+off:0011110014207,image,False,indulgence;exclusivity;sophistication,amaretto cherry cordial; private selection; ornate,False,,claude,indulgence;exclusivity;sophistication
+obf:5056446660280,image,False,youthfulness;luxury;effectiveness,pillow talk airbrush flawless blur; CT luxury; dreamy finish,False,,claude,youthfulness;luxury;effectiveness
+off:0075669350018,image,False,indulgence,saladito plantain chips,True,purity,human,purity
+off:0613008714253,image,False,health;naturalness;nostalgia,green tea ginseng honey; nature's; pagoda imagery,False,,claude,health;naturalness;nostalgia
+off:0689544083306,image,False,health,"0% milkfat, 16g protein",False,,claude,health
+off:0810137461342,image,False,health;trust;excitement,"greens & superfoods, digestion bloating; #1 greens brand; energy",False,,claude,health;trust;excitement
+off:3042061410197,image,False,naturalness;health;nostalgia,"plantes, cherry stems green coffee; drainage elimination; le soin par les plantes vintage",False,,claude,naturalness;health;nostalgia
+off:9015810000912,image,False,indulgence;exclusivity;trust,piña colada rum-kokos; shot of the year; fairtrade,False,,claude,indulgence;exclusivity;trust
+off:0025000053818,image,False,naturalness,made with real lemons,False,,claude,naturalness
+off:0036800487017,image,False,health;purity;nostalgia,"protein granola, whole grain oats; no artificial colors flavors preservatives; since 1945",False,,claude,health;purity;nostalgia
+obf:3253581373422,image,False,naturalness;sophistication,verveine agrumes leaf; L'Occitane en Provence; cooling fraîcheur,False,,claude,naturalness;sophistication
+obf:4061458223829,image,False,trust;purity;naturalness;effectiveness,Öko-Test sehr gut; pure basic; 0% aluminium; 24h protects,False,,claude,trust;purity;naturalness;effectiveness
+obf:0850010792163,image,False,effectiveness;health,niacinamide 3% plus hyaluronic acid vitamin C,False,,claude,effectiveness;health
+off:0850055470224,image,False,naturalness;sophistication,date-sweetened 72% cacao; editorial serif type,False,,claude,naturalness;sophistication
+off:5055534348987,image,False,health;indulgence,whey isolate; salted caramel,False,,claude,health;indulgence
+off:0070470218052,image,False,health;naturalness,"15g protein, calcium; natural flavor",False,,claude,health;naturalness
+obf:0850010322216,image,False,naturalness;comfort,supernatural all body deodorant; fragrance free,False,,claude,naturalness;comfort
+off:4099100010473,image,False,naturalness;health,"naturally flavored, no artificial sweeteners; unsweetened",False,,claude,naturalness;health
+off:0729955561328,image,False,naturalness;tranquility;health,all natural; manzanilla miel chamomile; aids digestion,False,,claude,naturalness;tranquility;health
+off:4099100150865,image,False,health;nostalgia;indulgence,nonfat 0% milkfat 120 cal; established 1979; black cherry on the bottom,False,,claude,health;nostalgia;indulgence
+off:0850009682819,image,False,health;indulgence,keto 4g net carbs 12g protein; triple chocklad,False,,claude,health;indulgence
+off:0835143011800,image,False,naturalness;purity;health,organic; only the purest tea; 80 calories,False,,claude,naturalness;purity;health
+off:5034660519683,image,False,indulgence;nostalgia,peppermint cream; heritage Fry's script,False,,claude,indulgence;nostalgia
+off:0829515326319,image,False,health;excitement;indulgence,"garden veggie, light hunger; flavor burst new; nacho cheese",False,,claude,health;excitement;indulgence
+off:0071146012073,image,False,health;naturalness,"crispy baked veggie snacks, protein; avocado oil, lightly salted",False,,claude,health;naturalness
+off:0860011417644,image,False,naturalness;health;nostalgia,"grass-fed beef tallow, non-GMO, gluten free, seed oil safe; retro mascot",False,,claude,naturalness;health;nostalgia
+off:0744473000135,image,False,naturalness;indulgence,organic coconut dairy free mindful ingredients; next-level taste,False,,claude,naturalness;indulgence
+obf:0075371781339,image,False,comfort;indulgence;femininity,moisturizing protect hydrate; vanilla coco colada; floral script,False,,claude,comfort;indulgence;femininity
+off:0044000033323,image,False,health;indulgence,breakfast biscuits; chocolate,False,,claude,health;indulgence
+off:0012000064500,image,False,naturalness,"real lemon, natural flavors",False,,claude,naturalness
+off:5449000014528,image,False,excitement;indulgence,cola küsst orange playful,False,,claude,excitement;indulgence
+obf:0303162004269,image,False,naturalness;comfort;effectiveness,"mineral, vegan, free from parabens, reef; sensitive for everyone; SPF 50",False,,claude,naturalness;comfort;effectiveness
+off:0854611008302,image,False,naturalness;indulgence;exclusivity,real durian pulp; king of fruits custard-like,False,,claude,naturalness;indulgence;exclusivity
+off:0860005957408,image,False,excitement;health;naturalness,dopamine drink be up be on; mucuna adaptogen supplement; no artificial preservatives,False,,claude,excitement;health;naturalness
+off:0850049150965,image,False,excitement;health;naturalness,energy drink; 0 sugar; naturally flavored,False,,claude,excitement;health;naturalness
+off:8026861046782,image,False,exclusivity;sophistication;naturalness;nostalgia,100% criollo rare fine and suave; without additives and aromas; vintage figure,False,,claude,exclusivity;sophistication;naturalness;nostalgia
+off:0799632669661,image,False,health;naturalness;purity;indulgence,slenderizer flavor your diet; real simple healthy ingredients non-GMO; fruity pebbles,False,,claude,health;naturalness;purity;indulgence
+obf:2000000151855,image,False,innocence;naturalness;trust;effectiveness,"baby face; organic cocoa butter aloe, mineral; NSF leaping bunny; SPF 40 water resistant",False,,claude,innocence;naturalness;trust;effectiveness
+obf:8804815514712,image,False,innocence;excitement,Paw Patrol character 3-in-1 kids,False,,claude,innocence;excitement
+obf:3610340675430,image,False,naturalness;effectiveness;comfort,grape water grapeseed oil; regenerative; hydrating,False,,claude,naturalness;effectiveness;comfort
+off:4061459322804,image,False,excitement;indulgence,zesty flavor hint of lime,False,,claude,excitement;indulgence
+obf:38154218,image,False,effectiveness;naturalness,miracle curls for type 3A-4A; coconut,False,,claude,effectiveness;naturalness
+off:0850029843313,image,False,excitement;health,energy; 0 calories 0 sugar,False,,claude,excitement;health
+off:0842595137507,image,False,excitement;health;naturalness,sparkling energy; prebiotic; fruit imagery,False,,claude,excitement;health;naturalness
+off:0078742046129,image,False,health,"light, 12g protein, 0% fat",False,,claude,health
+off:4260456731408,image,False,excitement;indulgence;health,"G steht für Gönnen, viva fundarina skull; zero",False,,claude,excitement;indulgence;health
+off:7002497812886,image,False,health;masculinity;effectiveness,24g protein L-glutamine muscle; shirtless man,False,,claude,health;masculinity;effectiveness
+off:4058172487255,image,False,naturalness;nostalgia,Bio aus biologischer Landwirtschaft 100% arabica; Klassik,False,,claude,naturalness;nostalgia
+off:0049606115206,image,False,nostalgia;sophistication,traditional jasmine tea Chinese calligraphy; individually sealed,False,,claude,nostalgia;sophistication
+off:0036800005198,image,False,indulgence;naturalness,"vanilla bean simply perfect, real vanilla beans",False,,claude,indulgence;naturalness
+off:0012742784780,image,False,naturalness;health,peppermint leaf herbal; caffeine free,False,,claude,naturalness;health
+obf:2000000151844,image,False,effectiveness;sophistication,all bright C serum vitamin C; minimalist bilingual,False,,claude,effectiveness;sophistication
+off:0850024069206,image,False,naturalness;health;nostalgia;trust,"from farm to table, honey almonds; whole grain; made in USA premium quality, non-GMO",False,,claude,naturalness;health;nostalgia;trust
+obf:0030772039519,image,False,effectiveness;purity;health,"classic clean; dandruff protection, vitamin E",False,,claude,effectiveness;purity;health
+obf:4088600192079,image,False,effectiveness;purity;health,fresh & clean menthol beads; intensive oral hygiene,False,,claude,effectiveness;purity;health
+off:4806534390565,image,False,indulgence,chocolate stick wrapper; little legible,False,,claude,indulgence
+off:0888849001224,image,False,health;indulgence;nostalgia,21g protein 1g sugar; s'mores,False,,claude,health;indulgence;nostalgia
+off:5900956000688,image,False,naturalness;nostalgia,100% natury prosto z lasu; od 1949 folk pattern,False,,claude,naturalness;nostalgia
+obf:0041554101287,image,False,youthfulness;effectiveness;femininity,plump & glow lifter foundation; beauty display,False,,claude,youthfulness;effectiveness;femininity
+obf:0850075780679,image,False,effectiveness;naturalness;sophistication,whitening high-cleaning; nano-hydroxyapatite fluoride free; minimalist,False,,claude,effectiveness;naturalness;sophistication
+obf:8710847935961,image,False,naturalness;trust;comfort,"clean oceans edition, 100% ocean-bound plastic, algae eucalyptus, sulfate free; donating $250,000; marine moisture",False,,claude,naturalness;trust;comfort
+obf:5054563199539,image,False,effectiveness,Aquafresh triple stripe XXL; little legible,False,,claude,effectiveness
+off:07812305,image,False,nostalgia;luxury,since 1904 crown crest; tonic water,False,,claude,nostalgia;luxury
+off:0072714002403,image,False,indulgence;naturalness;sophistication,craft beer battered fries; made with real potatoes; air fryer friendly,False,,claude,indulgence;naturalness;sophistication
+off:8850389100769,image,False,indulgence;excitement;naturalness,mango juice drink with nata de coco; playful cartoon; fruit,False,,claude,indulgence;excitement;naturalness
+off:0810063343040,image,False,excitement;naturalness;trust;masculinity,death wish skull bold; organic sustainably sourced; fair trade certified; dark roast,False,,claude,excitement;naturalness;trust;masculinity
+off:0016000222052,image,False,innocence;indulgence;excitement;health,cartoon leprechaun kids; chocolatey marshmallows; magical stars; 14g whole grain 12 vitamins,False,,claude,innocence;indulgence;excitement;health
+off:0196633831446,image,False,excitement;health;naturalness;trust,sparkling energy 200mg caffeine; 7 essential vitamins zero sugar; naturally flavored; Kirkland Signature,False,,claude,excitement;health;naturalness;trust
+off:0810076290799,image,False,excitement;health;effectiveness;masculinity,real energy zero crash; sugar free supports memory; increased focus; Jocko,False,,claude,excitement;health;effectiveness;masculinity
+obf:0011111012028,image,False,innocence;comfort;tranquility;naturalness,"baby; sensitive skin care, calming moisture night time; skin-natural nutrients no parabens dyes",False,,claude,innocence;comfort;tranquility;naturalness
+off:0810093784653,image,False,health;indulgence;purity;naturalness,20g protein digestive enzymes; pumpkin pie best tasting; lean simple eats; no artificial,False,,claude,health;indulgence;purity;naturalness
+off:0018200264986,image,False,excitement;masculinity,"energy, paradise punch; aggressive geometric",False,,claude,excitement;masculinity
+off:0075243201323,image,False,nostalgia;indulgence;naturalness;trust,est 1923 creamery milk truck; premium mint chocolate chip; fresh cream from our dairy all natural; no artificial growth hormones,False,,claude,nostalgia;indulgence;naturalness;trust
+off:0858135003911,image,False,naturalness;trust;indulgence;purity,non-GMO gluten free vegan; fair trade; dark chocolate coconut almonds; simple ingredients,False,,claude,naturalness;trust;indulgence;purity
+off:0874659001370,image,False,health;naturalness;purity;trust,28g protein 1g sugar; 100% grass-fed farm to shaker; transparent labs,False,,claude,health;naturalness;purity;trust
+obf:0684742612488,image,False,indulgence;naturalness;comfort,gourmand toffee-scented; date syrup vegan; softening for the whole family,False,,claude,indulgence;naturalness;comfort
+off:0012000250576,image,False,health;naturalness;nostalgia,prebiotic 5g sugar no artificial sweeteners; naturally flavored; Pepsi heritage,False,,claude,health;naturalness;nostalgia
+obf:0047400664685,image,False,effectiveness;masculinity;comfort,ultimate protection 72hr; Gillette cool wave; non-irritant,False,,claude,effectiveness;masculinity;comfort
+off:8001120970855,image,False,health;naturalness;trust,yogurt magro 0% grassi; cherry pieces; con latte 100% italiano,False,,claude,health;naturalness;trust
+off:0812575005119,image,False,excitement;health;effectiveness,200mg caffeine energy MAX 18+; sugar zero calories dietary supplement; sour cherry,False,,claude,excitement;health;effectiveness
+off:0847644005066,image,False,health;purity;effectiveness,15g protein 7g fiber whole grains; ready clean; clean powerful nutrition active lifestyle,False,,claude,health;purity;effectiveness
+off:15360542,image,False,excitement;health,diet Mtn Dew low calorie; bold slash logo,False,,claude,excitement;health
+off:0013130060257,image,False,nostalgia;health;comfort,since 1893 original; vitamin D calcium iron; hot cereal bowl,False,,claude,nostalgia;health;comfort
+off:0860000623308,image,False,health;naturalness,electrolyte drink mix; berry pomegranate fruit,False,,claude,health;naturalness
+off:0072323003341,image,False,nostalgia;indulgence;luxury,since 1870 crest; vanilla nut 100% arabica,False,,claude,nostalgia;indulgence;luxury
+off:0850054108777,image,False,health;indulgence;naturalness,protein no added sugar; caramel peanut; vegan,False,,claude,health;indulgence;naturalness
+off:0025500304533,image,False,indulgence;nostalgia,bold intense smooth finish black silk; proudly roasted in New Orleans,False,,claude,indulgence;nostalgia
+off:0078742144719,image,False,indulgence;nostalgia;luxury,sweet & creamy; retro soda badge; premium quality,False,,claude,indulgence;nostalgia;luxury
+obf:8001090967558,image,False,effectiveness;purity;naturalness,deep clean severe oily scalp; 0% silicone parabens; citrus,False,,claude,effectiveness;purity;naturalness
+off:0848860040633,image,False,innocence;health;naturalness,kids cartoon pouches; calcium vitamin D low fat; strawberry naturally flavored,False,,claude,innocence;health;naturalness
+obf:0808144295005,image,False,effectiveness;youthfulness;sophistication,firming icy-cold cleanser; bilingual minimalist,False,,claude,effectiveness;youthfulness;sophistication
+obf:0041520088970,image,False,innocence;health;effectiveness;naturalness,children's; protects against cavities; dye free Nature's Promise,False,,claude,innocence;health;effectiveness;naturalness
+off:5711018037968,image,False,nostalgia;health,siden 1883; nul sukker,False,,claude,nostalgia;health
+off:0850026100020,image,False,indulgence;health;sophistication;nostalgia,almond dark; 70 cal 2g sugar; art deco Gatsby,False,,claude,indulgence;health;sophistication;nostalgia
+off:0842595136456,image,False,excitement;health;naturalness,sparkling energy boosts metabolism supports mood; 0g sugar prebiotics; natural energy,False,,claude,excitement;health;naturalness
+obf:6529620373836,image,False,effectiveness;femininity,super stay matte ink lip,False,,claude,effectiveness;femininity
+off:0041220349852,image,False,indulgence;sophistication;trust,85% dark smooth rich; cacao from Colombia; select ingredients,False,,claude,indulgence;sophistication;trust
+off:7702560026102,image,False,health;nostalgia,hierro calcio fósforo vitaminas; tradicional fórmula única,False,,claude,health;nostalgia
+obf:0737052263137,image,False,luxury;sophistication;femininity,D&G L'Impératrice perfume,False,,claude,luxury;sophistication;femininity
+off:0070177227500,image,False,tranquility;naturalness,camomile limeflower; flower imagery,False,,claude,tranquility;naturalness
+off:0810104462464,image,False,health;excitement;youthfulness;trust,13g protein 0g sugar; magic playful illustration fruity; NSF non-GMO,False,,claude,health;excitement;youthfulness;trust
+obf:0840317404081,image,False,masculinity;naturalness;excitement,Harry's wildlands sandalwood cypress; no sulfates parabens dyes; invigorating,False,,claude,masculinity;naturalness;excitement
+obf:0850016128515,image,False,naturalness;purity;comfort,"earth conscious green tea lemongrass, paraben free; Terra Pure; replenishing",False,,claude,naturalness;purity;comfort
+off:0077330530057,image,False,nostalgia;indulgence;luxury;naturalness,Danish butter cookies royal tin; no preservatives,False,,claude,nostalgia;indulgence;luxury;naturalness
+obf:3606000537750,image,False,trust;effectiveness;health,developed with dermatologists; removes oil ceramides niacinamide; protective barrier,False,,claude,trust;effectiveness;health
+obf:0626232711073,image,False,purity;naturalness;effectiveness;trust,clean journey; 100% vegan 97% natural origin rice protein; bold volume; EWG verified,False,,claude,purity;naturalness;effectiveness;trust
+off:0081363528066,image,False,nostalgia;indulgence,the original authentic baked New York style; bagel crisps,False,,claude,nostalgia;indulgence
+off:4061462975929,image,False,health;naturalness;nostalgia,caffeine free; naturally flavored; retro bubbly lettering,False,,claude,health;naturalness;nostalgia
+obf:0187132005209,image,False,naturalness;trust;comfort,"unrefined shea butter lavender; fair trade, beauty equality empowerment; normal to very dry hair",False,,claude,naturalness;trust;comfort
+off:4810268023323,image,False,naturalness;indulgence,blueberry tvorozhok fruit imagery,False,,claude,naturalness;indulgence
+obf:6970779600777,image,False,femininity;youthfulness,HelloKiss concealer three color set; graffiti script,False,,claude,femininity;youthfulness
+off:0713733068628,image,False,naturalness;purity;indulgence;trust,date bar made with just 5 ingredients; peanut butter chocolate chip; non-GMO,False,,claude,naturalness;purity;indulgence;trust
+off:0020735096420,image,False,health;naturalness;nostalgia,diet zero calories; ginseng & honey green tea; Turkey Hill dairy heritage badge,False,,claude,health;naturalness;nostalgia
+obf:0410111572585,image,False,masculinity;naturalness;comfort;excitement,men's natural moisturizing; Dr. Squatch character; wild watermelon,False,,claude,masculinity;naturalness;comfort;excitement
+off:0609231001017,image,False,nostalgia;trust;sophistication,"since 1940s badge, made in Vermont; cafe classic Italian",False,,claude,nostalgia;trust;sophistication
+off:0810093782208,image,False,excitement;health;purity;effectiveness,energy + focus; zero sugar; clean simple eats clean energy; enhanced metabolism,False,,claude,excitement;health;purity;effectiveness
+off:04963406,image,False,nostalgia;indulgence,original taste; delicious & refreshing,False,,claude,nostalgia;indulgence
+off:04154891,image,False,naturalness;health;trust,all natural unsweetened soy free lactose free; 30 calories; American Heart Association certified,False,,claude,naturalness;health;trust
+off:0854050008963,image,False,health;indulgence;nostalgia;effectiveness,25g protein MCTs; Moon Pie chocolate; loaded protein,False,,claude,health;indulgence;nostalgia;effectiveness
+off:0842595131291,image,False,excitement;effectiveness;health;nostalgia,performance energy sport fitness; zero sugar; Popsicle Hawaiian pineapple,False,,claude,excitement;effectiveness;health;nostalgia
+obf:0850067269922,image,False,effectiveness;naturalness;femininity,48 hour freshness total odor removal; magnesium aluminum-free; rose sandalwood,False,,claude,effectiveness;naturalness;femininity
+off:0070640025893,image,False,indulgence,Nutella ice cream swirl spoon,False,,claude,indulgence
+off:4000508046506,image,False,luxury;sophistication;comfort,Krönung crown; decaff; magic aromas,False,,claude,luxury;sophistication;comfort
+off:0085239169575,image,False,naturalness;indulgence,"plant based oatmilk non-dairy, no artificial flavors; sweet & creamy",False,,claude,naturalness;indulgence
+off:7730116111125,image,False,nostalgia;naturalness;indulgence,traditional honey jar wheat crest; miel; mini honey cookies,False,,claude,nostalgia;naturalness;indulgence
+obf:3600522263685,image,False,effectiveness;luxury;naturalness,miracle hair serum up to 6x shine; extraordinary oil L'Oréal Paris; marula camellia oils,False,,claude,effectiveness;luxury;naturalness
+obf:0012044041086,image,False,masculinity;naturalness;purity;comfort,Old Spice Timber forest; zero aluminum parabens compromise; skin conditioners smooth-glide,False,,claude,masculinity;naturalness;purity;comfort
+off:0044000082833,image,False,indulgence;naturalness;nostalgia,peanut butter sandwich cookies; made with real peanut butter; Nabisco classic,False,,claude,indulgence;naturalness;nostalgia
+off:0011110005526,image,False,health;excitement,zero calorie; Cola OH! oh-m-g playful,False,,claude,health;excitement
+off:0881334017281,image,False,indulgence,mint chip ice cream flavored coffee,False,,claude,indulgence
+obf:0022796916112,image,False,naturalness;effectiveness;exclusivity;sensuality,argan oil of Morocco; renewing restored strength; unique precious blend; seductive silky perfection,False,,claude,naturalness;effectiveness;exclusivity;sensuality
+off:0028400794732,image,False,indulgence;naturalness;excitement,bold flavor you love cool ranch; simply NKD no dyes or artificial flavors,False,,claude,indulgence;naturalness;excitement
+obf:8904296908885,image,False,effectiveness;masculinity;naturalness,hyper cleanse 3-in-1; dark stencil type; charcoal & aloe extract,False,,claude,effectiveness;masculinity;naturalness
+obf:0717226299735,image,False,effectiveness;comfort,frizz ease infinite smooth; nourishes,False,,claude,effectiveness;comfort
+off:0028400589871,image,False,excitement;indulgence,XXTRA flamin' hot crunchy,False,,claude,excitement;indulgence
+off:0078742434537,image,False,nostalgia;indulgence,classic roast; rich & smooth,False,,claude,nostalgia;indulgence
+off:0688267600142,image,False,trust;health;naturalness,"100% guaranteed, rainforest alliance; unsweetened 10 calories",False,,claude,trust;health;naturalness
+off:0044000037451,image,False,indulgence;nostalgia,peanut butter lovers' cookie classic,False,,claude,indulgence;nostalgia
+off:0611269001013,image,False,excitement;effectiveness,energy drink vitalizes body and mind; dragon fruit,False,,claude,excitement;effectiveness
+off:59628477,image,False,health;naturalness,"whey protein; naturally sweetened grass-fed, no added sugars; floral",False,,claude,health;naturalness
+off:0300054451811,image,False,health;trust;effectiveness;naturalness,multivitamin energy immunity metabolism; verified non-GMO gluten free,False,,claude,health;trust;effectiveness;naturalness
+off:0036632034755,image,False,health;trust;indulgence;intelligence,supports digestive health billions of probiotics; deliciously good; backed by science,False,,claude,health;trust;indulgence;intelligence
+obf:0852474358510,image,False,naturalness;comfort;effectiveness,coconut shea butter; moisturizing softer smoother; deep cleansing,False,,claude,naturalness;comfort;effectiveness
+obf:8017331053386,image,False,naturalness;effectiveness;sophistication,100% natural activated charcoal; whitening non-abrasive; black minimal,False,,claude,naturalness;effectiveness;sophistication
+obf:0037000800910,image,False,naturalness;comfort;effectiveness;femininity,aluminum free coconut; gentle on skin; 48hr odor protection; Secret,False,,claude,naturalness;comfort;effectiveness;femininity
+off:0193908008459,image,False,health;naturalness;purity;excitement,protein energy bites; peanut butter egg white date apple; No B.S.,False,,claude,health;naturalness;purity;excitement
+off:0046567006178,image,True,,"instant coffee, cup and beans only",False,,none,
+off:0810003460578,image,False,health;indulgence;trust;naturalness,no sugar added; hazelnut milk chocolate; fair trade; stevia,False,,claude,health;indulgence;trust;naturalness
+off:0041415050884,image,True,,"sweetened brewed iced tea, deli label only",False,,none,
+off:0749826000398,image,False,health;indulgence;excitement;purity,20g protein 1g sugar gluten free; brownie; galactic; pure protein,False,,claude,health;indulgence;excitement;purity
+off:0860007286995,image,False,health;naturalness;strength,isolate protein; grass-fed whey; bold athletic type,False,,claude,health;naturalness;strength
+off:0889392001747,image,False,excitement;health;effectiveness,essential energy live fit; zero sugar; accelerates metabolism burns body fat,False,,claude,excitement;health;effectiveness
+off:0076314611201,image,False,indulgence;naturalness;comfort;nostalgia,milk chocolate hot cocoa; no artificial sweeteners preservatives colors; mug ornament,False,,claude,indulgence;naturalness;comfort;nostalgia
+off:0070177897208,image,False,nostalgia;luxury;trust;tranquility,Twinings of London crest royal warrant; teapot steam calm,False,,claude,nostalgia;luxury;trust;tranquility
+off:0858176002805,image,False,health;naturalness;effectiveness,electrolytes antioxidants vitamins coconut water; natural flavors no artificial dyes; sports drink,False,,claude,health;naturalness;effectiveness
+off:0853169002008,image,False,indulgence;naturalness,salty caramel hand script; gluten free,False,,claude,indulgence;naturalness
+off:0677210092127,image,False,health;naturalness;indulgence;sophistication,keto 4g net carbs 3g sugars; quinoa seeds pecans almonds; dark chocolate clusters; gourmet,False,,claude,health;naturalness;indulgence;sophistication
+obf:400246592473000799,image,False,naturalness;comfort;tranquility,hemp castor oil; gently moisturizing soft beautiful; peace love hemp,False,,claude,naturalness;comfort;tranquility
+obf:7602005480745,image,False,effectiveness;trust;innocence;naturalness,pore cleaner sebum control balances pH; dermatologically tested; cute illustrations; herbal,False,,claude,effectiveness;trust;innocence;naturalness
+off:8850370420333,image,False,nostalgia;naturalness;femininity,since 1945 ornate crest; rose tea; floral,False,,claude,nostalgia;naturalness;femininity
+off:0733411000092,image,False,sophistication;trust;luxury,Italian whole bean bilingual; packaged for freshness; illy,False,,claude,sophistication;trust;luxury
+off:0813636021918,image,False,health;naturalness;nostalgia,"8g protein; dairy free gluten free oat; original, folk flower ornament",False,,claude,health;naturalness;nostalgia
+off:0850017468177,image,False,health;naturalness;indulgence;excitement,keto 0g sugar 11g protein 9g fiber; vegan 100% plant-based gluten free; cinnamon toast; crunch,False,,claude,health;naturalness;indulgence;excitement
+off:0859686004006,image,False,indulgence;trust;naturalness,dark chocolate almond sea salt; fair trade; non-GMO,False,,claude,indulgence;trust;naturalness
+off:00007095,image,False,excitement;health;effectiveness,spark energy; vitamin amino acid supplement; pink lemonade,False,,claude,excitement;health;effectiveness
+off:0036632039057,image,False,health;naturalness;indulgence,"2g sugar 12g protein; no artificial sweeteners; black cherry, too good",False,,claude,health;naturalness;indulgence
+off:0054881020381,image,False,tranquility;naturalness;nostalgia;luxury,sleep; 100% natural ingredients flowers; London crest heritage,True,indulgence;tranquility,human,indulgence;tranquility
+off:07844401,image,False,naturalness;health;nostalgia;luxury,made with splash of real juice; zero sugar caffeine free; since 1904; crown,False,,claude,naturalness;health;nostalgia;luxury
+off:0070253283253,image,False,health,50% less sodium; 25 calories; stuffed Spanish olives (miscategorised),False,,claude,health
+off:0687910008038,image,False,health;excitement;innocence,protein soda 0 sugar; joyburst; cotton candy clouds,False,,claude,health;excitement;innocence
+off:0018627116882,image,False,health;naturalness,fiber + prebiotics gut activated cultures; whole grain whole blueberries,False,,claude,health;naturalness
+off:4061463933362,image,False,nostalgia;comfort,family sized iced black tea; tea co heritage crest,False,,claude,nostalgia;comfort
+obf:0371782005454,image,False,masculinity;naturalness;trust,Duke Cannon supply co; alpine air cedarwood mountains; proceeds benefit U.S. veterans,False,,claude,masculinity;naturalness;trust
+obf:0381371196654,image,False,innocence;purity;comfort;trust,baby head-to-toe; no parabens phthalates sulfates dyes; gently cleanses hypoallergenic; Johnson's,False,,claude,innocence;purity;comfort;trust
+off:0011110491794,image,False,excitement,sip boldly script; dr. k,False,,claude,excitement
+off:7622300754136,image,False,indulgence,Dairy Milk with Oreo pieces,False,,claude,indulgence
+off:0860011850670,image,False,innocence;health;indulgence;naturalness,for kids; 10g plant protein 3g sugar; birthday cake sprinkles; non-GMO vegan gluten free,False,,claude,innocence;health;indulgence;naturalness
+off:0004044350430,image,False,naturalness;health,organic nutrient-dense non-GMO superfoods,False,,claude,naturalness;health
+off:0850049776301,image,False,naturalness;health;indulgence,multigrain seeds avocado oil sea salt; food should taste good,False,,claude,naturalness;health;indulgence
+off:0049000024708,image,False,naturalness;health,100% natural flavors; no caffeine,False,,claude,naturalness;health
+obf:0863765000087,image,False,masculinity;naturalness;purity;nostalgia,"men's natural shampoo; oat protein jojoba honey, sulfate & paraben free; vintage pipe character",False,,claude,masculinity;naturalness;purity;nostalgia
+off:0852750003059,image,False,naturalness;nostalgia;luxury,made with real blueberries real fruit; Texas map local Brownsboro; premium tea,False,,claude,naturalness;nostalgia;luxury
+off:0874659000595,image,False,health;effectiveness;naturalness;trust,hydrate electrolyte formula minerals; naturally sweetened coconut water; transparent labs,False,,claude,health;effectiveness;naturalness;trust
+off:4099100141887,image,False,indulgence;sophistication,smooth & creamy European chocolate; roasted whole hazelnuts,True,indulgence,human,indulgence
+off:0033844002039,image,False,naturalness;nostalgia,ground coriander seeds; heritage spice label (miscategorised),False,,claude,naturalness;nostalgia
+obf:0626232111071,image,False,naturalness;effectiveness;trust,super leaves natural origin quinoa jojoba; moisture rich restores; dermatologically tested,False,,claude,naturalness;effectiveness;trust
+off:0704817523492,image,False,health;effectiveness;indulgence;naturalness,15g protein 4g sugar protein and energy; double chocolate; 100% real chocolate no preservatives,False,,claude,health;effectiveness;indulgence;naturalness
+obf:0764505190351,image,False,comfort;tranquility;exclusivity,deeply hydrates softens; water lily bath aquatics; Disney Resorts,False,,claude,comfort;tranquility;exclusivity
+off:0084114902078,image,False,indulgence;excitement;naturalness,salt & fresh ground pepper; bolder crunch krinkle cut; great taste naturally,False,,claude,indulgence;excitement;naturalness
+off:0850036699446,image,False,naturalness;health;indulgence,avocado oil sweet potato non-GMO vegan; kettle cooked sea salt,False,,claude,naturalness;health;indulgence
+obf:0086449080001,image,False,naturalness;purity;tranquility,no aluminum essential oils natural ingredients; Crystal; lavender rosemary,False,,claude,naturalness;purity;tranquility
+off:05233919,image,False,naturalness;nostalgia,fennel seed botanical engraving; McCormick heritage label (miscategorised),False,,claude,naturalness;nostalgia

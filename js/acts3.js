@@ -1,0 +1,175 @@
+(function(){
+const {M,V,QS,$,pct,show,hide,toHex,toLab,dE,fam,ink,tile,sw,ALL,BYID,CODED,BASEQ,packTip}=K;
+function clusterPal(packs,thr,brandWeighted){
+ const cols=[];const bc=d3.rollup(packs,v=>v.length,p=>p.bn);
+ for(const p of packs){const t=d3.sum(p.pal,c=>c[4])||1,w=brandWeighted?1/bc.get(p.bn):1;for(const c of p.pal)cols.push({lab:[c[1],c[2],c[3]],w:c[4]/t*w,p});}
+ cols.sort((a,b)=>b.w-a.w);const cl=[];
+ for(const c of cols){let k=cl.find(k=>dE(k.lab,c.lab)<thr);if(!k){k={lab:c.lab.slice(),w:0,ps:new Set(),bs:new Set()};cl.push(k);}const t=k.w+c.w;k.lab=k.lab.map((v,i)=>(v*k.w+c.lab[i]*c.w)/t);k.w=t;k.ps.add(c.p);k.bs.add(c.p.bn);}
+ const W=d3.sum(cl,k=>k.w)||1;cl.forEach(k=>{k.share=k.w/W;k.hex=toHex(...k.lab);});return cl.sort((a,b)=>b.w-a.w);}
+const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){const k=key(p);if(!s.has(k)){s.add(k);o.push(p);if(o.length>=n)break;}}return o;};
+
+/* ---------- VI. lookbook ---------- */
+(function(){
+ const qs=QS.filter(q=>V.life[q].n>=30).sort((a,b)=>V.life[b].n-V.life[a].n);let sel=["tranquility"];
+ function words(){$("#look-words").innerHTML=qs.map(q=>`<button class="pill${sel.includes(q)?" on":""}" data-q="${q}">${q}<small>${V.life[q].n}</small></button>`).join("");
+  document.querySelectorAll("#look-words button").forEach(b=>b.onclick=()=>{const q=b.dataset.q;if(sel.includes(q)){if(sel.length>1)sel=sel.filter(x=>x!==q);}else{sel=sel.length>=2?[sel[1],q]:sel.concat(q);}words();draw();});
+  $("#look-mode").textContent=sel.length>1?"Comparing two lifestyles. Click a selected word to remove it.":"Click another word to compare two lifestyles side by side.";}
+ function board(q,el){
+  const L=V.life[q],rows=L.rows;const b=el.append("div").attr("class","board");
+  b.append("h3").text(q);b.append("div").attr("class","n").text(`${L.n} packs claim it`);
+  const pal=rows.slice().sort((a,b)=>b.a-a.a).slice(0,16),tot=d3.sum(pal,r=>r.a);
+  b.append("div").attr("class","chips").html(pal.map(r=>`<div style="flex:${r.a/tot};background:${r.hex}" data-k="${r.k}"><span style="color:${ink(r.hex)}">${r.a>=0.045?r.hex:""}</span></div>`).join(""));
+  b.selectAll(".chips div").on("mousemove",function(e){const r=rows.find(x=>x.k===+this.dataset.k);show(e,`${sw(r.hex)}<b class="mono">${r.hex}</b><br>${pct(r.a)} of the area of these packs<br><span class="m">${pct(r.b)} for packs that do not claim ${q}</span>`);}).on("mouseleave",hide);
+  const up=rows.filter(r=>r.a>=0.01).sort((a,b)=>b.ratio-a.ratio).slice(0,5),dn=rows.filter(r=>r.b>=0.015).sort((a,b)=>a.ratio-b.ratio).slice(0,4);
+  b.append("h4").text("Used more than by other packs");
+  b.append("div").attr("class","sig").html(up.map(r=>`<div class="${r.up?"hold":""}"><i style="background:${r.hex}"></i><span>${r.ratio.toFixed(1)}×<br><span style="color:var(--mute)">${r.ratioE.toFixed(1)}× by aisle</span></span></div>`).join(""));
+  b.append("h4").text("Used less than by other packs");
+  b.append("div").attr("class","sig").html(dn.map(r=>`<div class="${r.dn?"hold":""}"><i style="background:${r.hex}"></i><span>${r.ratio.toFixed(2)}×</span></div>`).join(""));
+  b.append("p").attr("class","note").style("margin","10px 0 0").text("A ring marks a difference that holds when brands are resampled. The figure under each excess compares the shade with what the packs' aisles alone would predict.");
+  b.append("h4").text("The basket");
+  const ps=d3.shuffle(CODED.filter(p=>p.cl.includes(q)&&p.om));const items=oneEach(ps,8,p=>p.c);
+  const cart=b.append("div").attr("class","cart");for(const p of items){const it=cart.append("div").attr("class","it");const t=it.append("div").attr("class","tile");tile(t.node(),p);it.append("div").text(p.c);t.on("mousemove",e=>packTip(e,p)).on("mouseleave",hide);}
+  const lc=new Map();const cp=CODED.filter(p=>p.cl.includes(q));for(const p of cp)for(const l of new Set(p.lab))lc.set(l,(lc.get(l)||0)+1);
+  const top=[...lc].sort((a,b)=>b[1]-a[1]).slice(0,5);
+  if(top.length){b.append("h4").text("Printed most often on these packs");b.append("p").style("font-size","13.5px").style("color","var(--ink2)").style("margin","0").text(top.map(([l,n])=>`${l} (${pct(n/cp.length)})`).join(", "));}
+ }
+ function draw(){const el=d3.select("#look-boards").html("").classed("two",sel.length>1);sel.forEach(q=>board(q,el));
+  if(sel.length>1){const s=V.sim.find(o=>(o.a===sel[0]&&o.b===sel[1])||(o.a===sel[1]&&o.b===sel[0]));
+   if(s)d3.select("#look-boards").append("p").attr("class","note").style("grid-column","1 / -1").text(s.ratio<1?`These two palettes are a little closer to each other than two random groups of packs of the same sizes would be (${s.ratio.toFixed(2)} times the typical difference), partly because many packs make both claims.`:`These two palettes are further apart than two random groups of packs of the same sizes would be, by a factor of ${s.ratio.toFixed(2)}.`);}}
+ words();draw();
+})();
+
+/* ---------- VII. seasons ---------- */
+(function(){
+ const INFO=[
+  {name:"The Clean Slate",d:"Light, quiet and sparing, with about three colors per pack. Face care, lotion, yogurt and body wash are its natural habitat.",c:"Claims naturalness on 66% of packs, about 18% more often than its aisles predict. This is the only leaning among the four groups that survives a correction for multiple tests."},
+  {name:"The Warm Optimist",d:"Warm and saturated, the most intensely colored group. Teas, herbal teas, sodas and protein bars.",c:"Leans toward nostalgia, claimed about 27% more often than its aisles predict, although the difference could be chance."},
+  {name:"The Dark Horse",d:"Dark and muted, with restrained accents. Protein powders, chocolates and coffees.",c:"Leans toward strength and sophistication, each claimed 35% to 40% more often than its aisles predict, and away from trust, claimed about 30% less often, although none of these differences survives the correction."},
+  {name:"The Maximalist",d:"Busy and high in contrast, with about seven colors per pack, and the largest group. Chips, supplements, cereals and teas.",c:"Claims trust about 13% more often than its aisles predict, a difference that could be chance."}];
+ const S=V.seasons;let cur=0;const members=k=>ALL.filter(p=>p.season===k);
+ const pals=S.map(s=>clusterPal(members(s.k),0.08,true).slice(0,8));
+ $("#s-tabs").innerHTML=S.map((s,i)=>`<button data-k="${i}" class="${i===cur?"on":""}"><b>${INFO[i].name}</b><div class="strip">${pals[i].map(k=>`<i style="flex:${k.share};background:${k.hex}"></i>`).join("")}</div><span>${s.n} packs · ${pct(s.n/1410)}</span></button>`).join("");
+ const W=760,H=520,x=d3.scaleLinear().domain([0,0.14]).range([40,W-14]).clamp(true),y=d3.scaleLinear().domain([0.2,0.95]).range([H-30,12]).clamp(true);
+ const svg=d3.select("#s-map").append("svg").attr("viewBox",`0 0 ${W} ${H}`);
+ svg.append("text").attr("class","wall-lab").attr("x",W-14).attr("y",H-8).attr("text-anchor","end").text("more intense color →");
+ svg.append("text").attr("class","wall-lab").attr("x",40).attr("y",H-8).text("muted");svg.append("text").attr("class","wall-lab").attr("x",44).attr("y",22).text("↑ lighter");
+ const pts=svg.append("g").selectAll("rect").data(ALL.filter(p=>p.L!=null)).join("rect").attr("x",p=>x(p.C)-3.5).attr("y",p=>y(p.L)-3.5).attr("width",7).attr("height",7).attr("rx",1.5).attr("fill",p=>p.lead)
+  .on("mousemove",(e,p)=>packTip(e,p,`<br><span class="m">${INFO[p.season].name}</span>`)).on("mouseleave",hide).on("click",(e,p)=>{cur=p.season;draw();});
+ function draw(){
+  document.querySelectorAll("#s-tabs button").forEach(b=>b.classList.toggle("on",+b.dataset.k===cur));
+  pts.transition().duration(400).style("opacity",p=>p.season===cur?1:0.12);
+  const s=S[cur],I=INFO[cur],c=d3.select("#s-card").html("");
+  c.append("h3").text(I.name);c.append("div").attr("class","sp-n").text(`${s.n} packs, ${pct(s.n/1410)} of the shelf`);
+  c.append("div").attr("class","strip").style("display","flex").style("height","26px").style("border-radius","3px").style("overflow","hidden").style("margin","12px 0").html(pals[cur].map(k=>`<i style="flex:${k.share};background:${k.hex}"></i>`).join(""));
+  c.append("p").text(I.d);c.append("p").text(I.c);
+  const f=s.feat;c.append("p").attr("class","note").text(`Average lightness ${f.L.toFixed(2)}, color intensity ${f.C.toFixed(3)}, about ${Math.round(f.ncol)} colors covering at least 5% of the pack. Most common aisles: ${Object.keys(s.cats).slice(0,4).join(", ").toLowerCase()}.`);
+  const ex=oneEach(d3.shuffle(members(s.k).filter(p=>p.om)),8);const gr=c.append("div").attr("class","grid");
+  for(const p of ex){const t=gr.append("div").attr("class","tile");tile(t.node(),p);t.on("mousemove",e=>packTip(e,p)).on("mouseleave",hide);}
+ }
+ document.querySelectorAll("#s-tabs button").forEach(b=>b.onclick=()=>{cur=+b.dataset.k;draw();});
+ draw();
+})();
+
+/* ---------- VIII. build ---------- */
+(function(){
+ const cats=d3.rollups(ALL,v=>v.length,p=>p.c).filter(d=>d[1]>=15).map(d=>d[0]).sort();
+ let mode="design",cat="Breakfast cereals",selQ=new Set(),name="",claim="",colors=["#B4A89B","#D4CFC5","#B18D5B"],palIdx=0,anyCat="";
+ const has=(p,q)=>p.cl.includes(q);
+ function shape(c){c=c.toLowerCase();if(/soda|energy|sports/.test(c))return"can";if(/shampoo|conditioner|body wash|lotion|deodorant|mouthwash|plant based|fragrance/.test(c))return"bottle";
+  if(/toothpaste|sunscreen|lip|hair styling/.test(c))return"tube";if(/yogurt|ice cream|protein powder|supplement|face/.test(c))return"tub";if(/chips|coffee/.test(c))return"bag";if(/chocolate|protein bar/.test(c))return"bar";return"box";}
+ const BODY={box:{d:'<rect data-r="0" x="90" y="40" width="180" height="330" rx="6"/><rect data-r="1" x="90" y="BY" width="180" height="BH"/><circle data-r="2" cx="230" cy="200" r="30"/>',ty:130,w:150,by:[40,370]},
+  can:{d:'<rect data-r="0" x="105" y="60" width="150" height="300" rx="18"/><rect x="115" y="45" width="130" height="18" rx="6" fill="#bbb"/><rect data-r="1" x="105" y="BY" width="150" height="BH"/><rect data-r="2" x="105" y="300" width="150" height="10"/>',ty:150,w:124,by:[60,360]},
+  bottle:{d:'<rect data-r="2" x="155" y="30" width="50" height="40" rx="6"/><path data-r="0" d="M150 70 h60 q50 30 50 80 v200 q0 20 -20 20 h-120 q-20 0 -20 -20 v-200 q0 -50 50 -80z"/><rect data-r="1" x="100" y="BY" width="160" height="BH"/>',ty:190,w:128,by:[150,370]},
+  tube:{d:'<path data-r="0" d="M130 30 h100 l30 300 h-160z"/><rect data-r="2" x="155" y="330" width="50" height="40" rx="4"/><path data-r="1" d="M112 BY h136 l6 BH h-148z"/>',ty:140,w:100,by:[60,330]},
+  tub:{d:'<rect data-r="2" x="80" y="110" width="200" height="26" rx="6"/><path data-r="0" d="M90 136 h180 l-16 220 h-148z"/><rect data-r="1" x="98" y="BY" width="164" height="BH"/>',ty:200,w:138,by:[136,356]},
+  bag:{d:'<path data-r="0" d="M95 50 h170 l10 30 l-10 290 h-170 l-10 -290z"/><rect data-r="1" x="85" y="BY" width="190" height="BH"/><circle data-r="2" cx="250" cy="190" r="22"/>',ty:140,w:140,by:[50,370]},
+  bar:{d:'<rect data-r="0" x="40" y="150" width="280" height="120" rx="4"/><rect data-r="1" x="40" y="BY" width="280" height="BH"/><circle data-r="2" cx="285" cy="185" r="18"/>',ty:200,w:220,by:[150,270]}};
+ function draw(){
+  const sh=shape(mode==="design"?cat:(anyCat||"Breakfast cereals")),B=BODY[sh],prop=+$("#b-prop").value/100;
+  const total=B.by[1]-B.by[0],bh=Math.max(10,total*(1-prop)*0.7),byy=B.by[1]-bh-(sh==="bar"?0:total*0.08);
+  const svg=d3.select("#b-pack");svg.html('<ellipse cx="180" cy="396" rx="120" ry="9" fill="rgba(0,0,0,.45)"/>'+B.d.replace(/BY/g,byy.toFixed(1)).replace(/BH/g,bh.toFixed(1)));
+  svg.selectAll("[data-r]").attr("fill",function(){return colors[+this.dataset.r];}).style("cursor","pointer").on("click",function(){document.getElementById("b-c"+this.dataset.r).click();});
+  const lab=toLab(colors[0]),txt=lab[0]>0.62?"#141210":"#f3eee6",nm=(name||"Your brand").toUpperCase();
+  function fit(t,max,min){let f=max;t.attr("font-size",f);while(t.node().getComputedTextLength()>B.w&&f>min){f--;t.attr("font-size",f);}return t.node().getComputedTextLength()<=B.w;}
+  const ws=nm.split(" ");const t1=svg.append("text").attr("x",180).attr("y",B.ty).attr("text-anchor","middle").attr("fill",txt).attr("font-family","Iowan Old Style,Georgia,serif").attr("font-weight",700).text(nm);
+  let two=false;if(!fit(t1,34,16)&&ws.length>1){two=true;const h=Math.ceil(ws.length/2);t1.text(ws.slice(0,h).join(" ")).attr("y",B.ty-14);fit(t1,30,10);svg.append("text").attr("x",180).attr("y",B.ty+14).attr("text-anchor","middle").attr("fill",txt).attr("font-family","Iowan Old Style,Georgia,serif").attr("font-weight",700).text(ws.slice(h).join(" ")).call(t=>fit(t,+t1.attr("font-size"),10));}
+  else fit(t1,34,9);
+  const cl=(claim||[...selQ].join(" · ")||(mode==="design"?cat:"")).toUpperCase();
+  const t2=svg.append("text").attr("x",180).attr("y",B.ty+(two?38:26)).attr("text-anchor","middle").attr("fill",txt).attr("font-size",11).attr("letter-spacing","1.5").text(cl);
+  let f=11;while(t2.node().getComputedTextLength()>B.w&&f>7){f-=0.5;t2.attr("font-size",f);}
+  if(t2.node().getComputedTextLength()>B.w){let s=cl;while(s.length>3&&t2.node().getComputedTextLength()>B.w){s=s.slice(0,-2);t2.text(s+"…");}}
+  $("#b-regions").innerHTML=["Main","Band","Accent"].map((l,i)=>`<label><input type="color" id="b-c${i}" value="${colors[i]}">${l}</label>`).join("");
+  [0,1,2].forEach(i=>$("#b-c"+i).oninput=e=>{colors[i]=e.target.value.toUpperCase();draw();if(mode==="discover")side();});
+ }
+ function ctl(){
+  const C=d3.select("#b-ctl").html("");
+  if(mode==="design"){
+   C.append("label").text("Aisle");const s=C.append("select");s.html(cats.map(c=>`<option ${c===cat?"selected":""}>${c}</option>`).join(""));s.on("change",e=>{cat=e.target.value;selQ.clear();palIdx=0;ctl();});
+   const inCat=CODED.filter(p=>p.c===cat),counts=QS.map(q=>[q,inCat.filter(p=>has(p,q)).length]).filter(d=>d[1]>=5).sort((a,b)=>b[1]-a[1]);
+   C.append("label").text("Qualities to claim");const qd=C.append("div").attr("class","qs");
+   for(const[q,n]of counts)qd.append("button").attr("class","pill"+(selQ.has(q)?" on":"")).html(`${q}<small>${n}</small>`).on("click",()=>{selQ.has(q)?selQ.delete(q):selQ.add(q);palIdx=0;ctl();});
+  }else{
+   C.append("label").text("Compare with");const s=C.append("select");s.html(`<option value="">Every aisle</option>`+cats.map(c=>`<option ${c===anyCat?"selected":""}>${c}</option>`).join(""));s.on("change",e=>{anyCat=e.target.value;draw();side();});
+   C.append("p").attr("class","note").style("margin-top","12px").text("Pick the three colors under the package, or click a part of the package, and set how much of it the main color covers.");
+  }
+  C.append("label").text("Brand name");C.append("input").attr("type","text").attr("maxlength",24).attr("placeholder","Your brand").property("value",name).on("input",e=>{name=e.target.value;draw();});
+  C.append("label").text("Claim on the pack");C.append("input").attr("type","text").attr("maxlength",40).attr("placeholder","Leave blank to use your qualities").property("value",claim).on("input",e=>{claim=e.target.value;draw();});
+  side();draw();
+ }
+ function side(){
+  const S=d3.select("#b-side").html("");
+  if(mode==="design"){
+   const inCat=CODED.filter(p=>p.c===cat);let set=inCat.filter(p=>[...selQ].every(q=>has(p,q)));let note="";
+   if(selQ.size&&set.length<5){set=inCat.filter(p=>[...selQ].some(q=>has(p,q)));note=" Fewer than 5 packs make every chosen claim, so this uses packs making any of them.";}
+   const cl=clusterPal(set,0.07,true).filter(k=>k.bs.size>=2).slice(0,6);
+   S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").text("Palettes from real packs");
+   S.append("p").text(`${set.length} ${cat.toLowerCase()} packs from ${new Set(set.map(p=>p.bn)).size} brands${selQ.size?` that claim ${[...selQ].join(", ")}`:""}, each brand counted once.${note}`);
+   if(!cl.length){S.append("p").text("No palette is shared by at least two brands.");return;}
+   const opt=i=>{const d=cl[i%cl.length],r=cl.filter(k=>k!==d),s=r[0]||d,a=r.slice(1).sort((x,y)=>Math.hypot(y.lab[1],y.lab[2])-Math.hypot(x.lab[1],x.lab[2]))[0]||s;return[d,s,a];};
+   const P=S.append("div").attr("class","pals");
+   cl.forEach((k,i)=>{const[d,s,a]=opt(i);P.append("div").attr("class","pal"+(i===palIdx?" on":"")).attr("tabindex",0).html([d,d,s,a].map(x=>`<i style="flex:1;background:${x.hex}"></i>`).join("")).on("click",()=>{palIdx=i;colors=[d.hex,s.hex,a.hex];side();draw();});
+    P.append("div").attr("class","pl").text(`${d.hex} leads · ${pct(d.share)} of the area · ${d.bs.size} brands`);});
+   const[d0]=opt(palIdx);if(!S.attr("data-set")){colors=opt(palIdx).map(x=>x.hex);}
+   S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").style("margin-top","14px").text("Packs behind the main color");
+   const gr=S.append("div").attr("class","grid");for(const p of oneEach([...d0.ps],9)){const t=gr.append("div").attr("class","tile");tile(t.node(),p);t.on("mousemove",e=>packTip(e,p)).on("mouseleave",hide);}
+  }else{
+   const prop=+$("#b-prop").value/100,w=[prop,(1-prop)*0.65,(1-prop)*0.35],labs=colors.map(toLab);
+   const pool=CODED.filter(p=>!anyCat||p.c===anyCat);
+   const dist=p=>{const top=p.pal.slice(0,4),t=d3.sum(top,c=>c[4]);let a=0,b=0;labs.forEach((l,i)=>{a+=w[i]*d3.min(top,c=>dE(l,[c[1],c[2],c[3]]));});top.forEach(c=>{b+=c[4]/t*d3.min(labs,l=>dE(l,[c[1],c[2],c[3]]));});return(a+b)/2;};
+   const ranked=pool.map(p=>({p,d:dist(p)})).sort((a,b)=>a.d-b.d),near=ranked.slice(0,40).map(x=>x.p);
+   S.append("p").text(`The 40 real packs${anyCat?` among ${anyCat.toLowerCase()}`:""} whose palettes sit closest to yours.`);
+   const gr=S.append("div").attr("class","grid");for(const x of ranked.slice(0,9)){const t=gr.append("div").attr("class","tile");tile(t.node(),x.p);t.on("mousemove",e=>packTip(e,x.p,`<br><span class="m">palette distance ${x.d.toFixed(3)}</span>`)).on("mouseleave",hide);}
+   const base=anyCat?pool:CODED;
+   const rows=QS.map(q=>({q,s:near.filter(p=>has(p,q)).length/near.length,b:base.filter(p=>has(p,q)).length/base.length})).sort((a,b)=>b.s-a.s).slice(0,6);
+   S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").style("margin-top","14px").text("What they claim");
+   for(const r of rows){const d=S.append("div").attr("class","cb");d.append("span").text(r.q);const b=d.append("span").attr("class","b");b.append("i").style("width",(r.s*100)+"%");b.append("em").style("left",(r.b*100)+"%");d.append("span").attr("class","v").text(pct(r.s));}
+   S.append("p").attr("class","note").html(`The <span style="color:#e0a96d">mark</span> shows ${anyCat?"the whole aisle":"all coded packs"}. These are the claims of real packs with similar colors, not a prediction of how shoppers would read yours.`);
+   if(!anyCat){const ac=d3.rollups(near,v=>v.length,p=>p.c).sort((a,b)=>b[1]-a[1]).slice(0,3);S.append("p").attr("class","note").text(`Their most common aisles are ${ac.map(([c,n])=>`${c.toLowerCase()} (${n})`).join(", ")}.`);}
+  }
+ }
+ document.querySelectorAll("#modes button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll("#modes button").forEach(x=>x.classList.toggle("on",x===b));ctl();});
+ $("#b-prop").oninput=()=>{draw();if(mode==="discover")side();};
+ ctl();
+})();
+
+/* ---------- method ---------- */
+(function(){
+ document.querySelectorAll(".mtabs button").forEach(b=>b.onclick=()=>{document.querySelectorAll(".mtabs button").forEach(x=>x.classList.toggle("on",x===b));$("#m-colors").hidden=b.dataset.t!=="colors";$("#m-claims").hidden=b.dataset.t!=="claims";});
+ const F=window.FIND;let ce=2,cs=0,qe=2,qs=0;
+ const EX=[{i:0,fields:[["Brand","Jarritos"],["Name","Mandarin Natural Flavor Soda"],["Labels","natural flavors; no caffeine"]],thin:true,ev:[["naturalness","natural flavor, 100% sugar"]]},
+  {i:1,fields:[["Brand","Royal Dansk"],["Name","Danish Butter Cookies"],["Labels","none recorded"]],thin:true,ev:[["nostalgia","Danish butter cookies in a royal tin"],["indulgence","butter cookies"],["luxury","royal crest and tin"],["naturalness","no preservatives"]]},
+  {i:2,fields:[["Brand","Harmless Harvest"],["Name","Plain Coconut Yogurt"],["Claims","Fair trade; USDA Organic"],["Read from the photo","NIC (tt NUT"]],thin:false,ev:[["naturalness","USDA Organic"],["trust","Fair trade and organic certification"]]}];
+ const pick=(el,cur,fn)=>{$(el).innerHTML=[0,1,2].map(k=>`<button class="${k===cur?"on":""}" data-i="${k}"><img src="img/method/${k}_photo.jpg" alt=""></button>`).join("");$(el).querySelectorAll("button").forEach(b=>b.onclick=()=>fn(+b.dataset.i));};
+ function rc(){const ex=F.method[ce],base=`img/method/${ce}_`;
+  $("#mc-view").innerHTML=`<img src="${[base+"photo.jpg",base+"cut.png",base+"quant.png"][cs]}" alt="Pack, step ${cs+1}">`+(cs===2?`<div class="mpal">${ex.pal.map(d=>`<i style="flex:${d[1]};background:${d[0]}"></i>`).join("")}</div>`:"");
+  document.querySelectorAll("#mc-steps button").forEach(b=>b.classList.toggle("on",+b.dataset.step===cs));pick("#mc-pick",ce,i=>{ce=i;rc();});}
+ function rq(){const E=EX[qe],v=$("#mq-view");
+  if(qs===0)v.innerHTML=`<div class="rec">${E.fields.map(([k,x])=>`<div><span>${k}</span><b>${x}</b></div>`).join("")}</div><p class="note">${E.thin?"Too few words to code reliably, so this pack was read from its photo.":"Enough words to code, so this pack was read from its record."}</p>`;
+  else if(qs===1)v.innerHTML=`<img class="grey" src="img/method/${E.i}_photo.jpg" alt="Greyscale pack photo"><p class="note">${E.thin?"The photo the claims were read from, with its colors removed.":"Not needed for this pack, whose record held enough words."}</p>`;
+  else v.innerHTML=E.ev.map(([q,w])=>`<p style="margin:6px 0"><span class="code shared">${q}</span> ${w}</p>`).join("")+`<p class="note">Read from the ${E.thin?"greyscale photo":"record"}.</p>`;
+  document.querySelectorAll("#mq-steps button").forEach(b=>b.classList.toggle("on",+b.dataset.step===qs));pick("#mq-pick",qe,i=>{qe=i;rq();});}
+ document.querySelectorAll("#mc-steps button").forEach(b=>b.onclick=()=>{cs=+b.dataset.step;rc();});
+ document.querySelectorAll("#mq-steps button").forEach(b=>b.onclick=()=>{qs=+b.dataset.step;rq();});
+ rc();rq();
+})();
+})();

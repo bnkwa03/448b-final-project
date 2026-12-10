@@ -1,17 +1,18 @@
-# What kind of lifestyle is a color selling you?
+# The Color Analysis of Capitalism
 
-An interactive visual explainer on whether the colors of consumer packaging signal the lifestyle a product claims. It uses 1,410 packs from Open Food Facts and Open Beauty Facts, with colors measured from shoppers' photos and claims coded from each pack's own text.
+What if we gave consumer products the same color analysis we give ourselves? An interactive story about the colors of 1,410 consumer packs from 944 brands across 33 product types, drawn from Open Food Facts and Open Beauty Facts, and the lifestyle qualities each pack claims in its own text.
 
 ## Running it
 
-The site is static. Open `index.html` in a browser, or serve the folder with any static server, for example `python3 -m http.server`. On GitHub Pages it is served from the repository root.
+The site is static. Open `index.html` in a browser, or serve the folder with `python3 -m http.server`. On GitHub Pages it is served from the repository root.
 
 ## Files
 
-- `index.html`, `style.css`, `v3.css`, `dark.css`, `layout.css`: page and styles
-- `story.js`: method and aisle charts; `v3.js`: claims, palettes, shade explorer, game and guessing chart; `byob.js`: Build your own brand
-- `data/`: packs, palettes and final claim codes (`data.js`), claim tables (`explore.js`), guessing models (`predict.js`), aisle chart and method examples (`findings.js`)
-- `analysis/`: scripts that build `explore.js` and `predict.js`
+- `index.html`: the article, in eight acts, with the methodology in an expandable section at the end
+- `css/v5.css`: styles
+- `js/core.js`: shared helpers and the enriched pack table; `js/acts1.js`: package experiment, product wall, shade explorer; `js/acts2.js`: specificity map, doppelgängers, model chart; `js/acts3.js`: lifestyle lookbook, seasons, Build Your Own Brand, methodology figures
+- `data/data.js`: packs, measured palettes and final claim codes; `data/v5.js`: results of the analyses below; `data/findings.js`: aisle summaries and method examples; `data/claims.csv`: claim codes per pack
+- `analysis/eda/`: the analyses behind the story, including shade neighbourhood tests with aisle and brand controls and Benjamini–Hochberg correction, aisle specificity, lifestyle palettes, season clusters, doppelgänger pairs, brand-grouped models, and `export_site.py`, which writes `data/v5.js`
 - `img/`: pack photo sprites and method images
 
 Photos and product data come from Open Food Facts and Open Beauty Facts contributors under the Open Database License, with images under CC BY-SA.
