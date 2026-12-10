@@ -254,8 +254,8 @@ const RES={a:[0,0],c:[0,0],r:[0,0]};
 (function(){
  const A=PR.aisle,C=PR.claim;
  const groups=[
-  {t:"Guess the product type, from four options",k:"a",rows:[["Blind guess",A.chance,"base"],["Knowing only which product types are common",A.freq,"base"],["From the pack's colors",A.color,"color"]]},
-  {t:"Guess a claim the pack makes, from four options",k:"c",rows:[["Blind guess",C.chance,"base"],["Knowing only which claims are common",C.freq,"base"],["From the pack's colors",C.color,"color"],["From the product type",C.aisle,"aisle"],["From the product type and the colors",C.aisle_color,"color"]]}];
+  {t:"Predicting the product type, from four options",k:"a",rows:[["Picking at random",A.chance,"base"],["Model that knows only which types are common",A.freq,"base"],["Model given the pack's colors",A.color,"color"]]},
+  {t:"Predicting a claim the pack makes, from four options",k:"c",rows:[["Picking at random",C.chance,"base"],["Model that knows only which claims are common",C.freq,"base"],["Model given the pack's colors",C.color,"color"],["Model given the product type",C.aisle,"aisle"],["Model given the product type and colors",C.aisle_color,"color"]]}];
  function draw(){
   const W=1100,lw=330,rw=170,rh=30,gh=40;let y=0;const layout=[];
   groups.forEach(g=>{layout.push({type:"h",g,y});y+=gh;g.rows.forEach(r=>{layout.push({type:"r",g,r,y});y+=rh;});const you=RES[g.k==="a"?"a":"c"];layout.push({type:"you",g,you,y});y+=rh+26;});
@@ -279,7 +279,7 @@ const RES={a:[0,0],c:[0,0],r:[0,0]};
    const xx=W-rw+20,y0=L0.y+rh/2,y1=L1.y+rh/2,v=Math.round(d*100);
    s.append("path").attr("d",`M${xx-6},${y0} H${xx} V${y1} H${xx-6}`).attr("fill","none").attr("stroke","#9a9286");
    s.append("text").attr("class","ann").attr("x",xx+8).attr("y",(y0+y1)/2+4).text(`${v>0?"+":v<0?"−":""}${Math.abs(v)} pts from color`);});
-  d3.select("#pred-key").html(`<span>Each model was trained on part of the packs and scored on packs it had not seen, ${A.n.toLocaleString()} packs for product type and ${C.n.toLocaleString()} for claims.</span>`);
+  d3.select("#pred-key").html(`<span>Each model is a logistic regression that learned from four fifths of the packs and was scored on the remaining fifth, rotating until every pack had been scored once, using ${A.n.toLocaleString()} packs for product type and ${C.n.toLocaleString()} for claims. The model sees each pack's colors as the share of its area in each of the twelve color families, together with its overall lightness and intensity. Only the last row in each group comes from your rounds in the game.</span>`);
  }
  document.addEventListener("gamescore",draw);draw();
 })();

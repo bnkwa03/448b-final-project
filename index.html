@@ -15,8 +15,8 @@
   <p class="dek">Packaging is often said to speak in color, with green standing for nature, black for luxury and pastels for gentleness. This explainer tests that idea against 1,410 real packs from 944 brands and 23 product types, measuring the colors in shoppers' photos and recording the lifestyle each pack claims in its own words. It finds that color mostly tells you which aisle you are standing in, and that the lifestyle is carried by the words on the pack.</p>
   <div class="hero-stats">
     <div><b>48%</b><span>of packs are led by white, grey or black</span></div>
-    <div><b>40%</b><span>of product types are guessed correctly from color alone, against 31% from knowing which types are most common</span></div>
-    <div><b>0 points</b><span>are added by color to a guess of a pack's claims once its product type is known</span></div>
+    <div><b>40%</b><span>of product types are predicted correctly by a model given only a pack's colors, against 31% for one that knows only which types are most common</span></div>
+    <div><b>0 points</b><span>are added by color to a model's prediction of a pack's claims once it knows the product type</span></div>
   </div>
 </header>
 
@@ -75,7 +75,7 @@
 </section>
 
 <section id="pred" class="finding">
-  <div class="sec-head"><span class="num">05</span><div><h2>What color gives away</h2><p>The same guessing task can be given to a statistical model, which learns from most of the packs and is then scored on packs it has not seen, so that it cannot simply recall the answers. From colors alone, the model picks the right product type 40% of the time, against 31% for a guesser who knows only which product types are most common.</p><p>Claims behave differently. Knowing only which claims are most common already yields 64%, and adding the pack's colors leaves that figure at 64%. Knowing the product type raises it to 74%, and adding the colors to the product type adds nothing further. Color says something about the aisle, and the aisle says a great deal about the claims, but color says nothing about the claims that the aisle has not already said. Your own score from the game appears beside the model's.</p></div></div>
+  <div class="sec-head"><span class="num">05</span><div><h2>What color gives away</h2><p>The same guessing task can be given to a statistical model, which learns from most of the packs and is then scored on packs it has not seen, so that it cannot simply recall the answers. From colors alone, the model picks the right product type 40% of the time, against 31% for a guesser who knows only which product types are most common.</p><p>Claims behave differently. Knowing only which claims are most common already yields 64%, and adding the pack's colors leaves that figure at 64%. Knowing the product type raises it to 74%, and adding the colors to the product type adds nothing further. Color says something about the aisle, and the aisle says a great deal about the claims, but color says nothing about the claims that the aisle has not already said. Because the model sees color only as twelve broad families, these figures describe what those families reveal, and a finer description of color might reveal somewhat more. Your own score from the game appears beside the model's.</p></div></div>
   <div class="chart-wrap wide"><div id="pred-chart"></div><div class="key" id="pred-key"></div></div>
 </section>
 
