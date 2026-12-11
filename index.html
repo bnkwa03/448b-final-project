@@ -53,8 +53,8 @@
   <div class="wrap scrolly">
     <div class="steps" id="wall-steps">
       <div class="step" data-s="0"><div class="card">Here are all 1,410 lifestyle or lifestyle-adjacent products reviewed, one square each, colored by their most prominent color.<div class="wl" id="wall-light"><button class="pill on" data-v="lav">Only the lavender</button><button class="pill" data-v="all">Show everything</button></div><p class="tease">Notice anything? Not yet.</p></div></div>
-      <div class="step" data-s="1"><div class="card">Sorted by color, and it's surprising how little color there actually is. Almost half, <b>48%</b>, are mostly white, grey or black. My conceptions of standard packing practices as a shopper were shattered; for example, green, the supposed color of all things nature, only took the lead on <b>3%</b> of all products reviewed.</div></div>
-      <div class="step" data-s="2"><div class="card"><p style="margin:0 0 12px">Sort them by aisle, and each one has a dress code. Three quarters of protein powders are white, grey or black, sodas are the loudest aisle, and chocolate, ice cream and cereal love brown.</p></div></div>
+      <div class="step" data-s="1"><div class="card">Sorted by color, and it's surprising how little color there actually is. Almost half, <b>48%</b>, are mostly white, grey, or black. My conceptions of standard packing practices as a shopper were shattered; for example, green, the supposed color of all things nature, only took the lead on <b>3%</b> of all products reviewed.</div></div>
+      <div class="step" data-s="2"><div class="card"><p style="margin:0 0 12px">Sort them by aisle, and each one has a dress code. Three quarters of protein powders are white, grey, or black, sodas are the loudest aisle, and chocolate, ice cream, and cereal love brown.</p></div></div>
     </div>
     <div class="sticky"><svg id="wall-svg" role="img" aria-label="1,410 products as colored squares"></svg></div>
   </div>
@@ -115,12 +115,12 @@
     <div class="prose" style="margin-top:34px"><p>Fill a few carts, and you'll notice that every better life looks a lot like all of the products put together. A few shades lean one way, like the pale blue-grey for calm, but generally, no promise has a look of its own. Products that make the same claim look no more alike than a random handful from the store. Aisles are different, and 8 of the 23 do look more alike than one might think.</p></div>
 
     <h3 class="mid">I gave the supermarket a color analysis.</h3>
-    <div class="prose"><p>People get sorted into seasons by how warm, light and bright their best colors are. I asked Claude to sort the products the same way, without telling it what to look for. Four clear families came back, but not as "lifestyles" since plenty of products rest on the border between two.</p></div>
+    <div class="prose"><p>People get sorted into seasons by how warm, light, and bright their best colors are. I asked Claude to sort the products the same way, without telling it what to look for. Four clear families came back, but not as "lifestyles" since plenty of products rest on the border between two.</p></div>
     <div class="families" id="families"></div>
     <details class="aside wide"><summary>See every product on the color-analysis map</summary>
       <div class="s-tabs" id="s-tabs"></div>
       <div class="seasons"><div id="s-map"></div><aside class="s-card" id="s-card"></aside></div>
-      <p class="note">X-axis = color intensity, y-axis = lightness. The families come from k-means clustering on six features of each palette, its lightness, intensity, warmth, contrast, strongest accent and number of colors. Four groups were the most stable choice when the data was resampled (adjusted Rand index 0.90), with a silhouette score of 0.20, meaning the groups overlap. Only The Clean Slate's lean toward naturalness survives a correction for multiple tests.</p>
+      <p class="note">X-axis = color intensity, y-axis = lightness. The families come from k-means clustering on six features of each palette, its lightness, intensity, warmth, contrast, strongest accent, and number of colors. Four groups were the most stable choice when the data was resampled (adjusted Rand index 0.90), with a silhouette score of 0.20, meaning the groups overlap. Only The Clean Slate's lean toward naturalness survives a correction for multiple tests.</p>
     </details>
   </div>
 </section>
@@ -155,7 +155,7 @@
       <div class="mtabs"><button class="pill on" data-t="colors">Reading the colors</button><button class="pill" data-t="claims">Reading the claims</button></div>
       <div id="m-colors" class="mgrid">
         <div class="msteps" id="mc-steps">
-          <button data-step="0" class="on"><b>1. The photo</b>A shopper's photo, often with a shelf, hand or table around the product. Blurry and dark photos were screened out, leaving 1,410 of 2,490 sampled products.</button>
+          <button data-step="0" class="on"><b>1. The photo</b>A shopper's photo, often with a shelf, hand, or table around the product. Blurry and dark photos were screened out, leaving 1,410 of 2,490 sampled products.</button>
           <button data-step="1"><b>2. The outline</b>A segmentation model cuts the product away from its background. I checked 145 outlines by eye, and the outline was correct for 45 of the 49 photos in the verified set.</button>
           <button data-step="2"><b>3. The palette</b>Every pixel inside the outline is converted to OKLab and grouped into at most ten colors, each keeping its share of the product's area.</button>
         </div>
@@ -171,9 +171,9 @@
       </div>
       <div class="methodtext">
         <h3>Data and sample</h3>
-        <p>Products come from Open Food Facts and Open Beauty Facts, two open databases built by shoppers. I sampled 2,490 products with a front-of-package photo across 33 food, beverage and personal care product types, which the article calls aisles, and kept the 1,410 whose photos passed screening for blur and darkness. They come from 944 brands. Comparisons between aisles use the 23 product types with at least 20 products.</p>
+        <p>Products come from Open Food Facts and Open Beauty Facts, two open databases built by shoppers. I sampled 2,490 products with a front-of-package photo across 33 food, beverage, and personal care product types, which the article calls aisles, and kept the 1,410 whose photos passed screening for blur and darkness. They come from 944 brands. Comparisons between aisles use the 23 product types with at least 20 products.</p>
         <h3>Colors</h3>
-        <p>Pixels inside each product's outline were clustered in OKLab into at most ten colors with their shares of the product's area. Photos were taken under uncontrolled lighting, which shifts measured color, so these are measurements of photos rather than brand specifications. Exact HEX values almost never repeat, so shades are treated as neighborhoods. The explorer gathers products within an OKLab distance of 0.06 that cover at least 10% of the product, and the statistics use k-means neighborhoods at 40, 80 and 160 shades, weighted by area. Results use 80, and the other two lead to the same conclusions.</p>
+        <p>Pixels inside each product's outline were clustered in OKLab into at most ten colors with their shares of the product's area. Photos were taken under uncontrolled lighting, which shifts measured color, so these are measurements of photos rather than brand specifications. Exact HEX values almost never repeat, so shades are treated as neighborhoods. The explorer gathers products within an OKLab distance of 0.06 that cover at least 10% of the product, and the statistics use k-means neighborhoods at 40, 80, and 160 shades, weighted by area. Results use 80, and the other two lead to the same conclusions.</p>
         <h3>Claims and their reliability</h3>
         <p>Claims were coded into twenty lifestyle qualities for 1,331 products. I coded 87 products blind to color, and Claude, an AI model, coded the remaining 1,244 from each product's text or, where the text was thin, from a greyscale photo. On the 86 products coded by both, agreement was good for health (precision 0.84, recall 0.79), naturalness (0.77, 0.84) and trust (0.79, 0.90), and weaker for the other qualities, which should be read as exploratory. The AI codes come from a single coder. These are promises printed on products, not what shoppers perceive.</p>
 
@@ -201,7 +201,7 @@
         <p>Each lifestyle's palette reports each shade's average share of product area for products making a promise against products that do not, with a 90% interval from resampling brands. These comparisons are descriptive and were not corrected for multiple comparisons. Products that promise tranquility give 5.1% of their surface to <span class="mono">#BEC6CF</span>, against 1.2% for others. Products that promise luxury give plain white <span class="mono">#E3E1DC</span> about a fifth of the share other products do, and none of the 96 coded products in that white's neighborhood promises luxury. Of the 91 pairs of lifestyle palettes, 33 are no further apart than random groups of the same sizes.</p>
 
         <h3>What this cannot tell you</h3>
-        <p>The data describes the colors brands put on products and the qualities their words claim. It does not measure what shoppers perceive, feel or buy, and shoppers may well read colors in ways this data cannot show. Many colors are dictated by flavors and ingredients rather than by aspiration, small groups are reported with their sizes, and the sample, while varied, is not a random draw of everything on sale. Individual products shown in the story are illustrations, chosen because they are telling, and are not evidence on their own.</p>
+        <p>The data describes the colors brands put on products and the qualities their words claim. It does not measure what shoppers perceive, feel, or buy, and shoppers may well read colors in ways this data cannot show. Many colors are dictated by flavors and ingredients rather than by aspiration, small groups are reported with their sizes, and the sample, while varied, is not a random draw of everything on sale. Individual products shown in the story are illustrations, chosen because they are telling, and are not evidence on their own.</p>
       </div>
     </details>
   </div>
@@ -209,7 +209,7 @@
 
 <section class="credits"><div class="wrap prose">
   <h3>Credits</h3>
-  <p>This project was completed individually by Bennie Nkwantabisa. Claude, an AI model by Anthropic, cleaned and scraped the separate source datasets to create the combined dataset used here, coded the lifestyle claims for most products, as described in the methodology, and ran the statistical analysis, including the shade tests, the models and the clustering. I carried out the verification steps for the color measurements and the claim coding. I looked through the final dataset, reviewed my own observations and patterns found alongside Claude's, and narrowed down what I wanted the article to focus on.</p>
+  <p>This project was completed individually by Bennie Nkwantabisa. Claude, an AI model by Anthropic, cleaned and scraped the separate source datasets to create the combined dataset used here, coded the lifestyle claims for most products, as described in the methodology, and ran the statistical analysis, including the shade tests, the models, and the clustering. I carried out the verification steps for the color measurements and the claim coding. I looked through the final dataset, reviewed my own observations and patterns found alongside Claude's, and narrowed down what I wanted the article to focus on.</p>
   <p>Claude assisted in building the visualizations and wrote the code that implements them. Because I worked alone, I focused on applying the course's principles of perception and the structural standards for creating visualizations to the design of the visuals and their interactions as well as crafting the interaction design of this page, writing copy, and crafting the narrative of the data analysis.</p>
 </div></section>
 

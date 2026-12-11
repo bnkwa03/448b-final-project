@@ -58,7 +58,7 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
     g.append("rect").attr("x",x(d.lo)).attr("width",x(d.hi)-x(d.lo)).attr("y",y-4).attr("height",8).attr("rx",4).attr("fill","#2c2925");
     g.append("circle").attr("cx",x(d.d)).attr("cy",y).attr("r",on?6:4.5).attr("fill",out?"#efe9df":"var(--bg)").attr("stroke",on?"#e0a96d":"#efe9df").attr("stroke-width",on?2.5:1.5)
      .on("mousemove",e=>show(e,`<b>${d.lab}</b><br>${d.n} products · average distance ${d.d.toFixed(3)}<br><span class="m">random groups of this size: ${d.lo.toFixed(3)} to ${d.hi.toFixed(3)}</span>`)).on("mouseleave",hide);});}
-  el.append("p").attr("class","note").style("margin-top","10px").text("Excitement products sit right at the varied edge of their band, and sodas, energy drinks and biscuits are more varied than random. Distances compare the four largest colors of two products, weighted by area.");
+  el.append("p").attr("class","note").style("margin-top","10px").text("Excitement products sit right at the varied edge of their band, and sodas, energy drinks, and biscuits are more varied than random. Distances compare the four largest colors of two products, weighted by area.");
  }
  words();draw();coh();
 })();
@@ -80,10 +80,10 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
 /* ---------- VII. seasons ---------- */
 (function(){
  const INFO=[
-  {name:"The Clean Slate",d:"Light, quiet and sparing, with about three colors per product. Face care, lotion, yogurt and body wash are its natural habitat.",c:"Claims naturalness on 66% of products, about 18% more often than its aisles predict. This is the only leaning among the four groups that survives a correction for multiple tests."},
-  {name:"The Warm Optimist",d:"Warm and saturated, the most intensely colored group. Teas, herbal teas, sodas and protein bars.",c:"Leans toward nostalgia, claimed about 27% more often than its aisles predict, although the difference could be chance."},
-  {name:"The Dark Horse",d:"Dark and muted, with restrained accents. Protein powders, chocolates and coffees.",c:"Leans toward strength and sophistication, each claimed 35% to 40% more often than its aisles predict, and away from trust, claimed about 30% less often, although none of these differences survives the correction."},
-  {name:"The Maximalist",d:"Busy and high in contrast, with about seven colors per product, and the largest group. Chips, supplements, cereals and teas.",c:"Claims trust about 13% more often than its aisles predict, a difference that could be chance."}];
+  {name:"The Clean Slate",d:"Light, quiet, and sparing, with about three colors per product. Face care, lotion, yogurt, and body wash are its natural habitat.",c:"Claims naturalness on 66% of products, about 18% more often than its aisles predict. This is the only leaning among the four groups that survives a correction for multiple tests."},
+  {name:"The Warm Optimist",d:"Warm and saturated, the most intensely colored group. Teas, herbal teas, sodas, and protein bars.",c:"Leans toward nostalgia, claimed about 27% more often than its aisles predict, although the difference could be chance."},
+  {name:"The Dark Horse",d:"Dark and muted, with restrained accents. Protein powders, chocolates, and coffees.",c:"Leans toward strength and sophistication, each claimed 35% to 40% more often than its aisles predict, and away from trust, claimed about 30% less often, although none of these differences survives the correction."},
+  {name:"The Maximalist",d:"Busy and high in contrast, with about seven colors per product, and the largest group. Chips, supplements, cereals, and teas.",c:"Claims trust about 13% more often than its aisles predict, a difference that could be chance."}];
  const S=V.seasons;let cur=0;const members=k=>ALL.filter(p=>p.season===k);
  const pals=S.map(s=>clusterPal(members(s.k),0.08,true).slice(0,8));
  $("#s-tabs").innerHTML=S.map((s,i)=>`<button data-k="${i}" class="${i===cur?"on":""}"><b>${INFO[i].name}</b><div class="strip">${pals[i].map(k=>`<i style="flex:${k.share};background:${k.hex}"></i>`).join("")}</div><span>${s.n} products · ${pct(s.n/1410)}</span></button>`).join("");

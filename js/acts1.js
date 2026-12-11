@@ -9,9 +9,9 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  const PAL={luxury:["#4A5433","#E8C059","#CA3C68"],health:["#D6CDC0","#AFAAA4","#E37637"],effectiveness:["#E3E1DC","#6F7084","#63ABD2"],tranquility:["#BEC6CF","#AFAAA4","#5A51BA"]};
  const N={luxury:V.life.luxury.n,health:V.life.health.n,effectiveness:V.life.effectiveness.n,tranquility:V.life.tranquility.n};
  const NOTE={
-  luxury:"Luxury products lean toward golds, olives and raspberry, and almost never use plain white.",
+  luxury:"Luxury products lean toward golds, olives, and raspberry, and almost never use plain white.",
   health:"Products that claim health lean toward pale stone greys with an orange accent, although no shade appears on them even twice as often as on other products.",
-  effectiveness:"Products that promise effectiveness lean toward cool greys, off-white and clear blue, and use brick red about a third as often as other products.",
+  effectiveness:"Products that promise effectiveness lean toward cool greys, off-white, and clear blue, and use brick red about a third as often as other products.",
   tranquility:"Products that claim tranquility use a pale blue-grey nearly four times as often as other products, with violet accents."};
  const order=["tranquility","luxury","effectiveness","health"]; // fixed, so letters do not hint
  const Qs=[{q:"Which one feels the most luxurious?",t:"luxury"}];
@@ -100,7 +100,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  let F="green",pinned=null,shown=null,why=null;
  const PRE=[["#AD90C6","Shampoo lavender","Alaffia's lavender. Its brands sell shampoo about seven times as often as brands across the whole dataset do."],
   ["#BEC6CF","Calm grey","The closest any shade comes to a mood. Products promising calm use this pale blue-grey about four times as often as others, though even this could be chance."],
-  ["#6C4434","Chocolate brown","More than half of these products promise indulgence. That is mostly because they are cereals, ice creams and biscuits."],
+  ["#6C4434","Chocolate brown","More than half of these products promise indulgence. That is mostly because they are cereals, ice creams, and biscuits."],
   ["#E3E1DC","Plain white","It goes everywhere, except onto products that promise luxury."],
   ["#E8C059","Biscuit gold","A warm gold that biscuit brands use about four times as often as the rest of the dataset."]];
  $("#presets").innerHTML=PRE.map(([h,t])=>`<button class="preset" data-h="${h}"><i style="background:${h}"></i><span><b>${t}</b>${h}</span></button>`).join("");

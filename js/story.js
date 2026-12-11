@@ -1,4 +1,4 @@
-// Narrative layer: the opening bottle, the greens, the lookalike game and the guessing-game chart
+// Narrative layer: the opening bottle, the greens, the lookalike game, and the guessing-game chart
 (function(){
 const {V,QS,$,pct,show,hide,ink,tile,ALL,BYID,packTip}=K;
 const S=window.STORY;
