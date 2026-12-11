@@ -23,17 +23,17 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
   strength:["#E37637","Strength leans on a deep orange and near-black."],
   nostalgia:["#DD4641","Nostalgia likes a bright tomato red."]};
  function board(q,el){
-  const L=V.life[q],rows=L.rows;const b=el.append("div").attr("class","board");
+  const L=V.life[q],rows=L.rows;const bd=el.append("div").attr("class","board side2");const b=bd.append("div").attr("class","bl"),br=bd.append("div").attr("class","br");
   b.append("p").attr("class","ask").text(ASK[q].charAt(0).toUpperCase()+ASK[q].slice(1));b.append("div").attr("class","n").text(`${L.n} products promise ${q}`);
   const cart=b.append("div").attr("class","cart");fill(q,cart);
   b.append("button").attr("class","pill shuffle").text("Fill another cart").on("click",()=>fill(q,cart));
-  b.append("h4").text("The colors of every product making this promise");
+  br.append("h4").text("The colors of every product making this promise");
   const pal=rows.slice().sort((a,b)=>b.a-a.a).slice(0,16),tot=d3.sum(pal,r=>r.a);
-  b.append("div").attr("class","chips").html(pal.map(r=>`<div style="flex:${r.a/tot};background:${r.hex}" data-k="${r.k}"></div>`).join(""));
-  b.selectAll(".chips div").on("mousemove",function(e){const r=rows.find(x=>x.k===+this.dataset.k);show(e,`${sw(r.hex)}<b class="mono">${r.hex}</b><br>${pct(r.a)} of these products' surface<br><span class="m">${pct(r.b)} for everyone else</span>`);}).on("mouseleave",hide);
+  br.append("div").attr("class","chips").html(pal.map(r=>`<div style="flex:${r.a/tot};background:${r.hex}" data-k="${r.k}"></div>`).join(""));
+  br.selectAll(".chips div").on("mousemove",function(e){const r=rows.find(x=>x.k===+this.dataset.k);show(e,`${sw(r.hex)}<b class="mono">${r.hex}</b><br>${pct(r.a)} of these products' surface<br><span class="m">${pct(r.b)} for everyone else</span>`);}).on("mouseleave",hide);
   const up=rows.filter(r=>r.a>=0.01&&r.up).sort((a,b)=>b.ratio-a.ratio)[0];
   const nt=NOTE[q]||(up?[up.hex,`Its most distinctive shade is ${up.hex}, used about ${up.ratio.toFixed(1)} times as often as by other products. Everything else looks like everything else.`]:null);
-  if(nt)b.append("p").attr("class","lnote").html(`<i style="background:${nt[0]}"></i><span>${nt[1]}</span>`);
+  if(nt)br.append("p").attr("class","lnote").html(`<i style="background:${nt[0]}"></i><span>${nt[1]}</span>`);
  }
  function draw(){const el=d3.select("#look-boards").html("").classed("two",sel.length>1);sel.forEach(q=>board(q,el));
   if(sel.length>1){const s=V.sim.find(o=>(o.a===sel[0]&&o.b===sel[1])||(o.a===sel[1]&&o.b===sel[0]));

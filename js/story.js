@@ -96,7 +96,7 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
 
 /* ---------- round two: guess the aisle from a palette ---------- */
 (function(){
- const R=[["obf:0381519493379",["Shampoo","Protein bars","Yogurts","Sodas"],"Shampoo","That lavender again. It is not proof, but it leans hard toward hair care."],
+ const R=[["obf:0381519493379",["Shampoo","Protein bars","Yogurts","Sodas"],"Shampoo","That lavender again. It is not proof, but it leans toward hair care."],
   ["off:07803802",["Teas","Sodas","Face skincare","Chips and fries"],"Sodas","Bottle green is soda's green, from 7UP to Sprite to Canada Dry."],
   ["off:0840023300073",["Ice creams","Makeup","Protein powders","Sodas"],"Protein powders","The rebel from earlier. When a product breaks its aisle's uniform, its colors point you somewhere else entirely."]];
  let i=0,score=0;const el=$("#q2");

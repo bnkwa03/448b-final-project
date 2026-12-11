@@ -332,3 +332,11 @@ h2.big,h3.mid{text-wrap:pretty}
 .q2opts{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}
 .q2ans .pill{margin-left:8px}
 @media (max-width:900px){.q2r.open{grid-template-columns:1fr 100px}.q2pal,.q2photo{height:110px}}
+
+.look{max-width:none}
+.board.side2{display:grid;grid-template-columns:minmax(0,1fr) 300px;gap:28px;align-items:start}
+.board.side2 .br{position:sticky;top:20px}
+.board.side2 .br h4{margin-top:6px}
+.board.side2 .chips{height:120px}
+.board.side2 .lnote{align-items:flex-start}
+@media (max-width:900px){.board.side2{grid-template-columns:1fr}.board.side2 .br{position:static}.board.side2 .chips{height:50px}}
