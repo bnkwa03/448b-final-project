@@ -77,4 +77,20 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
  el.innerHTML=`<p class="st-h">How often the computer picked the real promise, out of four options</p>`+rows.map(([l,v,k])=>`<div class="mb ${k}"><span class="l">${l}</span><span class="tr"><i data-w="${v*100}"></i></span><span class="v">${pct(v)}</span></div>`).join("");
  const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){el.querySelectorAll("i[data-w]").forEach(i=>i.style.width=i.dataset.w+"%");io.disconnect();}}),{threshold:.4});io.observe(el);
 })();
+
+/* ---------- what makes a rebel: one aisle's uniform, then four dress codes ---------- */
+(function(){
+ const NEU=["white","grey","black"],WB=BYID.get("off:0840023300073");
+ const pp=ALL.filter(p=>p.c==="Protein powders"&&p.om&&p.id!==WB.id);
+ const strip=p=>{const t=d3.sum(p.pal.slice(0,4),c=>c[4]);return`<div class="mp">${p.pal.slice(0,4).map(c=>`<i style="flex:${c[4]/t};background:${c[0]}"></i>`).join("")}</div>`;};
+ function draw(){const seen=new Set(),pick=[];for(const p of d3.shuffle(pp.slice())){if(seen.has(p.bn))continue;seen.add(p.bn);pick.push(p);if(pick.length>=10)break;}
+  pick.splice(5,0,WB);const el=$("#rrow");el.innerHTML="";
+  pick.forEach(p=>{const d=document.createElement("div");d.className="ri"+(p===WB?" reb":"");d.innerHTML=`<div class="tile"></div>${strip(p)}<span>${p.cl.length?p.cl.slice().sort((a,b)=>K.BASEQ[a]-K.BASEQ[b]).slice(0,2).join(" · "):"no promise read"}</span>`;tile(d.querySelector(".tile"),p);d.onmousemove=e=>packTip(e,p);d.onmouseleave=hide;el.appendChild(d);});}
+ draw();$("#rshuf").onclick=draw;
+ // dress codes: share of each aisle led by a neutral, and its most common lead colors
+ const AIS=[["Protein powders","mostly white, grey and black"],["Sodas","the loudest aisle"],["Chocolates","brown leads"],["Face skincare","white and pale grey"]];
+ $("#codes").innerHTML=AIS.map(([a,d])=>{const ps=ALL.filter(p=>p.c===a),neu=ps.filter(p=>NEU.includes(p.leadFam)).length/ps.length;
+  const leads=ps.slice().sort((x,y)=>x.leadLab[0]-y.leadLab[0]);
+  return`<div class="code"><div class="cs">${leads.map(p=>`<i style="background:${p.lead}"></i>`).join("")}</div><b>${a}</b><span>${d} · ${pct(neu)} led by a neutral</span></div>`;}).join("");
+})();
 })();
