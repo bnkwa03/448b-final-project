@@ -315,3 +315,5 @@ details.more{margin-top:14px}details.more p{font-size:13px;color:var(--ink2);mar
 
 .lens{position:absolute;width:240px;height:240px;border-radius:50%;overflow:hidden;pointer-events:none;opacity:0;transition:opacity .2s;box-shadow:0 0 0 2px #efe9df,0 18px 40px rgba(0,0,0,.6);background:var(--bg);z-index:5}
 .lens svg{position:absolute;left:0;top:0;display:block}
+
+.takeaway{margin-top:40px}.takeaway p{font-family:var(--serif);font-size:clamp(21px,2.2vw,26px);line-height:1.35;color:var(--ink)}
