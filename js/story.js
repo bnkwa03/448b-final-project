@@ -38,7 +38,7 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
  K.scrolly("#open-steps",s=>{
   timers.forEach(clearTimeout);timers=[];
   const pane=s>=3?3:s;panes.forEach(p=>p.classList.toggle("off",+p.dataset.p!==pane));
-  st.classList.toggle("lav",s>=3);st.classList.toggle("why",s===4);
+  st.classList.toggle("lav",s>=3);st.classList.toggle("claims",s>=4);st.classList.toggle("aisle",s>=5);st.classList.toggle("shamp",s>=6);
   mks.forEach(m=>m.classList.toggle("on",s===0));
   B.classList.toggle("dim",s===2);
   ovs.forEach(o=>o.style.opacity=0);rows.forEach(r=>r.classList.remove("on"));

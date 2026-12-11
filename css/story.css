@@ -206,7 +206,7 @@ details.aside p{font-size:14.5px;color:var(--ink2);margin:12px 0}
 #open-stage.lav .bottle{transform:scale(.62);transform-origin:left center}
 #open-stage.lav{grid-template-columns:calc(min(80vh,760px)*0.37*0.62) minmax(0,1fr)}
 .aisle-strip{opacity:0;transform:translateY(-8px);transition:.6s}
-.why .aisle-strip{opacity:1;transform:none}
+.aisle .aisle-strip{opacity:1;transform:none}
 .as-bar{display:flex;height:34px;border-radius:6px;overflow:hidden;gap:2px}
 .as-bar i{display:flex;align-items:center;padding:0 8px;background:#2c2925;font:12px var(--sans);font-style:normal;color:var(--ink2);white-space:nowrap;overflow:hidden}
 .as-bar i.hl{background:#A98DCD;color:#1a1530;font-weight:600}
@@ -220,9 +220,9 @@ details.aside p{font-size:14.5px;color:var(--ink2);margin:12px 0}
 .lc .t2{font-size:12.5px;color:var(--ink);margin-top:2px}
 .lc .cl{max-height:0;overflow:hidden;transition:max-height .6s;margin-top:4px}
 .lc .cl em,.dside .cl em{font-style:normal;display:inline-block;font-size:11px;border:1px solid #4a4640;border-radius:99px;padding:1px 7px;margin:0 4px 4px 0;color:var(--ink2)}
-.why .lc .cl{max-height:60px}
-.why .lc:not(.sh){opacity:.55}
-.why .lc.sh{box-shadow:0 0 0 2px #A98DCD}
+.claims .lc .cl{max-height:60px}
+.shamp .lc:not(.sh){opacity:.55}
+.shamp .lc.sh{box-shadow:0 0 0 2px #A98DCD}
 /* greens */
 .greens{display:grid;grid-template-columns:repeat(4,1fr);gap:clamp(10px,2vw,22px);margin:30px 0 10px}
 .gsw2{width:100%;height:clamp(150px,30vh,280px);border:0;border-radius:14px;display:flex;flex-direction:column;justify-content:space-between;align-items:flex-start;padding:14px;text-align:left;transition:transform .2s}
@@ -283,7 +283,7 @@ details.more{margin-top:14px}details.more p{font-size:13px;color:var(--ink2);mar
   #open-stage.lav .bottle{transform:scale(.3)}
   .lcards{grid-template-columns:repeat(3,1fr);gap:6px}
   .lc .im{height:10vh}.lc .t2{display:none}.lc .t{font-size:10px}
-  .why .lc .cl{max-height:0}
+  .claims .lc .cl{max-height:0}
   .greens{grid-template-columns:repeat(2,1fr)}
   .gsw2{height:120px}
   .dgame{grid-template-columns:1fr}
@@ -296,3 +296,7 @@ details.more{margin-top:14px}details.more p{font-size:13px;color:var(--ink2);mar
 
 .wl{display:flex;gap:8px;flex-wrap:wrap;margin-top:14px}.wl .pill{font-size:13px;padding:4px 12px}
 .sp .sum{margin:12px 0 4px}.sp .sum p{font-size:14.5px;line-height:1.4;color:var(--ink2);margin:0 0 8px}.sp .sum b{color:var(--ink);font-weight:600}
+
+.st-scrolly .step.tight{min-height:34vh}
+.st-scrolly .step.tight[data-s="4"]{margin-top:20vh}
+@media (max-width:900px){.st-scrolly .step.tight{min-height:70vh;margin-top:0}}
