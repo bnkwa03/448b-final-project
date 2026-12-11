@@ -365,8 +365,6 @@ details.aside.wide .note{max-width:var(--text)}
 
 /* wider, left-aligned reading column everywhere */
 :root{--text:780px}
-.wrap.prose{max-width:var(--wide)}
-.wrap.prose>p,.wrap.prose>h3{max-width:var(--text)}
 .prose p,.lab-reveal,.note{text-wrap:pretty}
 
 /* bright separators, each a color from the story */
