@@ -61,7 +61,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  const order=["innocence","tranquility","luxury","sophistication","strength","comfort","purity","nostalgia","excitement","effectiveness","trust","indulgence","health","naturalness",null];
  clg.sort((a,b)=>order.indexOf(a.q)-order.indexOf(b.q));
  const L={};const LAV=new Set(window.STORY.lav.members.map(m=>m.id));
- let lavOnly=false;
+ let lavOnly=true;
  L[0]=()=>({pos:grid(packs,47,0,10,W/47),hl:lavOnly?p=>LAV.has(p.id):null});
  L[1]=()=>({pos:grid(packs.slice().sort(cmp),47,0,10,W/47)});
  L[2]=()=>{const r=rows(cats.concat([{name:"Other product types",items:otherC.sort(cmp),neu:null}]));r.labs.forEach((l,i)=>{const c=cats[i];l.note=c?pct(c.neu)+" neutral":"";});return r;};
