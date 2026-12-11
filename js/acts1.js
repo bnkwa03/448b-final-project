@@ -30,7 +30,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   const R=$("#lab-reveal");
   if(!picked){R.innerHTML="";return;}
   const L="ABCD"[order.indexOf(picked)];
-  if(Q.t){const T="ABCD"[order.indexOf(Q.t)];R.innerHTML=(picked===Q.t?`Yes. ${L} is painted in the colors of products that promise luxury. `:`You picked ${L}, the colors of products promising ${picked}. Luxury was ${T}. `)+NOTE[Q.t];}
+  if(Q.t){const T="ABCD"[order.indexOf(Q.t)];R.innerHTML=`<b>Trick question.</b> `+(picked===Q.t?`You picked ${L}, which is painted in the colors most common on products that promise luxury. Nice instinct, but it is closer to luck than to a rule. `:`You picked ${L}, the colors of products promising ${picked}. ${T} was built from luxury products. `)+`Luxury products don't share a look. Their colors are no more alike than a random handful from the store, and a computer that saw only a product's colors couldn't guess its promises any better than one that knew nothing about it. Whatever you picked, the colors alone don't reliably say luxury.`;}
   else R.innerHTML=`No product claims to have its life together, which is rather the point. You picked ${L}, built from products that claim ${picked}. ${NOTE[picked]}`;
  }
  render();

@@ -93,4 +93,26 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
   const leads=ps.slice().sort((x,y)=>x.leadLab[0]-y.leadLab[0]);
   return`<div class="dcode"><div class="cs">${leads.map(p=>`<i style="background:${p.lead}"></i>`).join("")}</div><b>${a}</b><span>${d} · ${pct(neu)} led by a neutral</span></div>`;}).join("");
 })();
+
+/* ---------- round two: guess the aisle from a palette ---------- */
+(function(){
+ const R=[["obf:0381519493379",["Shampoo","Protein bars","Yogurts","Sodas"],"Shampoo","That lavender again. It is not proof, but it leans hard toward hair care."],
+  ["off:07803802",["Teas","Sodas","Face skincare","Chips and fries"],"Sodas","Bottle green is soda's green, from 7UP to Sprite to Canada Dry."],
+  ["off:0840023300073",["Ice creams","Makeup","Protein powders","Sodas"],"Protein powders","The rebel from earlier. When a product breaks its aisle's uniform, its colors point you somewhere else entirely."]];
+ let i=0,score=0;const el=$("#q2");
+ function draw(){
+  if(i>=R.length){el.innerHTML=`<div class="q2end"><p class="lab-reveal" style="min-height:0"><b>You got ${score} of ${R.length}.</b> Colors can point you toward an aisle, as long as the product follows its aisle's uniform, and they told you nothing reliable about luxury. A computer shows the same split. Given four options and only a product's colors, it named the right kind of product 40% of the time, against 31% for knowing only which aisles are most common. For promises, colors added nothing.</p><button class="pill" id="q2again">Play again</button></div>`;$("#q2again").onclick=()=>{i=0;score=0;draw();};return;}
+  const[id,opts,ans,note]=R[i],p=BYID.get(id),t=d3.sum(p.pal,c=>c[4]);
+  el.innerHTML=`<div class="q2r"><div class="q2pal">${p.pal.map(c=>`<i style="flex:${c[4]/t};background:${c[0]}"></i>`).join("")}</div>
+   <div class="q2photo"><img src="img/feat/${id.split(":")[1]}.jpg" alt="${esc(p.b)} ${esc(p.n)}"></div></div>
+   <p class="note">Palette ${i+1} of ${R.length}. Each stripe is one color, as wide as its share of the package.</p>
+   <div class="q2opts">${opts.map(o=>`<button class="pill" data-o="${o}">${o}</button>`).join("")}</div><p class="lab-reveal q2ans"></p>`;
+  el.querySelectorAll(".q2opts button").forEach(b=>b.onclick=()=>{const ok=b.dataset.o===ans;if(ok)score++;
+   el.querySelectorAll(".q2opts button").forEach(x=>{x.disabled=true;x.classList.toggle("on",x.dataset.o===ans);});
+   el.querySelector(".q2r").classList.add("open");
+   el.querySelector(".q2ans").innerHTML=`<b>${ok?"Yes.":"Not quite."}</b> It is ${esc(title(p.b))}, from ${ans.toLowerCase()}. ${note} <button class="pill" id="q2next">${i<R.length-1?"Next palette":"See how you did"}</button>`;
+   $("#q2next").onclick=()=>{i++;draw();};});
+ }
+ draw();
+})();
 })();
