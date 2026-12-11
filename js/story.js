@@ -85,9 +85,9 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
 
 /* ---------- round two: guess the aisle from a palette ---------- */
 (function(){
- const R=[["obf:0381519493379",["Shampoo","Protein bars","Yogurts","Sodas"],"Shampoo","That lavender again. It is not proof, but it leans toward hair care."],
-  ["off:07803802",["Teas","Sodas","Face skincare","Chips and fries"],"Sodas","Bottle green is soda's green, from 7UP to Sprite to Canada Dry."],
-  ["off:0840023300073",["Ice creams","Makeup","Protein powders","Sodas"],"Protein powders","A protein powder, from the most neutral aisle of all. When a product breaks its aisle's uniform, its colors point you somewhere else entirely."]];
+ const R=[["off:0044000008789",["Biscuits","Teas","Shampoo","Protein bars"],"Biscuits","That warm gold shows up on biscuit brands about four times as often as on everything else."],
+  ["off:5053990174034",["Sodas","Chips and fries","Toothpaste","Energy drinks"],"Chips and fries","This deep blue is a chips color, about three and a half times more common on chip brands than elsewhere."],
+  ["off:0850059419236",["Teas","Protein powders","Biscuits","Energy drinks"],"Protein powders","Protein powders are the most neutral aisle of all, so bright yellow points you somewhere else entirely. That is what happens when a product breaks its aisle's uniform."]];
  let i=0,score=0;const el=$("#q2");
  function draw(){
   if(i>=R.length){el.innerHTML=`<div class="q2end"><p class="lab-reveal" style="min-height:0"><b>You got ${score} of ${R.length}.</b> Colors can point you toward an aisle, as long as the product follows its aisle's uniform, and they told you nothing reliable about luxury. A computer shows the same split. Given four options and only a product's colors, it named the right kind of product 40% of the time, against 31% for knowing only which aisles are most common. For promises, colors added nothing.</p><button class="pill" id="q2again">Play again</button></div>`;$("#q2again").onclick=()=>{i=0;score=0;draw();};return;}
