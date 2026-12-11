@@ -377,3 +377,13 @@ details.method{border-top-color:#DE3975}
 
 /* body text spans the full content width, matching the visuals; centered intro, closing and credits keep their own column */
 .wrap .prose,.wrap .note,.wrap .lab-reveal,details.aside,.methodtext p,.methodtext ul{max-width:none}
+
+/* tighten scrollytelling entry and exit so there is no dead space around the sticky graphics */
+@media (min-width:901px){
+  .scrolly .steps{padding:0 0 14vh}
+  .scrolly .step:first-child{min-height:60vh;align-items:flex-start;padding-top:14vh}
+  .scrolly .step:last-child{min-height:70vh}
+  .scrolly .sticky{align-items:flex-start;padding-top:6vh}
+  .chapter{padding-top:70px}
+  h2.big{margin-bottom:12px}
+}
