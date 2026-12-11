@@ -83,27 +83,11 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
  const io=new IntersectionObserver(es=>es.forEach(e=>{el.querySelectorAll("i[data-w]").forEach(i=>i.style.width=(e.isIntersecting?i.dataset.w:0)+"%");}),{threshold:.25});io.observe(el);
 })();
 
-/* ---------- what makes a rebel: one aisle's uniform, then four dress codes ---------- */
-(function(){
- const NEU=["white","grey","black"],WB=BYID.get("off:0840023300073");
- const pp=ALL.filter(p=>p.c==="Protein powders"&&p.om&&p.id!==WB.id);
- const strip=p=>{const t=d3.sum(p.pal.slice(0,4),c=>c[4]);return`<div class="mp">${p.pal.slice(0,4).map(c=>`<i style="flex:${c[4]/t};background:${c[0]}"></i>`).join("")}</div>`;};
- function draw(){const seen=new Set(),pick=[];for(const p of d3.shuffle(pp.slice())){if(seen.has(p.bn))continue;seen.add(p.bn);pick.push(p);if(pick.length>=10)break;}
-  pick.splice(5,0,WB);const el=$("#rrow");el.innerHTML="";
-  pick.forEach(p=>{const d=document.createElement("div");d.className="ri"+(p===WB?" reb":"");d.innerHTML=`<div class="tile"></div>${strip(p)}<span>${p.cl.length?p.cl.slice().sort((a,b)=>K.BASEQ[a]-K.BASEQ[b]).slice(0,2).join(" · "):"no promise read"}</span>`;tile(d.querySelector(".tile"),p);d.onmousemove=e=>packTip(e,p);d.onmouseleave=hide;el.appendChild(d);});}
- draw();$("#rshuf").onclick=draw;
- // dress codes: share of each aisle led by a neutral, and its most common lead colors
- const AIS=[["Protein powders","mostly white, grey and black"],["Sodas","the loudest aisle"],["Chocolates","brown leads"],["Face skincare","white and pale grey"]];
- $("#codes").innerHTML=AIS.map(([a,d])=>{const ps=ALL.filter(p=>p.c===a),neu=ps.filter(p=>NEU.includes(p.leadFam)).length/ps.length;
-  const leads=ps.slice().sort((x,y)=>x.leadLab[0]-y.leadLab[0]);
-  return`<div class="dcode"><div class="cs">${leads.map(p=>`<i style="background:${p.lead}"></i>`).join("")}</div><b>${a}</b><span>${d} · ${pct(neu)} led by a neutral</span></div>`;}).join("");
-})();
-
 /* ---------- round two: guess the aisle from a palette ---------- */
 (function(){
  const R=[["obf:0381519493379",["Shampoo","Protein bars","Yogurts","Sodas"],"Shampoo","That lavender again. It is not proof, but it leans toward hair care."],
   ["off:07803802",["Teas","Sodas","Face skincare","Chips and fries"],"Sodas","Bottle green is soda's green, from 7UP to Sprite to Canada Dry."],
-  ["off:0840023300073",["Ice creams","Makeup","Protein powders","Sodas"],"Protein powders","The rebel from earlier. When a product breaks its aisle's uniform, its colors point you somewhere else entirely."]];
+  ["off:0840023300073",["Ice creams","Makeup","Protein powders","Sodas"],"Protein powders","A protein powder, from the most neutral aisle of all. When a product breaks its aisle's uniform, its colors point you somewhere else entirely."]];
  let i=0,score=0;const el=$("#q2");
  function draw(){
   if(i>=R.length){el.innerHTML=`<div class="q2end"><p class="lab-reveal" style="min-height:0"><b>You got ${score} of ${R.length}.</b> Colors can point you toward an aisle, as long as the product follows its aisle's uniform, and they told you nothing reliable about luxury. A computer shows the same split. Given four options and only a product's colors, it named the right kind of product 40% of the time, against 31% for knowing only which aisles are most common. For promises, colors added nothing.</p><button class="pill" id="q2again">Play again</button></div>`;$("#q2again").onclick=()=>{i=0;score=0;draw();};return;}
