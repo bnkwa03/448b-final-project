@@ -7,9 +7,14 @@ const title=s=>{s=String(s||"").split(",")[0];return s===s.toUpperCase()?s.toLow
 
 // scroll-driven steps, shared by every sticky stage; state is set from scratch so reverse scrolling works the same
 K.scrolly=function(stepsSel,fn){
- const steps=[...document.querySelectorAll(stepsSel+" .step")];let cur=-1;
- const io=new IntersectionObserver(es=>{es.forEach(e=>{if(!e.isIntersecting)return;const s=+e.target.dataset.s;steps.forEach(x=>x.classList.toggle("on",x===e.target));if(s!==cur){cur=s;fn(s);}});},{rootMargin:"-45% 0px -45% 0px"});
- steps.forEach(s=>io.observe(s));fn(0);
+ // the step nearest the middle of the screen is lit, recomputed on every scroll in either direction,
+ // so fast scrolling or scrolling back up can never leave the wrong step lit
+ const steps=[...document.querySelectorAll(stepsSel+" .step")];let cur=-1,lit=null,ticking=false;
+ function update(){ticking=false;const mid=innerHeight/2;let best=null,bd=1e9;
+  for(const st of steps){const r=st.getBoundingClientRect();if(r.bottom<0||r.top>innerHeight)continue;const c=st.querySelector(".card")||st,cr=c.getBoundingClientRect(),d=Math.abs((cr.top+cr.bottom)/2-mid);if(d<bd){bd=d;best=st;}}
+  if(!best||best===lit)return;lit=best;steps.forEach(x=>x.classList.toggle("on",x===best));const s=+best.dataset.s;if(s!==cur){cur=s;fn(s);}}
+ addEventListener("scroll",()=>{if(!ticking){ticking=true;requestAnimationFrame(update);}},{passive:true});
+ addEventListener("resize",update);fn(0);cur=0;update();
 };
 K.goShade=(hex,why)=>{if(K.shadeGo){K.shadeGo(hex,why);document.getElementById("explore").scrollIntoView({behavior:"smooth"});}};
 const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join("")||"<em>no promises found</em>";
@@ -75,7 +80,7 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
  const rows=[["Nothing at all (guessing blindly)",0.25,"b"],["Only which promises are common",C.freq[0],"b"],["Its exact colors",C.fine80[0],"c"],["What kind of product it is",C.cat[0],"a"],["Kind of product plus exact colors",C["cat+fine80"][0],"a"]];
  const el=$("#mbars");
  el.innerHTML=`<p class="st-h">How often the computer picked the real promise, out of four options</p>`+rows.map(([l,v,k])=>`<div class="mb ${k}"><span class="l">${l}</span><span class="tr"><i data-w="${v*100}"></i></span><span class="v">${pct(v)}</span></div>`).join("");
- const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){el.querySelectorAll("i[data-w]").forEach(i=>i.style.width=i.dataset.w+"%");io.disconnect();}}),{threshold:.4});io.observe(el);
+ const io=new IntersectionObserver(es=>es.forEach(e=>{el.querySelectorAll("i[data-w]").forEach(i=>i.style.width=(e.isIntersecting?i.dataset.w:0)+"%");}),{threshold:.25});io.observe(el);
 })();
 
 /* ---------- what makes a rebel: one aisle's uniform, then four dress codes ---------- */

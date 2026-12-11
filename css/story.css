@@ -361,3 +361,4 @@ details.aside.wide .note{max-width:var(--text)}
 .mstage img{max-height:300px}
 .mstage .mpick img{max-height:100%;max-width:100%;object-fit:contain}
 .mstage .mpick button{overflow:hidden;display:flex;align-items:center;justify-content:center}
+.tease{margin:14px 0 0;font-family:var(--serif);font-size:18px;color:var(--ink)}
