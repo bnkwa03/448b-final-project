@@ -317,3 +317,9 @@ details.more{margin-top:14px}details.more p{font-size:13px;color:var(--ink2);mar
 .lens svg{position:absolute;left:0;top:0;display:block}
 
 .takeaway{margin-top:40px}.takeaway p{font-family:var(--serif);font-size:clamp(21px,2.2vw,26px);line-height:1.35;color:var(--ink)}
+
+/* headings use the full column instead of a fixed character width */
+h2.big,h3.mid,.act h2,.bio-tx h3,.coher h4{max-width:none}
+h2.big,h3.mid{text-wrap:pretty}
+.hero h1{max-width:14ch}
+.hero .sub{max-width:36ch}
