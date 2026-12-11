@@ -30,7 +30,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   const R=$("#lab-reveal");
   if(!picked){R.innerHTML="";return;}
   const L="ABCD"[order.indexOf(picked)];
-  if(Q.t){const T="ABCD"[order.indexOf(Q.t)];R.innerHTML=`<b>Trick question.</b> `+(picked===Q.t?`${L} uses colors common on luxury products, but that was luck more than a rule. `:`${T} was built from luxury products, but don't feel bad. `)+`Luxury products don't actually share a look, so colors alone can't tell you what a product is promising.`;}
+  if(Q.t){const T="ABCD"[order.indexOf(Q.t)];R.innerHTML=`<b>Trick question.</b> `+(picked===Q.t?`You picked ${L}. `:`You picked ${L}, and ${T} was the luxury one. `)+`${T} uses a few shades that luxury products use slightly more often than other products. But only a handful of the 64 luxury products actually wear them (5 have the gold, 2 the olive), and the lean could be chance. That is a weak tendency, not a look, so colors alone can’t tell you what a product is promising.`;}
   else R.innerHTML=`No product claims to have its life together, which is rather the point. You picked ${L}, built from products that claim ${picked}. ${NOTE[picked]}`;
  }
  render();
