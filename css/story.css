@@ -387,3 +387,7 @@ details.method{border-top-color:#DE3975}
   .chapter{padding-top:70px}
   h2.big{margin-bottom:12px}
 }
+
+.q2go{display:inline-block;margin-top:14px;background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important;font-weight:600;padding:9px 20px!important;font-size:15px!important}
+.q2go:hover{background:#fff!important}
+.q2ans .pill.q2go{margin-left:0}

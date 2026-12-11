@@ -99,7 +99,7 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
   el.querySelectorAll(".q2opts button").forEach(b=>b.onclick=()=>{const ok=b.dataset.o===ans;if(ok)score++;
    el.querySelectorAll(".q2opts button").forEach(x=>{x.disabled=true;x.classList.toggle("on",x.dataset.o===ans);});
    el.querySelector(".q2r").classList.add("open");
-   el.querySelector(".q2ans").innerHTML=`<b>${ok?"Yes.":"Not quite."}</b> It is ${esc(title(p.b))}, from ${ans.toLowerCase()}. ${note} <button class="pill" id="q2next">${i<R.length-1?"Next palette":"See how you did"}</button>`;
+   el.querySelector(".q2ans").innerHTML=`<b>${ok?"Yes.":"Not quite."}</b> It is ${esc(title(p.b))}, from ${ans.toLowerCase()}. ${note}<br><button class="pill q2go" id="q2next">${i<R.length-1?"Next palette":"See how you did"}</button>`;
    $("#q2next").onclick=()=>{i++;draw();};});
  }
  draw();
