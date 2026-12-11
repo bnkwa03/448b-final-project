@@ -347,3 +347,17 @@ details.aside.wide .note{max-width:var(--text)}
 
 .bnote{font-size:14.5px;color:var(--ink);margin:4px 0 8px;line-height:1.4}
 .allpal{margin:0 0 14px}.allpal div{display:flex;height:22px;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px #4a4640}.allpal i{display:block}.allpal span{font-size:12px;color:var(--mute)}
+
+/* methodology: only one tab at a time, normal text, tidier steps */
+.mgrid[hidden]{display:none!important}
+.method p,.method li{font-family:var(--sans);font-size:15px;line-height:1.6;color:var(--ink2)}
+.method .note,.method .mstage p{font-size:13px;color:var(--mute)}
+.mgrid{grid-template-columns:320px minmax(0,1fr);align-items:start;margin-top:18px}
+.msteps button{padding:10px 14px;font-size:13px;line-height:1.45;transition:border-color .2s,background .2s}
+.msteps button:not(.on){opacity:.7}
+.msteps button.on{background:#211e1b}
+.msteps button b{font-size:16px;margin-bottom:2px}
+.mstage{display:flex;flex-direction:column;align-items:flex-start;gap:4px}
+.mstage img{max-height:300px}
+.mstage .mpick img{max-height:100%;max-width:100%;object-fit:contain}
+.mstage .mpick button{overflow:hidden;display:flex;align-items:center;justify-content:center}
