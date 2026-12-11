@@ -344,3 +344,6 @@ h2.big,h3.mid{text-wrap:pretty}
 /* the color-analysis map uses the full width when opened */
 details.aside.wide{max-width:none}
 details.aside.wide .note{max-width:var(--text)}
+
+.bnote{font-size:14.5px;color:var(--ink);margin:4px 0 8px;line-height:1.4}
+.allpal{margin:0 0 14px}.allpal div{display:flex;height:22px;border-radius:4px;overflow:hidden;box-shadow:0 0 0 1px #4a4640}.allpal i{display:block}.allpal span{font-size:12px;color:var(--mute)}

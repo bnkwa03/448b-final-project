@@ -166,6 +166,9 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
    S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").text("Palettes from real products");
    S.append("p").text(`${set.length} ${cat.toLowerCase()} products from ${new Set(set.map(p=>p.bn)).size} brands${selQ.size?` that claim ${[...selQ].join(", ")}`:""}, each brand counted once.${note}`);
    if(!cl.length){S.append("p").text("No palette is shared by at least two brands.");return;}
+   const allc=clusterPal(inCat,0.07,true).slice(0,6),at=d3.sum(allc,k=>k.share)||1;
+   S.append("p").attr("class","bnote").html(`Colors mostly come with the aisle, not the promise. Compare your palettes with all ${cat.toLowerCase()} products, whatever they promise. Switching promises rarely changes them much.`);
+   S.append("div").attr("class","allpal").html(`<div>${allc.map(k=>`<i style="flex:${k.share/at};background:${k.hex}"></i>`).join("")}</div><span>All ${inCat.length} ${cat.toLowerCase()} products</span>`);
    const opt=i=>{const d=cl[i%cl.length],r=cl.filter(k=>k!==d),s=r[0]||d,a=r.slice(1).sort((x,y)=>Math.hypot(y.lab[1],y.lab[2])-Math.hypot(x.lab[1],x.lab[2]))[0]||s;return[d,s,a];};
    const P=S.append("div").attr("class","pals");
    cl.forEach((k,i)=>{const[d,s,a]=opt(i);P.append("div").attr("class","pal"+(i===palIdx?" on":"")).attr("tabindex",0).html([d,d,s,a].map(x=>`<i style="flex:1;background:${x.hex}"></i>`).join("")).on("click",()=>{palIdx=i;colors=[d.hex,s.hex,a.hex];side();draw();});
