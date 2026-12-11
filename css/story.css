@@ -362,3 +362,17 @@ details.aside.wide .note{max-width:var(--text)}
 .mstage .mpick img{max-height:100%;max-width:100%;object-fit:contain}
 .mstage .mpick button{overflow:hidden;display:flex;align-items:center;justify-content:center}
 .tease{margin:14px 0 0;font-family:var(--serif);font-size:18px;color:var(--ink)}
+
+/* wider, left-aligned reading column everywhere */
+:root{--text:780px}
+.wrap.prose{max-width:var(--wide)}
+.wrap.prose>p,.wrap.prose>h3{max-width:var(--text)}
+.prose p,.lab-reveal,.note{text-wrap:pretty}
+
+/* bright separators, each a color from the story */
+details.aside,details.method{border-top-width:3px}
+#open details.aside{border-top-color:#A98DCD}
+details.aside.wide{border-top-color:#E8C059}
+details.method{border-top-color:#DE3975}
+.chapter+.chapter::before,.chapter::before{content:"";display:block;width:72px;height:4px;border-radius:2px;margin:0 auto 0 max(var(--pad),calc((100% - var(--wide))/2 + var(--pad)));background:var(--sep,#E37637);transform:translateY(-40px)}
+#open::before{--sep:#A98DCD}#wall::before{--sep:#E8C059}#closer::before{--sep:#6FAC43}#dop::before{--sep:#DE3975}#look::before{--sep:#558CC4}#build::before{--sep:#E37637}.closing::before{--sep:#37685F}
