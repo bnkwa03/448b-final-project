@@ -37,8 +37,8 @@
     <div class="sticky"><div class="stage" id="open-stage" aria-label="The Alaffia shampoo bottle taken apart + the products that share its lavender"></div></div>
   </div>
   <div class="wrap"><details class="aside"><summary>How the colors and promises were measured</summary>
-    <p>Photos come from Open Food Facts and Open Beauty Facts, two databases built by shoppers. A segmentation model separated each product from its background, and its pixels were grouped into up to ten colors, each with its share of the product. Colors count as the same shade when they are close in OKLab, a color space built so that equal distances look about equally different. The lavender's 22 products each carry that shade on at least 8% of their surface.</p>
-    <p>Promises were sorted into twenty lifestyle qualities using each product's words, 87 products by me and the rest by an AI model reading the text, or a greyscale photo when the text was thin, so that color could not sway it. Five of the lavender's 22 brands sell shampoo, about seven times shampoo's share of the whole dataset, which is beyond chance. One promise, trust, looked overrepresented at first (7 of 21 products against 15% of all products), but it did not survive a correction for testing 1,092 shade and promise pairings at once.</p>
+    <p>Photos come from Open Food Facts and Open Beauty Facts, two databases built by shoppers. A segmentation model separated each product from its background, and its pixels were grouped into up to ten colors, each with its share of the product. For the sake of handling over 16 million HEX codes, colors count as the same shade when they are close in OKLab, a color space built so that equal distances look about equally different. The lavender's 22 products each carry that shade on at least 8% of their product branding.</p>
+    <p>Promises were sorted into twenty lifestyle qualities using words from each product's marketing claims and labels, reviewed by both me and a color encoding agent I created with Claude. Photos were made grayscale when the text was thin, so that color could not sway it. Five of the lavender's 22 brands sell shampoo, about seven times shampoo's share of the whole dataset. One promise, trust, looked overrepresented at first (7 of 21 products against 15% of all products), but it did not survive a correction for testing 1,092 shade and promise pairings at once.</p>
   </details></div>
 </section>
 
@@ -49,10 +49,10 @@
   </div>
   <div class="wrap scrolly">
     <div class="steps" id="wall-steps">
-      <div class="step" data-s="0"><div class="card">Here are all 1,410 products, one square each, colored by their biggest color. The lavender ones are lit. Hover or tap any square to see the product.</div></div>
-      <div class="step" data-s="1"><div class="card">Sort them by color and the surprise is how little color there is. Almost half, <b>48%</b>, are mostly white, grey or black. Green, the supposed color of nature, leads on just <b>3%</b>.</div></div>
-      <div class="step" data-s="2"><div class="card"><p style="margin:0 0 12px">Sort them by aisle and each one has a dress code. Three quarters of protein powders are white, grey or black. Sodas are the loudest aisle. Chocolate, ice cream and cereal love brown.</p>
-        <div class="mini"><img src="img/feat/0840023300073.jpg" alt="Women's Best Fit Whey Protein in a hot pink tub"><span>Which makes this hot pink protein powder, which also promises luxury, the rebel of the beige aisle.</span></div></div></div>
+      <div class="step" data-s="0"><div class="card">Here are all 1,410 lifestyle or lifestyle-adjacent products reviewed, one square each, colored by their most prominent color.</div></div>
+      <div class="step" data-s="1"><div class="card">Sorted by color, and it's surprising how little color there actually is. Almost half, <b>48%</b>, are mostly white, grey or black. My conceptions of standard packing practices as a shopper were shattered; green, the supposed color of nature, leads on just <b>3%</b> of all products reviewed.</div></div>
+      <div class="step" data-s="2"><div class="card"><p style="margin:0 0 12px">Sort them by aisle, and each one has a dress code. Three quarters of protein powders are white, grey or black, sodas are the loudest aisle, and chocolate, ice cream and cereal love brown.</p>
+        <div class="mini"><img src="img/feat/0840023300073.jpg" alt="Women's Best Fit Whey Protein in a hot pink tub"><span>That makes this hot pink protein powder, which also promises luxury, the rebel of the beige aisle.</span></div></div></div>
     </div>
     <div class="sticky"><svg id="wall-svg" role="img" aria-label="1,410 products as colored squares"></svg></div>
   </div>
@@ -62,12 +62,12 @@
 <section class="chapter" id="closer">
   <div class="wrap">
     <h2 class="big">Fifty shades of green.</h2>
-    <div class="prose"><p>Maybe "green" is too blunt. A sage and a lime are both green, but nobody would mix them up. So I looked at the shades themselves, and each one turned out to have its own favorite aisle.</p></div>
+    <div class="prose"><p>Maybe "green" is too broad. Sage and lime are both green, but nobody would mix them up. So, I looked at the shades themselves, and each turned out to have its own favorite aisle.</p></div>
     <div class="greens" id="greens"></div>
-    <p class="note">Each shade's favorite aisle is more common among its brands than chance would allow.</p>
+    <p class="note">Each shade's favorite aisle is more common among its brands than chance would predict.</p>
 
-    <h3 class="mid" id="explore">Now find your own.</h3>
-    <div class="prose"><p>Pick a color family, then drag across the map, or start with one of my favorites. Bigger tiles mean more products use that shade.</p></div>
+    <h3 class="mid" id="explore">See for yourself!</h3>
+    <div class="prose"><p>Pick a color family, then drag across the map, or start with one of the highlighted defaults below. Bigger tiles = more products using that shade.</p></div>
     <div class="presets" id="presets"></div>
     <div class="fams" id="fams"></div>
     <div class="shades">
@@ -80,39 +80,39 @@
 <!-- 4. Doppelgangers -->
 <section class="chapter" id="dop">
   <div class="wrap">
-    <h2 class="big">Different products, same outfit.</h2>
-    <div class="prose"><p>If a color carried a lifestyle, products that look alike should promise alike. These pairs have almost identical colors. Guess before you look.</p></div>
+    <h2 class="big">One of us has to change...</h2>
+    <div class="prose"><p>Initial hypothesis: if a color carries a lifestyle, products that look alike should promise alike. The pairs below have almost identical colors:</p></div>
     <div class="dgame" id="dgame"></div>
     <div class="prose" style="margin-top:44px">
-      <p>That is the pattern everywhere I looked. Among the 100 closest lookalike pairs from different aisles, two products share about a quarter of their promises. Two products picked at random share about a fifth. Looking alike buys almost nothing.</p>
+      <p>This is the pattern everywhere I looked. Among the 100 closest lookalike pairs from different aisles, two products only share about a quarter of their promises. Two products picked at random share about a fifth. In other words, looking alike, down to the shade, means almost nothing.</p>
     </div>
-    <h3 class="mid">So what does tell you what a product is promising?</h3>
-    <div class="prose"><p>I asked a computer to play a guessing game. For each product it saw one promise the product really makes and three it does not, and had to pick the real one. Guessing blindly gets 25%. Here is how it did, depending on what it was told about the product.</p></div>
+    <h3 class="mid">So what <i>does</i> tell you what a product is promising? How can you interpret marketing intentions?</h3>
+    <div class="prose"><p>I asked a computer to play a guessing game. For each product, it saw one claim the product made and three it did not, and had to pick the real one. Presumably, guessing blindly gets 25% correct. Here's how it did, depending on what it was told about the product.</p></div>
     <div class="mbars" id="mbars"></div>
-    <div class="prose"><p>Knowing what kind of product it is helps a lot. Knowing its colors, even down to the exact shades, adds nothing on top. On packaging, color mostly tells you which aisle you are in, and the aisle tells you which promises to expect.</p></div>
+    <div class="prose"><p>Knowing the kind of product helped a lot. Knowing its colors, even down to the exact shades, added nothing. So, on packaging, color mostly tells you which aisle you are in, and the aisle tells you which promises to expect.</p></div>
   </div>
 </section>
 
 <!-- 5. Shopping for a better life -->
 <section class="chapter" id="look">
   <div class="wrap">
-    <h2 class="big">Shopping for a better life.</h2>
-    <div class="prose"><p>Quick test first. These four bottles hold the same imaginary product. Each one is painted in the colors of real products that make one promise.</p></div>
+    <h2 class="big">Shopping for a better you.</h2>
+    <div class="prose"><p>Let's test what you know: These four bottles hold the same imaginary product, and each one is painted in the colors of real products that make one promise.</p></div>
     <p class="lab-q" id="lab-q"></p>
     <div class="lab-row" id="lab-row"></div>
     <p class="lab-reveal" id="lab-reveal"></p>
-    <div class="prose" style="margin-top:40px"><p>Now forget aisles. Pick a better life and see a cart of real products that promise it, along with the colors of every product making that promise.</p></div>
+    <div class="prose" style="margin-top:40px"><p>Now forget aisles. Pick a "better" life, and see a cart of real products that promise it, along with the colors of every product making that promise.</p></div>
     <div class="wants" id="look-words"></div>
     <div class="look" id="look-boards"></div>
-    <div class="prose" style="margin-top:34px"><p>Fill a few carts and you will notice that every better life looks a lot like all the products put together. A few shades lean one way, like that pale blue-grey for calm. But no promise has a look of its own. Products that make the same promise look no more alike than a random handful from the store. Aisles are different, and 8 of the 23 do look more alike than chance.</p></div>
+    <div class="prose" style="margin-top:34px"><p>Fill a few carts, and you'll notice that every better life looks a lot like all of the products put together. A few shades lean one way, like the pale blue-grey for calm. But, generally, no promise has a look of its own. Products that make the same claim look no more alike than a random handful from the store. Aisles are different, and 8 of the 23 do look more alike than one might think.</p></div>
 
-    <h3 class="mid">So I gave the supermarket a color analysis.</h3>
-    <div class="prose"><p>People get sorted into seasons by how warm, light and bright their best colors are. I asked a computer to sort the products the same way, without telling it what to look for. Four families came back. They are not lifestyles, and plenty of products sit on the border between two.</p></div>
+    <h3 class="mid">I gave the supermarket a color analysis.</h3>
+    <div class="prose"><p>People get sorted into seasons by how warm, light and bright their best colors are. I asked Claude to sort the products the same way, without telling it what to look for. Four clear families came back, but not as "lifestyles" since plenty of products rest on the border between two.</p></div>
     <div class="families" id="families"></div>
     <details class="aside"><summary>See every product on the color-analysis map</summary>
       <div class="s-tabs" id="s-tabs"></div>
       <div class="seasons"><div id="s-map"></div><aside class="s-card" id="s-card"></aside></div>
-      <p class="note">Across is color intensity and up is lightness. The families come from k-means clustering on six features of each palette, its lightness, intensity, warmth, contrast, strongest accent and number of colors. Four groups were the most stable choice when the data was resampled (adjusted Rand index 0.90), with a silhouette score of 0.20, meaning the groups overlap. Only The Clean Slate's lean toward naturalness survives a correction for multiple tests.</p>
+      <p class="note">X-axis = color intensity, y-axis = lightness. The families come from k-means clustering on six features of each palette, its lightness, intensity, warmth, contrast, strongest accent and number of colors. Four groups were the most stable choice when the data was resampled (adjusted Rand index 0.90), with a silhouette score of 0.20, meaning the groups overlap. Only The Clean Slate's lean toward naturalness survives a correction for multiple tests.</p>
     </details>
   </div>
 </section>
