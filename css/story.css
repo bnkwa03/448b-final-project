@@ -340,3 +340,7 @@ h2.big,h3.mid{text-wrap:pretty}
 .board.side2 .chips{height:120px}
 .board.side2 .lnote{align-items:flex-start}
 @media (max-width:900px){.board.side2{grid-template-columns:1fr}.board.side2 .br{position:static}.board.side2 .chips{height:50px}}
+
+/* the color-analysis map uses the full width when opened */
+details.aside.wide{max-width:none}
+details.aside.wide .note{max-width:var(--text)}

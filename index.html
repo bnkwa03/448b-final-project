@@ -129,7 +129,7 @@
     <h3 class="mid">I gave the supermarket a color analysis.</h3>
     <div class="prose"><p>People get sorted into seasons by how warm, light and bright their best colors are. I asked Claude to sort the products the same way, without telling it what to look for. Four clear families came back, but not as "lifestyles" since plenty of products rest on the border between two.</p></div>
     <div class="families" id="families"></div>
-    <details class="aside"><summary>See every product on the color-analysis map</summary>
+    <details class="aside wide"><summary>See every product on the color-analysis map</summary>
       <div class="s-tabs" id="s-tabs"></div>
       <div class="seasons"><div id="s-map"></div><aside class="s-card" id="s-card"></aside></div>
       <p class="note">X-axis = color intensity, y-axis = lightness. The families come from k-means clustering on six features of each palette, its lightness, intensity, warmth, contrast, strongest accent and number of colors. Four groups were the most stable choice when the data was resampled (adjusted Rand index 0.90), with a silhouette score of 0.20, meaning the groups overlap. Only The Clean Slate's lean toward naturalness survives a correction for multiple tests.</p>
