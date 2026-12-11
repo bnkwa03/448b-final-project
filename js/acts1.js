@@ -61,7 +61,8 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  const order=["innocence","tranquility","luxury","sophistication","strength","comfort","purity","nostalgia","excitement","effectiveness","trust","indulgence","health","naturalness",null];
  clg.sort((a,b)=>order.indexOf(a.q)-order.indexOf(b.q));
  const L={};const LAV=new Set(window.STORY.lav.members.map(m=>m.id));
- L[0]=()=>({pos:grid(packs,47,0,10,W/47),hl:p=>LAV.has(p.id)});
+ let lavOnly=false;
+ L[0]=()=>({pos:grid(packs,47,0,10,W/47),hl:lavOnly?p=>LAV.has(p.id):null});
  L[1]=()=>({pos:grid(packs.slice().sort(cmp),47,0,10,W/47)});
  L[2]=()=>{const r=rows(cats.concat([{name:"Other product types",items:otherC.sort(cmp),neu:null}]));r.labs.forEach((l,i)=>{const c=cats[i];l.note=c?pct(c.neu)+" neutral":"";});return r;};
  L[8]=()=>{const r=rows(clg);r.labs.forEach((l,i)=>{l.note=pct(clg[i].neu)+" neutral";});return r;};
@@ -78,6 +79,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
    ax.append("text").attr("class","wall-lab").attr("x",60).attr("y",H-12).text("muted");}
  }
  K.scrolly("#wall-steps",go);
+ document.querySelectorAll("#wall-light button").forEach(b=>b.onclick=()=>{lavOnly=b.dataset.v==="lav";document.querySelectorAll("#wall-light button").forEach(x=>x.classList.toggle("on",x===b));if(cur===0){cur=-1;go(0);}});
 })();
 
 /* ---------- III. fifty shades ---------- */
@@ -136,12 +138,21 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
   sp.append("div").attr("class","sp-big").style("background",c.hex).html(`<span style="color:${ink(c.hex)}">${c.hex}</span>`);
   sp.append("div").attr("class","sp-n").text(`${ps.length} products from ${brands} brands${c===pinned?"":" · click to keep"}`);
   if(why&&c===pinned)sp.append("p").attr("class","why").text(why);
+  // immediate read of the shade, the same for every tile
+  const cc0=d3.rollups(ps,v=>v.length,p=>p.c).sort((a,b)=>b[1]-a[1]),N=ps.length,sum=[];
+  if(cc0.length){const[ta,tk]=cc0[0],share=ALL.filter(p=>p.c===ta).length/ALL.length,ratio=(tk/N)/share,a=ta.toLowerCase();
+   if(N<8)sum.push(`<b>A rare shade.</b> Only ${N} product${N>1?"s use":" uses"} it, so read any pattern loosely.`);
+   if(ratio>=2.5&&tk>=3)sum.push(`<b>An aisle color.</b> ${tk} of ${N} are ${a}, about ${ratio.toFixed(1)} times what you would expect.`);
+   else if(ratio>=1.5&&tk>=3)sum.push(`<b>Leans toward ${a}.</b> ${tk} of ${N}, about ${ratio.toFixed(1)} times its usual share.`);
+   else sum.push(`<b>No home aisle.</b> Its products are spread across ${cc0.length} aisles, led by ${a}.`);}
+  if(coded.length>=15){const rr=QS.map(q=>{const k=coded.filter(p=>p.cl.includes(q)).length,ex=d3.sum(coded,p=>(V.catExp[p.c]||{})[q]||BASEQ[q]);return{q,k,r:ex?k/ex:0};}).filter(r=>r.k>=5&&r.r>=1.4).sort((a,b)=>b.r-a.r)[0];
+   sum.push(rr?`<b>Leans toward ${rr.q}.</b> ${rr.k} of ${coded.length} promise it, ${rr.r.toFixed(1)} times what their aisles predict, though a gap like this can be chance.`:`<b>No lifestyle of its own.</b> What these products promise matches what their aisles would predict.`);}
+  else sum.push(`<b>Too few readable promises</b> to say what it sells.`);
+  sp.append("div").attr("class","sum").html(sum.map(x=>`<p>${x}</p>`).join(""));
   const seen=new Set(),first=[],rest=[];for(const x of m)(seen.has(x.p.bn)?rest:first).push(x),seen.add(x.p.bn);
   const gr=sp.append("div").attr("class","grid big");
   for(const x of first.concat(rest).slice(0,9)){const t=gr.append("div").attr("class","tile");tile(t.node(),x.p);t.on("mousemove",e=>packTip(e,x.p)).on("mouseleave",hide).on("click",e=>packTip(e,x.p));}
-  const cc=d3.rollups(ps,v=>v.length,p=>p.c).sort((a,b)=>b[1]-a[1]);
-  if(cc.length)sp.append("p").attr("class","plain").html(`Mostly found on <b>${cc.slice(0,3).map(d=>d[0].toLowerCase()).join("</b>, <b>")}</b>.`);
-  if(coded.length<15){sp.append("p").attr("class","caveat").text(`Only ${coded.length} of these products have promises I could read, which is too few to say what this shade is selling. Try a bigger tile.`);return;}
+  if(coded.length<15)return;
   const rows=QS.map(q=>{const k=coded.filter(p=>p.cl.includes(q)).length,ex=d3.sum(coded,p=>(V.catExp[p.c]||{})[q]||BASEQ[q]);return{q,k,s:k/coded.length,b:BASEQ[q],r:ex?k/ex:0};}).sort((a,b)=>b.s-a.s);
   sp.append("h4").text("What they promise most");
   for(const r of rows.slice(0,3)){const d=sp.append("div").attr("class","cb");d.append("span").text(r.q);const b=d.append("span").attr("class","b");b.append("i").style("width",(r.s*100)+"%");b.append("em").style("left",(r.b*100)+"%");d.append("span").attr("class","v").text(pct(r.s));}
