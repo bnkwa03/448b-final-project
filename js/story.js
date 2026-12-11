@@ -91,6 +91,6 @@ const chips=qs=>(qs||[]).filter(q=>QS.includes(q)).map(q=>`<em>${q}</em>`).join(
  const AIS=[["Protein powders","mostly white, grey and black"],["Sodas","the loudest aisle"],["Chocolates","brown leads"],["Face skincare","white and pale grey"]];
  $("#codes").innerHTML=AIS.map(([a,d])=>{const ps=ALL.filter(p=>p.c===a),neu=ps.filter(p=>NEU.includes(p.leadFam)).length/ps.length;
   const leads=ps.slice().sort((x,y)=>x.leadLab[0]-y.leadLab[0]);
-  return`<div class="code"><div class="cs">${leads.map(p=>`<i style="background:${p.lead}"></i>`).join("")}</div><b>${a}</b><span>${d} · ${pct(neu)} led by a neutral</span></div>`;}).join("");
+  return`<div class="dcode"><div class="cs">${leads.map(p=>`<i style="background:${p.lead}"></i>`).join("")}</div><b>${a}</b><span>${d} · ${pct(neu)} led by a neutral</span></div>`;}).join("");
 })();
 })();

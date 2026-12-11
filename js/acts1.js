@@ -68,7 +68,7 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
  L[8]=()=>{const r=rows(clg);r.labs.forEach((l,i)=>{l.note=pct(clg[i].neu)+" neutral";});return r;};
  L[9]=()=>{const x=d3.scaleLinear().domain([0,0.14]).range([60,W-20]).clamp(true),y=d3.scaleLinear().domain([0.2,0.95]).range([H-40,20]).clamp(true);const pos=new Map();ALL.forEach(p=>pos.set(p.id,[x(p.C||0)-3.5,y(p.L||0.5)-3.5,7]));return{pos,scatter:{x,y}};};
  let cur=-1,cur0=-1;
- function go(s){if(s===cur)return;cur0=cur;cur=s;const r=L[s]();
+ function go(s){if(s===cur)return;cur0=cur;cur=s;if(K.wallSnap)K.wallSnap();const r=L[s]();
   rects.transition().duration(900).delay((p,i)=>(i%47)*4).attr("x",p=>r.pos.get(p.id)[0]).attr("y",p=>r.pos.get(p.id)[1]).attr("width",p=>r.pos.get(p.id)[2]).attr("height",p=>r.pos.get(p.id)[2]).style("opacity",p=>r.hl?(r.hl(p)?1:0.13):1);
   ann.selectAll("*").remove();
   if(r.labs){ann.selectAll("text.l").data(r.labs).join("text").attr("class","wall-lab").attr("x",r.lw-10).attr("y",d=>d.y).attr("text-anchor","end").text(d=>`${d.t} (${d.n})`).style("opacity",0).transition().delay(500).style("opacity",1);
@@ -77,6 +77,17 @@ const {M,V,QS,$,pct,show,hide,toHex,dE,fam,FAMS,ink,tile,sw,ALL,CODED,BASEQ,pack
    ax.append("text").attr("class","wall-lab").attr("x",W-20).attr("y",H-12).attr("text-anchor","end").text("more intense color →");
    ax.append("text").attr("class","wall-lab").attr("x",60).attr("y",14).text("↑ lighter");
    ax.append("text").attr("class","wall-lab").attr("x",60).attr("y",H-12).text("muted");}
+ }
+ // magnifying lens over the wall, for reading the small aisle labels
+ if(window.matchMedia("(hover:hover)").matches){
+  const host=svg.node().parentNode,Z=2.6,RAD=120;
+  const L=document.createElement("div");L.className="lens";host.appendChild(L);let clone=null,over=false;
+  const snap=()=>{L.innerHTML="";clone=svg.node().cloneNode(true);clone.removeAttribute("id");const r=svg.node().getBoundingClientRect();clone.style.width=r.width*Z+"px";clone.style.height=r.height*Z+"px";clone.style.maxHeight="none";L.appendChild(clone);};
+  svg.node().addEventListener("mouseenter",()=>{over=true;snap();L.style.opacity=1;});
+  svg.node().addEventListener("mouseleave",()=>{over=false;L.style.opacity=0;});
+  svg.node().addEventListener("mousemove",e=>{if(!clone)return;const r=svg.node().getBoundingClientRect(),hr=host.getBoundingClientRect(),x=e.clientX-r.left,y=e.clientY-r.top;
+   L.style.left=(e.clientX-hr.left-RAD)+"px";L.style.top=(e.clientY-hr.top-RAD)+"px";clone.style.transform=`translate(${RAD-x*Z}px,${RAD-y*Z}px)`;});
+  K.wallSnap=()=>{if(over)setTimeout(snap,1500);};
  }
  K.scrolly("#wall-steps",go);
  document.querySelectorAll("#wall-light button").forEach(b=>b.onclick=()=>{lavOnly=b.dataset.v==="lav";document.querySelectorAll("#wall-light button").forEach(x=>x.classList.toggle("on",x===b));if(cur===0){cur=-1;go(0);}});
