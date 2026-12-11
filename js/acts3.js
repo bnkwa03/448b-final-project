@@ -111,7 +111,7 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
 /* ---------- VIII. build ---------- */
 (function(){
  const cats=d3.rollups(ALL,v=>v.length,p=>p.c).filter(d=>d[1]>=15).map(d=>d[0]).sort();
- let mode="discover",cat="Shampoo",selQ=new Set(),name="",claim="",colors=["#A98DCD","#CDBEBE","#FDD647"],palIdx=0,anyCat="";
+ let mode="match",cat="Shampoo",selQ=new Set(),name="",claim="",colors=["#A98DCD","#CDBEBE","#FDD647"],palIdx=0,anyCat="";
  const STARTS=[["Alaffia's bottle",["#A98DCD","#CDBEBE","#FDD647"]],["Calm grey",["#BEC6CF","#AFAAA4","#5A51BA"]],["Cocoa",["#6C4434","#E5C89E","#DD4641"]],["Sage",["#7BAF8F","#EEECE4","#2A221E"]],["Plain white",["#E3E1DC","#2A221E","#63ABD2"]],["Bottle green",["#28472D","#EEECE4","#E8C059"]]];
  const has=(p,q)=>p.cl.includes(q);
  function shape(c){c=c.toLowerCase();if(/soda|energy|sports/.test(c))return"can";if(/shampoo|conditioner|body wash|lotion|deodorant|mouthwash|plant based|fragrance/.test(c))return"bottle";
@@ -123,80 +123,70 @@ const oneEach=(ps,n,key=p=>p.bn)=>{const s=new Set(),o=[];for(const p of ps){con
   tub:{d:'<rect data-r="2" x="80" y="110" width="200" height="26" rx="6"/><path data-r="0" d="M90 136 h180 l-16 220 h-148z"/><rect data-r="1" x="98" y="BY" width="164" height="BH"/>',ty:200,w:138,by:[136,356]},
   bag:{d:'<path data-r="0" d="M95 50 h170 l10 30 l-10 290 h-170 l-10 -290z"/><rect data-r="1" x="85" y="BY" width="190" height="BH"/><circle data-r="2" cx="250" cy="190" r="22"/>',ty:140,w:140,by:[50,370]},
   bar:{d:'<rect data-r="0" x="40" y="150" width="280" height="120" rx="4"/><rect data-r="1" x="40" y="BY" width="280" height="BH"/><circle data-r="2" cx="285" cy="185" r="18"/>',ty:200,w:220,by:[150,270]}};
+ const TARGETS=["Sodas","Chocolates","Shampoo","Protein powders","Coffees","Face skincare","Chips and fries","Ice creams","Teas","Energy drinks","Biscuits","Yogurts","Breakfast cereals","Deodorant"];
+ let target=TARGETS[Math.floor(Math.random()*TARGETS.length)],checked=false,mcolors=["#8F8F8F","#D9D9D9","#4A4A4A"];
+ const cols=()=>mode==="match"?mcolors:colors;
  function draw(){
-  const sh=shape(mode==="design"?cat:(anyCat||"Shampoo")),B=BODY[sh],prop=+$("#b-prop").value/100;
+  const C=cols(),sh=shape(mode==="match"?target:(anyCat||"Shampoo")),B=BODY[sh],prop=+$("#b-prop").value/100;
   const total=B.by[1]-B.by[0],bh=Math.max(10,total*(1-prop)*0.7),byy=B.by[1]-bh-(sh==="bar"?0:total*0.08);
   const svg=d3.select("#b-pack");svg.html('<ellipse cx="180" cy="396" rx="120" ry="9" fill="rgba(0,0,0,.45)"/>'+B.d.replace(/BY/g,byy.toFixed(1)).replace(/BH/g,bh.toFixed(1)));
-  svg.selectAll("[data-r]").attr("fill",function(){return colors[+this.dataset.r];}).style("cursor","pointer").on("click",function(){document.getElementById("b-c"+this.dataset.r).click();});
-  const lab=toLab(colors[0]),txt=lab[0]>0.62?"#141210":"#f3eee6",nm=(name||"Your brand").toUpperCase();
+  svg.selectAll("[data-r]").attr("fill",function(){return C[+this.dataset.r];}).style("cursor","pointer").on("click",function(){document.getElementById("b-c"+this.dataset.r).click();});
+  const lab=toLab(C[0]),txt=lab[0]>0.62?"#141210":"#f3eee6",nm=(name||"Your brand").toUpperCase();
   function fit(t,max,min){let f=max;t.attr("font-size",f);while(t.node().getComputedTextLength()>B.w&&f>min){f--;t.attr("font-size",f);}return t.node().getComputedTextLength()<=B.w;}
   const ws=nm.split(" ");const t1=svg.append("text").attr("x",180).attr("y",B.ty).attr("text-anchor","middle").attr("fill",txt).attr("font-family","Iowan Old Style,Georgia,serif").attr("font-weight",700).text(nm);
   let two=false;if(!fit(t1,34,16)&&ws.length>1){two=true;const h=Math.ceil(ws.length/2);t1.text(ws.slice(0,h).join(" ")).attr("y",B.ty-14);fit(t1,30,10);svg.append("text").attr("x",180).attr("y",B.ty+14).attr("text-anchor","middle").attr("fill",txt).attr("font-family","Iowan Old Style,Georgia,serif").attr("font-weight",700).text(ws.slice(h).join(" ")).call(t=>fit(t,+t1.attr("font-size"),10));}
   else fit(t1,34,9);
-  const cl=(claim||[...selQ].join(" · ")||(mode==="design"?cat:"")).toUpperCase();
+  const cl=(claim||(mode==="match"?target:(anyCat||""))).toUpperCase();
   const t2=svg.append("text").attr("x",180).attr("y",B.ty+(two?38:26)).attr("text-anchor","middle").attr("fill",txt).attr("font-size",11).attr("letter-spacing","1.5").text(cl);
   let f=11;while(t2.node().getComputedTextLength()>B.w&&f>7){f-=0.5;t2.attr("font-size",f);}
-  if(t2.node().getComputedTextLength()>B.w){let s=cl;while(s.length>3&&t2.node().getComputedTextLength()>B.w){s=s.slice(0,-2);t2.text(s+"…");}}
-  $("#b-regions").innerHTML=["Main","Band","Accent"].map((l,i)=>`<label><input type="color" id="b-c${i}" value="${colors[i]}">${l}</label>`).join("");
-  [0,1,2].forEach(i=>$("#b-c"+i).oninput=e=>{colors[i]=e.target.value.toUpperCase();draw();if(mode==="discover")side();});
+  $("#b-regions").innerHTML=["Main","Band","Accent"].map((l,i)=>`<label><input type="color" id="b-c${i}" value="${C[i]}">${l}</label>`).join("");
+  [0,1,2].forEach(i=>$("#b-c"+i).oninput=e=>{cols()[i]=e.target.value.toUpperCase();draw();if(mode==="build"||checked)side();});
  }
  function ctl(){
   const C=d3.select("#b-ctl").html("");
-  if(mode==="design"){
-   C.append("label").text("Aisle");const s=C.append("select");s.html(cats.map(c=>`<option ${c===cat?"selected":""}>${c}</option>`).join(""));s.on("change",e=>{cat=e.target.value;selQ.clear();palIdx=0;ctl();});
-   const inCat=CODED.filter(p=>p.c===cat),counts=QS.map(q=>[q,inCat.filter(p=>has(p,q)).length]).filter(d=>d[1]>=5).sort((a,b)=>b[1]-a[1]);
-   C.append("label").text("Qualities to claim");const qd=C.append("div").attr("class","qs");
-   for(const[q,n]of counts)qd.append("button").attr("class","pill"+(selQ.has(q)?" on":"")).html(`${q}<small>${n}</small>`).on("click",()=>{selQ.has(q)?selQ.delete(q):selQ.add(q);palIdx=0;ctl();});
+  if(mode==="match"){
+   C.append("p").attr("class","task").html(`Your product: <b>${target.toLowerCase()}</b>`);
+   C.append("button").attr("class","pill").text("Give me a different product").on("click",()=>{let t;do{t=TARGETS[Math.floor(Math.random()*TARGETS.length)];}while(t===target);target=t;checked=false;ctl();});
+   C.append("p").attr("class","note").style("margin-top","12px").text("Pick the three colors you think this product should wear, using the swatches under the package or by clicking a part of it. Then check them against the store.");
+   C.append("button").attr("class","pill q2go").style("margin-top","10px").text("Check against the store").on("click",()=>{checked=true;side();});
   }else{
    C.append("label").text("Start from a color you have met");
    const st=C.append("div").attr("class","starts");for(const[l,c]of STARTS)st.append("button").html(`<span>${c.map(h=>`<i style="background:${h}"></i>`).join("")}</span>${l}`).on("click",()=>{colors=c.slice();draw();side();});
-   C.append("label").text("Compare with");const s=C.append("select");s.html(`<option value="">Every aisle</option>`+cats.map(c=>`<option ${c===anyCat?"selected":""}>${c}</option>`).join(""));s.on("change",e=>{anyCat=e.target.value;draw();side();});
-   C.append("p").attr("class","note").style("margin-top","12px").text("Pick the three colors under the package, or click a part of the package, and set how much of it the main color covers.");
+   C.append("label").text("Kind of product (optional)");const s=C.append("select");s.html(`<option value="">Any kind</option>`+cats.map(c=>`<option ${c===anyCat?"selected":""}>${c}</option>`).join(""));s.on("change",e=>{anyCat=e.target.value;draw();side();});
   }
   C.append("label").text("Brand name");C.append("input").attr("type","text").attr("maxlength",24).attr("placeholder","Your brand").property("value",name).on("input",e=>{name=e.target.value;draw();});
-  C.append("label").text("Claim on the product");C.append("input").attr("type","text").attr("maxlength",40).attr("placeholder","Leave blank to use your qualities").property("value",claim).on("input",e=>{claim=e.target.value;draw();});
   side();draw();
  }
+ const H4=(S,t)=>S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").style("margin-top","14px").text(t);
+ function nearest(C,pool){const prop=+$("#b-prop").value/100,w=[prop,(1-prop)*0.65,(1-prop)*0.35],labs=C.map(toLab);
+  const dist=p=>{const top=p.pal.slice(0,4),t=d3.sum(top,c=>c[4]);let a=0,b=0;labs.forEach((l,i)=>{a+=w[i]*d3.min(top,c=>dE(l,[c[1],c[2],c[3]]));});top.forEach(c=>{b+=c[4]/t*d3.min(labs,l=>dE(l,[c[1],c[2],c[3]]));});return(a+b)/2;};
+  return pool.map(p=>({p,d:dist(p)})).sort((a,b)=>a.d-b.d);}
+ const strip=(ks)=>{const t=d3.sum(ks,k=>k.share)||1;return`<div class="cmp">${ks.map(k=>`<i style="flex:${k.share/t};background:${k.hex}"></i>`).join("")}</div>`;};
  function side(){
   const S=d3.select("#b-side").html("");
-  if(mode==="design"){
-   const inCat=CODED.filter(p=>p.c===cat);let set=inCat.filter(p=>[...selQ].every(q=>has(p,q)));let note="";
-   if(selQ.size&&set.length<5){set=inCat.filter(p=>[...selQ].some(q=>has(p,q)));note=" Fewer than 5 products make every chosen claim, so this uses products making any of them.";}
-   const cl=clusterPal(set,0.07,true).filter(k=>k.bs.size>=2).slice(0,6);
-   S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").text("Palettes from real products");
-   S.append("p").text(`${set.length} ${cat.toLowerCase()} products from ${new Set(set.map(p=>p.bn)).size} brands${selQ.size?` that claim ${[...selQ].join(", ")}`:""}, each brand counted once.${note}`);
-   if(!cl.length){S.append("p").text("No palette is shared by at least two brands.");return;}
-   const allc=clusterPal(inCat,0.07,true).slice(0,6),at=d3.sum(allc,k=>k.share)||1;
-   S.append("p").attr("class","bnote").html(`Colors mostly come with the aisle, not the promise. Compare your palettes with all ${cat.toLowerCase()} products, whatever they promise. Switching promises rarely changes them much.`);
-   S.append("div").attr("class","allpal").html(`<div>${allc.map(k=>`<i style="flex:${k.share/at};background:${k.hex}"></i>`).join("")}</div><span>All ${inCat.length} ${cat.toLowerCase()} products</span>`);
-   const opt=i=>{const d=cl[i%cl.length],r=cl.filter(k=>k!==d),s=r[0]||d,a=r.slice(1).sort((x,y)=>Math.hypot(y.lab[1],y.lab[2])-Math.hypot(x.lab[1],x.lab[2]))[0]||s;return[d,s,a];};
-   const P=S.append("div").attr("class","pals");
-   cl.forEach((k,i)=>{const[d,s,a]=opt(i);P.append("div").attr("class","pal"+(i===palIdx?" on":"")).attr("tabindex",0).html([d,d,s,a].map(x=>`<i style="flex:1;background:${x.hex}"></i>`).join("")).on("click",()=>{palIdx=i;colors=[d.hex,s.hex,a.hex];side();draw();});
-    P.append("div").attr("class","pl").text(`${d.hex} leads · ${pct(d.share)} of the area · ${d.bs.size} brands`);});
-   const[d0]=opt(palIdx);if(!S.attr("data-set")){colors=opt(palIdx).map(x=>x.hex);}
-   S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").style("margin-top","14px").text("Products behind the main color");
-   const gr=S.append("div").attr("class","grid");for(const p of oneEach([...d0.ps],9)){const t=gr.append("div").attr("class","tile");tile(t.node(),p);t.on("mousemove",e=>packTip(e,p)).on("mouseleave",hide);}
+  if(mode==="match"){
+   const aisle=ALL.filter(p=>p.c===target);
+   if(!checked){S.append("p").attr("class","verdict-big").text(`What should ${target.toLowerCase()} look like?`);S.append("p").text("Choose your colors, then press the button to see how the store actually dresses this kind of product.");return;}
+   const ranked=nearest(mcolors,ALL),near=ranked.slice(0,40).map(x=>x.p),k=near.filter(p=>p.c===target).length,share=aisle.length/ALL.length,ratio=(k/40)/share;
+   const ac=d3.rollups(near,v=>v.length,p=>p.c).sort((a,b)=>b[1]-a[1]);
+   S.append("p").attr("class","verdict-big").text(ratio>=2?"Your intuition matches the store.":ratio>=1?"Close. The store leans a little differently.":`The store dresses ${target.toLowerCase()} differently.`);
+   S.append("p").text((k?`${k} of the 40 real products whose colors sit closest to yours are ${target.toLowerCase()}, ${ratio.toFixed(1)} times what chance would give. `:`None of the 40 real products whose colors sit closest to yours are ${target.toLowerCase()}. `)+`Your colors look most like ${ac[0][0].toLowerCase()}.`);
+   H4(S,"Your palette");S.append("div").html(strip(mcolors.map((h,i)=>({hex:h,share:[.62,.24,.14][i]}))));
+   H4(S,`What ${target.toLowerCase()} actually wears`);S.append("div").html(strip(clusterPal(aisle,0.08,true).slice(0,7)));
+   const gr=S.append("div").attr("class","grid").style("margin-top","10px");for(const p of oneEach(d3.shuffle(aisle.filter(p=>p.om)),6)){const t=gr.append("div").attr("class","tile");tile(t.node(),p);t.on("mousemove",e=>packTip(e,p)).on("mouseleave",hide);}
+   S.append("button").attr("class","pill").style("margin-top","12px").text("Try another product").on("click",()=>{let t;do{t=TARGETS[Math.floor(Math.random()*TARGETS.length)];}while(t===target);target=t;checked=false;ctl();});
   }else{
-   const prop=+$("#b-prop").value/100,w=[prop,(1-prop)*0.65,(1-prop)*0.35],labs=colors.map(toLab);
-   const pool=CODED.filter(p=>!anyCat||p.c===anyCat);
-   const dist=p=>{const top=p.pal.slice(0,4),t=d3.sum(top,c=>c[4]);let a=0,b=0;labs.forEach((l,i)=>{a+=w[i]*d3.min(top,c=>dE(l,[c[1],c[2],c[3]]));});top.forEach(c=>{b+=c[4]/t*d3.min(labs,l=>dE(l,[c[1],c[2],c[3]]));});return(a+b)/2;};
-   const ranked=pool.map(p=>({p,d:dist(p)})).sort((a,b)=>a.d-b.d),near=ranked.slice(0,40).map(x=>x.p);
+   const pool=ALL.filter(p=>!anyCat||p.c===anyCat),ranked=nearest(colors,pool),near=ranked.slice(0,40).map(x=>x.p);
    const ac0=d3.rollups(near,v=>v.length,p=>p.c).sort((a,b)=>b[1]-a[1]),top0=ac0[0],shelf0=ALL.filter(p=>p.c===top0[0]).length/ALL.length;
-   const rows0=QS.map(q=>({q,s:near.filter(p=>has(p,q)).length/near.length,b:(anyCat?pool:CODED).filter(p=>has(p,q)).length/(anyCat?pool:CODED).length})),dev=d3.greatest(rows0,r=>Math.abs(r.s-r.b));
-   if(!anyCat)S.append("p").attr("class","verdict-big").text(top0[1]>=6&&top0[1]/40>=2*shelf0?`Your colors say ${top0[0].toLowerCase()}.`:"Your colors could belong to almost any aisle.");
-   S.append("p").text((!anyCat?(top0[1]>=6&&top0[1]/40>=2*shelf0?`${top0[1]} of the 40 closest real palettes belong to ${top0[0].toLowerCase()}, ${(top0[1]/40/shelf0).toFixed(1)} times that aisle's share of the whole dataset. `:`The 40 closest real palettes are spread across ${ac0.length} aisles. `):"")+(Math.abs(dev.s-dev.b)<0.15?"What those products promise is close to all products together, which is what color usually does.":`Products like these promise ${dev.q} ${dev.s>dev.b?"more":"less"} often than all products (${pct(dev.s)} against ${pct(dev.b)}), but among 40 products a gap like that can easily be chance or simply their aisles.`));
-   S.append("p").attr("class","note").text(`The 40 real products${anyCat?` among ${anyCat.toLowerCase()}`:""} whose palettes sit closest to yours.`);
-   const gr=S.append("div").attr("class","grid");for(const x of ranked.slice(0,9)){const t=gr.append("div").attr("class","tile");tile(t.node(),x.p);t.on("mousemove",e=>packTip(e,x.p,`<br><span class="m">palette distance ${x.d.toFixed(3)}</span>`)).on("mouseleave",hide);}
-   const base=anyCat?pool:CODED;
-   const rows=QS.map(q=>({q,s:near.filter(p=>has(p,q)).length/near.length,b:base.filter(p=>has(p,q)).length/base.length})).sort((a,b)=>b.s-a.s).slice(0,6);
-   S.append("h4").style("font-family","var(--sans)").style("font-size","11px").style("letter-spacing",".12em").style("text-transform","uppercase").style("color","var(--mute)").style("margin-top","14px").text("What they claim");
-   for(const r of rows){const d=S.append("div").attr("class","cb");d.append("span").text(r.q);const b=d.append("span").attr("class","b");b.append("i").style("width",(r.s*100)+"%");b.append("em").style("left",(r.b*100)+"%");d.append("span").attr("class","v").text(pct(r.s));}
-   S.append("p").attr("class","note").html(`The <span style="color:#e0a96d">mark</span> shows ${anyCat?"the whole aisle":"all coded products"}. These are the claims of real products with similar colors, not a prediction of how shoppers would read yours.`);
-   if(!anyCat){S.append("p").attr("class","note").text(`Their most common aisles are ${ac0.slice(0,3).map(([c,n])=>`${c.toLowerCase()} (${n})`).join(", ")}.`);}
+   if(!anyCat){S.append("p").attr("class","verdict-big").text(top0[1]>=6&&top0[1]/40>=2*shelf0?`Your colors say ${top0[0].toLowerCase()}.`:"Your colors could belong to almost any aisle.");
+    S.append("p").text(top0[1]>=6&&top0[1]/40>=2*shelf0?`${top0[1]} of the 40 closest real palettes belong to ${top0[0].toLowerCase()}, ${(top0[1]/40/shelf0).toFixed(1)} times that aisle's share of the whole dataset. Their most common aisles are ${ac0.slice(0,3).map(([c,n])=>`${c.toLowerCase()} (${n})`).join(", ")}.`:`The 40 closest real palettes are spread across ${ac0.length} aisles.`);}
+   else S.append("p").attr("class","verdict-big").text(`The ${anyCat.toLowerCase()} that look most like yours.`);
+   H4(S,"Real products with the closest colors");
+   const gr=S.append("div").attr("class","grid");for(const x of ranked.slice(0,9)){const t=gr.append("div").attr("class","tile");tile(t.node(),x.p);t.on("mousemove",e=>packTip(e,x.p)).on("mouseleave",hide);}
   }
  }
- document.querySelectorAll("#modes button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;document.querySelectorAll("#modes button").forEach(x=>x.classList.toggle("on",x===b));ctl();});
- $("#b-prop").oninput=()=>{draw();if(mode==="discover")side();};
+ document.querySelectorAll("#modes button").forEach(b=>b.onclick=()=>{mode=b.dataset.m;checked=false;document.querySelectorAll("#modes button").forEach(x=>x.classList.toggle("on",x===b));ctl();});
+ $("#b-prop").oninput=()=>{draw();if(mode==="build"||checked)side();};
  ctl();
 })();
 

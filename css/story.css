@@ -391,3 +391,10 @@ details.method{border-top-color:#DE3975}
 .q2go{display:inline-block;margin-top:14px;background:var(--ink)!important;color:var(--bg)!important;border-color:var(--ink)!important;font-weight:600;padding:9px 20px!important;font-size:15px!important}
 .q2go:hover{background:#fff!important}
 .q2ans .pill.q2go{margin-left:0}
+
+.task{font-family:var(--serif);font-size:24px;line-height:1.2;color:var(--ink);margin:0 0 10px}.task b{color:var(--ink)}
+.cmp{display:flex;height:34px;border-radius:5px;overflow:hidden;box-shadow:0 0 0 1px #3a3632}.cmp i{display:block}
+
+/* separators: thin, full width within the page margins, still in story colors */
+details.aside,details.method{border-top-width:1px}
+.chapter::before,.chapter+.chapter::before{width:min(calc(100% - 2*var(--pad)),calc(var(--wide) - 2*var(--pad)));height:1px;border-radius:0;margin:0 auto}
